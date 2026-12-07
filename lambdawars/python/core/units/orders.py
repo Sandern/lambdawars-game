@@ -7,7 +7,7 @@ from srcbuiltins import RegisterTickMethod, UnregisterTickMethod
 from vmath import vec3_origin, vec3_angle, Vector
 from operator import itemgetter
 from math import ceil, sqrt
-from gameinterface import ConVar, FCVAR_CHEAT, FCVAR_REPLICATED
+from gameinterface import ConVar, FCVAR_CHEAT, FCVAR_REPLICATED, FCVAR_ARCHIVE
 from particles import *
 
 from core.dispatch import receiver
@@ -24,6 +24,69 @@ if isclient:
 coverspotsearchradius = 320.0
 coverspotsearchradiushover = 70.0
 coverspotsearchmaxunits = 15
+
+# Spread big army move issuance across ticks to avoid Networking/VGUI spikes.
+wars_order_batch_size = ConVar(
+    'wars_order_batch_size', '32', FCVAR_ARCHIVE | FCVAR_REPLICATED,
+    'Units to issue group-move orders to per tick (closest to landmark first). 0 = all at once.')
+
+_pending_move_batches = []
+_order_batch_tick_registered = False
+
+
+def _ClearPendingMoveBatches():
+    """Drop unfinished staggered move batches (superseded by a new order)."""
+    global _pending_move_batches, _order_batch_tick_registered
+    _pending_move_batches = []
+    if _order_batch_tick_registered:
+        try:
+            UnregisterTickMethod(_ProcessPendingMoveBatches)
+        except Exception:
+            pass
+        _order_batch_tick_registered = False
+
+
+def _ProcessPendingMoveBatches():
+    """Apply the next chunk of a staggered group move order."""
+    global _order_batch_tick_registered
+    if not _pending_move_batches:
+        if _order_batch_tick_registered:
+            UnregisterTickMethod(_ProcessPendingMoveBatches)
+            _order_batch_tick_registered = False
+        return
+
+    batch_size = wars_order_batch_size.GetInt()
+    if batch_size <= 0:
+        batch_size = 10 ** 9
+
+    pending = _pending_move_batches[0]
+    order = pending['order']
+    items = pending['items']
+    chunk = items[:batch_size]
+    pending['items'] = items[batch_size:]
+
+    for unit, target_pos in chunk:
+        if not unit or not getattr(unit, 'IsAlive', lambda: False)():
+            continue
+        order.ExecuteUnitForPosition(unit, target_pos)
+
+    if not pending['items']:
+        _pending_move_batches.pop(0)
+
+    if not _pending_move_batches and _order_batch_tick_registered:
+        UnregisterTickMethod(_ProcessPendingMoveBatches)
+        _order_batch_tick_registered = False
+
+
+def _EnqueueMoveBatch(order, items):
+    """Queue remaining (unit, pos) pairs; keep the GroupMoveOrder instance alive."""
+    global _order_batch_tick_registered
+    if not items:
+        return
+    _pending_move_batches.append({'order': order, 'items': list(items)})
+    if not _order_batch_tick_registered:
+        RegisterTickMethod(_ProcessPendingMoveBatches, 0.0)
+        _order_batch_tick_registered = True
             
 # Cover spot shower
 if isclient:
@@ -34,6 +97,7 @@ if isclient:
     def OnPreLevelShutdown(**kwargs):
         ClearAllSpots()
         UnregisterTickMethod(UpdateHidingSpots)
+        _ClearPendingMoveBatches()
         
     @receiver(prelevelinit)
     def OnPreLevelInit(**kwargs):
@@ -297,6 +361,34 @@ class GroupMoveOrder(UnitProjector):
 
         self.Execute()
 
+    def IssueUnitMoves(self, pairs):
+        """Issue moves closest-to-landmark first; spread big armies across ticks."""
+        if not pairs:
+            return
+
+        landmark = self.position
+        decorated = []
+        for unit, target_pos in pairs:
+            if not unit:
+                continue
+            origin = unit.GetAbsOrigin()
+            dx = origin.x - landmark.x
+            dy = origin.y - landmark.y
+            decorated.append((dx * dx + dy * dy, unit, target_pos))
+        decorated.sort(key=itemgetter(0))
+        ordered = [(unit, target_pos) for _dist, unit, target_pos in decorated]
+
+        batch_size = wars_order_batch_size.GetInt()
+        if batch_size <= 0 or len(ordered) <= batch_size:
+            for unit, target_pos in ordered:
+                self.ExecuteUnitForPosition(unit, target_pos)
+            return
+
+        for unit, target_pos in ordered[:batch_size]:
+            self.ExecuteUnitForPosition(unit, target_pos)
+        # Keep this GroupMoveOrder alive via the pending batch until drained.
+        _EnqueueMoveBatch(self, ordered[batch_size:])
+
     def ExecuteUnitForPosition(self, unit, target_pos):
         """Issue a move order for a single unit to the computed slot."""
         data = self.player.GetMouseDataRightPressed()
@@ -321,6 +413,9 @@ def AddToGroupMoveOrder(unit):
 def PreOrderUnits(player, **kwargs):
     """Create the group move order instance before processing commands."""
     global groupmoveorder
+    # New order supersedes any unfinished staggered move batch.
+    _ClearPendingMoveBatches()
+
     data = player.GetMouseDataRightPressed()
     
     target = None
@@ -343,6 +438,7 @@ def PostOrderUnits(player, **kwargs):
     global groupmoveorder
 
     if groupmoveorder:
+        # Apply may keep the instance alive in _pending_move_batches when staggering.
         groupmoveorder.Apply()
         groupmoveorder = None
     
@@ -353,3 +449,8 @@ def PostOrderUnits(player, **kwargs):
             DispatchParticleEffect('clicked_default', PATTACH_ABSORIGIN_FOLLOW, data.ent)
         else:
             DispatchParticleEffect('clicked_default', player.GetMouseData().endpos, vec3_angle)
+
+
+@receiver(prelevelshutdown)
+def OnPreLevelShutdownClearOrderBatches(**kwargs):
+    _ClearPendingMoveBatches()
