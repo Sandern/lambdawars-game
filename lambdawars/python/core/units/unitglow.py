@@ -1,19 +1,17 @@
 """Client-side unit team-color glow manager (from lw_1.4-glow_settings).
 
 Budget: up to cl_unit_glow_max_studio (default 40) nearest/selected on-screen units
-keep the expensive studio bloom outline. Above that, units hidden behind world *or*
-buildings (e.g. build_comb_hq) fall back to cheap screen-space icons so they are
-NOT lost — icons are intentional X-ray markers drawn in HUD (no depth test).
-FOW / off-screen units drop glow entirely.
+keep the expensive studio bloom outline. Every other on-screen unit uses a cheap
+screen-space icon (HUD, no depth test), including units behind buildings such as
+build_comb_hq. FOW / off-screen units drop glow entirely.
 
 Engine glow_outline_style / glow_outline_half_res further cheapen whatever studio
 glows remain registered.
 """
-from srcbase import Color, MASK_SOLID, COLLISION_GROUP_NONE
+from srcbase import Color
 from srcbuiltins import RegisterTickMethod, UnregisterTickMethod, IsTickMethodRegistered
 from gameinterface import ConVar, FCVAR_ARCHIVE
-from utils import (GetVectorInScreenSpace, ScreenWidth, ScreenHeight, MainViewOrigin,
-                   UTIL_TraceLine, trace_t)
+from utils import GetVectorInScreenSpace, ScreenWidth, ScreenHeight, MainViewOrigin
 from materials import glowobjectmanager
 from core.dispatch import receiver
 from core.signals import postlevelshutdown
@@ -34,7 +32,6 @@ GLOW_MODE_SPRITE = 2
 
 _wanted = set()
 _sprite_units = []
-_trace = trace_t()
 
 
 def _UnitAlive(unit):
@@ -62,24 +59,6 @@ def _IsOnScreen(unit):
     margin = 48
     return (-margin <= x <= ScreenWidth() + margin and
             -margin <= y <= ScreenHeight() + margin)
-
-
-def _IsOccluded(unit):
-    """True if world/buildings block the camera view of this unit.
-
-    Uses MASK_SOLID (not brush-only) so studio-model buildings like build_comb_hq
-    count as occluders. Those units then get HUD icons — which *are* drawn
-    through buildings on purpose so armies don't disappear behind bases.
-    Other units in the line of sight are ignored (you can still see past them).
-    """
-    origin = unit.WorldSpaceCenter()
-    UTIL_TraceLine(MainViewOrigin(), origin, MASK_SOLID, unit, COLLISION_GROUP_NONE, _trace)
-    if _trace.fraction >= 1.0:
-        return False
-    ent = _trace.ent
-    if ent is not None and getattr(ent, 'IsUnit', None) and ent.IsUnit():
-        return False
-    return True
 
 
 def _ApplyMode(unit, mode):
@@ -177,16 +156,12 @@ def UpdateGlowVisibility():
 
     for i, (_sel, _dist, unit) in enumerate(candidates):
         if i < max_studio:
-            # Keep full studio outline for the priority budget — no quality loss
-            # for the units that matter most.
+            # Keep full studio outline for the priority budget.
             _ApplyMode(unit, GLOW_MODE_STUDIO)
-        elif _IsOccluded(unit):
-            # Overflow hidden by walls/buildings: X-ray icons (HUD, see through HQ etc.).
+        else:
+            # lw_1.4: everyone past the studio cap gets a cheap screen-space marker.
             _ApplyMode(unit, GLOW_MODE_SPRITE)
             sprites.append(unit)
-        else:
-            # Overflow already visible on screen: model is enough, skip outline.
-            _ApplyMode(unit, GLOW_MODE_NONE)
 
     _sprite_units = sprites
 
