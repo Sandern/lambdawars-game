@@ -1,12 +1,9 @@
 """Client-side unit team-color glow manager (from lw_1.4-glow_settings).
 
-Budget: up to cl_unit_glow_max_studio (default 40) nearest/selected on-screen units
-keep the expensive studio bloom outline. Every other on-screen unit uses a cheap
-screen-space icon (HUD, no depth test), including units behind buildings such as
-build_comb_hq. FOW / off-screen units drop glow entirely.
-
-Engine glow_outline_style / glow_outline_half_res further cheapen whatever studio
-glows remain registered.
+At or under cl_unit_glow_max_studio (default 40) on-screen units, each keeps the
+studio bloom outline. Above that count, every on-screen unit switches to a cheap
+screen-space marker (HUD, no depth test), including units behind buildings such
+as build_comb_hq. FOW / off-screen units drop glow entirely.
 """
 from srcbase import Color
 from srcbuiltins import RegisterTickMethod, UnregisterTickMethod, IsTickMethodRegistered
@@ -18,7 +15,7 @@ from core.signals import postlevelshutdown
 
 cl_unit_glow_max_studio = ConVar(
     'cl_unit_glow_max_studio', '40', FCVAR_ARCHIVE,
-    'Max on-screen units that keep studio outline glow; above this, hidden units use through-building icons.')
+    'On-screen unit count at or under which studio outline glow is used. Above this, every on-screen unit is a screen-space marker.')
 cl_unit_glow_cull = ConVar(
     'cl_unit_glow_cull', '1', FCVAR_ARCHIVE,
     'Cull unit team-color glow for fog-of-war and off-screen units.')
@@ -32,6 +29,7 @@ GLOW_MODE_SPRITE = 2
 
 _wanted = set()
 _sprite_units = []
+_in_glow_update = False
 
 
 def _UnitAlive(unit):
@@ -84,14 +82,15 @@ def SetWanted(unit, wanted):
         _wanted.add(handle)
         unit._unitglow_wanted = True
         _EnsureTick()
-        # Provisional studio only while under the 40-unit budget. Never register
-        # studio glow for overflow spawns even for one frame (avoids 2x-model spike).
-        if (not cl_unit_glow_cull.GetBool() or
-                len(_wanted) < cl_unit_glow_max_studio.GetInt()):
+        cap = max(0, cl_unit_glow_max_studio.GetInt())
+        # Studio only while the on-screen budget can still hold every wanted unit.
+        # Crossing the cap demotes the units already on studio glow immediately.
+        if not cl_unit_glow_cull.GetBool() or len(_wanted) <= cap:
             _ApplyMode(unit, GLOW_MODE_STUDIO)
         else:
-            # Stay NONE until UpdateGlowVisibility assigns studio/icon slots.
             _ApplyMode(unit, GLOW_MODE_NONE)
+            if len(_wanted) == cap + 1 and not _in_glow_update:
+                UpdateGlowVisibility()
     else:
         _wanted.discard(handle)
         unit._unitglow_wanted = False
@@ -110,6 +109,17 @@ def _EnsureTick():
 
 
 def UpdateGlowVisibility():
+    global _sprite_units, _in_glow_update
+    if _in_glow_update:
+        return
+    _in_glow_update = True
+    try:
+        _UpdateGlowVisibilityBody()
+    finally:
+        _in_glow_update = False
+
+
+def _UpdateGlowVisibilityBody():
     global _sprite_units
 
     if not cl_unit_glow_cull.GetBool():
@@ -153,15 +163,16 @@ def UpdateGlowVisibility():
     candidates.sort()
     max_studio = max(0, cl_unit_glow_max_studio.GetInt())
     sprites = []
+    # lw_1.4: once the army no longer fits the studio budget, nobody keeps the
+    # bloom outline. The first 40 staying on studio is what still glowed.
+    markers_only = len(candidates) > max_studio
 
-    for i, (_sel, _dist, unit) in enumerate(candidates):
-        if i < max_studio:
-            # Keep full studio outline for the priority budget.
-            _ApplyMode(unit, GLOW_MODE_STUDIO)
-        else:
-            # lw_1.4: everyone past the studio cap gets a cheap screen-space marker.
+    for _sel, _dist, unit in candidates:
+        if markers_only:
             _ApplyMode(unit, GLOW_MODE_SPRITE)
             sprites.append(unit)
+        else:
+            _ApplyMode(unit, GLOW_MODE_STUDIO)
 
     _sprite_units = sprites
 
