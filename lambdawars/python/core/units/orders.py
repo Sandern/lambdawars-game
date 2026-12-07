@@ -27,7 +27,7 @@ coverspotsearchmaxunits = 15
 
 # Spread big army move issuance across ticks to avoid Networking/VGUI spikes.
 wars_order_batch_size = ConVar(
-    'wars_order_batch_size', '32', FCVAR_ARCHIVE | FCVAR_REPLICATED,
+    'wars_order_batch_size', '16', FCVAR_ARCHIVE | FCVAR_REPLICATED,
     'Units to issue group-move orders to per tick (closest to landmark first). 0 = all at once.')
 
 _pending_move_batches = []
