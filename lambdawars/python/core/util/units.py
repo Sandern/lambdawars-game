@@ -172,10 +172,9 @@ class UnitProjector(object):
             # TODO: Solve this nicer
             return
 
-        # Finally order each unit
-        # We look ahead a bit for better positions
-        # We do this by looking at the dot product between the target position-unit and the midpoints line
-        # If aligned closer with the midpoint line, then that position is better for the unit.
+        # Pair each unit with a formation slot, then issue (derived classes may
+        # reorder/batch via IssueUnitMoves).
+        pairs = []
         for i in range(0, len(unitratios)):
             unit, ratio1, unittestpos1 = unitratios[i]
 
@@ -205,11 +204,18 @@ class UnitProjector(object):
                     bestratio = ratio2
 
             position, ratio2 = positionratios.pop(bestj)
+            pairs.append((unit, position))
+
+        self.IssueUnitMoves(pairs)
+
+    def IssueUnitMoves(self, pairs):
+        """Issue move commands for (unit, position) pairs. Override to batch/reorder."""
+        for unit, position in pairs:
             self.ExecuteUnitForPosition(unit, position)
 
-        def ExecuteUnitForPosition(self, unit, position):
-            """ To be implemented by derived classes. """
-            pass
+    def ExecuteUnitForPosition(self, unit, position):
+        """ To be implemented by derived classes. """
+        pass
 
     # TODO: Must have an offset when generating positions from the ground mouse position.
     offset = Vector(0, 0, 48.0)
