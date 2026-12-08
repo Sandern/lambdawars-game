@@ -34,4 +34,3 @@ if isserver:
     from .intention import BaseAction, BaseBehavior
 else:
     from . import unitglow
-

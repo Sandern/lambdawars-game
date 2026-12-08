@@ -1604,7 +1604,6 @@ class UnitBaseCombat(BaseClass):
                 else:
                     self.DisableTeamColorGlow()
                 return
-
             if self.glowidx != None:
                 glowobjectmanager.UnregisterGlowObject(self.glowidx)
                 self.glowidx = None

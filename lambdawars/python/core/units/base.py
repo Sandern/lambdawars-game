@@ -1538,6 +1538,16 @@ class UnitBaseShared(object):
             from .unitglow import SetWanted
             SetWanted(self, False)
             
+
+        def EnableTeamColorGlow(self):
+            """Overrides C++ team glow with FOW/off-screen culling + army-count sprites."""
+            from .unitglow import SetWanted
+            SetWanted(self, True)
+
+        def DisableTeamColorGlow(self):
+            from .unitglow import SetWanted
+            SetWanted(self, False)
+
         def UpdateTeamColorGlow(self):
             if self.UseTeamColorGlow():
                 self.EnableTeamColorGlow()
