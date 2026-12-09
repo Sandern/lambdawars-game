@@ -178,6 +178,8 @@ class UnitVortigaunt(BaseClass):
             self.ClearBeams()
             self.ClearHandGlow()
              
+        _combat_scan = 0
+
         def IsInCombat(self):
             """ Tests if this unit is considered as being in combat. """
             outofcombattime = 4.0
@@ -192,10 +194,25 @@ class UnitVortigaunt(BaseClass):
                 for antlion in antlions:
                     if antlion and (antlion.enemy or gpGlobals.curtime - antlion.lasttakedamage < outofcombattime):
                         return True
-                            
-            # Nearby "others" shouldn't be engaging enemies
-            others = self.senses.GetOthers()
-            for other in others:
+
+            # A packed group of these used to build a Python list of every
+            # neighbor on every think (141 units x ~140 neighbors, 10 times a
+            # second). Walk a short window of the sense list instead. The
+            # whole set is still covered, just not on a single think.
+            senses = self.senses
+            attacked = senses.GetNearestAttackedFriendly()
+            if attacked and gpGlobals.curtime - attacked.lasttakedamage < outofcombattime:
+                return True
+
+            count = senses.CountSeenOther()
+            if count <= 0:
+                return False
+
+            window = 8 if count > 8 else count
+            start = self._combat_scan % count
+            self._combat_scan = start + window
+            for n in range(window):
+                other = senses.GetOther((start + n) % count)
                 if other and (other.enemy or gpGlobals.curtime - other.lasttakedamage < outofcombattime):
                     return True
                         
