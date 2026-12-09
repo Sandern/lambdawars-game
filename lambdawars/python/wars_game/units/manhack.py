@@ -1,5 +1,5 @@
 from srcbase import *
-from vmath import (Vector, vec3_origin, QAngle, AngularImpulse, SimpleSplineRemapVal, CrossProduct, VectorNormalize, 
+from vmath import (Vector, vec3_origin, QAngle, AngularImpulse, SimpleSplineRemapVal, CrossProduct, VectorNormalize,
                    VectorAdd, RandomVector, DotProduct, VectorSubtract, VectorAngles)
 import random
 from core.units import UnitInfo, UnitBaseCombat as BaseClass, UnitBaseAirLocomotion
@@ -11,16 +11,17 @@ from math import ceil
 if isserver:
     from core.units import UnitCombatAirNavigator, BaseAction
     from physics import CalculateDefaultPhysicsDamage, PhysCallbackDamage, FVPHYSICS_PLAYER_HELD
-    from entities import (CTakeDamageInfo, GetWorldEntity, CalculateMeleeDamageForce, SpawnBlood, 
+    from entities import (CTakeDamageInfo, GetWorldEntity, CalculateMeleeDamageForce, SpawnBlood,
                          CSprite, PropBreakablePrecacheAll, FClassnameIs, g_vecAttackDir, PropBreakableCreateAll, D_HT)
     from utils import UTIL_Remove, UTIL_ScaleForGravity, UTIL_TraceHull, trace_t, UTIL_DecalTrace, UTIL_TraceLine
-    from gameinterface import CBroadcastRecipientFilter
+    from gameinterface import CBroadcastRecipientFilter, CPVSFilter
     from te import CEffectData, DispatchEffect, te
 else:
+    from entities import SHOULDTRANSMIT_START, SHOULDTRANSMIT_END
     from sound import CSoundEnvelopeController
     from gameinterface import CPASAttenuationFilter
 
-MANHACK_GIB_COUNT = 5 
+MANHACK_GIB_COUNT = 5
 MANHACK_INGORE_WATER_DIST = 384
 
 # Sound stuff
@@ -53,7 +54,7 @@ class UnitManhack(BaseClass):
     LocomotionClass = UnitBaseAirLocomotion
     if isserver:
         NavigatorClass = UnitCombatAirNavigator
-    
+
     def __init__(self):
         super().__init__()
         self.savedrop = 2048.0
@@ -68,7 +69,7 @@ class UnitManhack(BaseClass):
             self.PrecacheModel("models/manhack.mdl")
             self.PrecacheModel(MANHACK_GLOW_SPRITE)
             PropBreakablePrecacheAll("models/manhack.mdl")
-            
+
             self.PrecacheScriptSound("NPC_Manhack.Die")
             self.PrecacheScriptSound("NPC_Manhack.Bat")
             self.PrecacheScriptSound("NPC_Manhack.Grind")
@@ -86,28 +87,28 @@ class UnitManhack(BaseClass):
 
             super().Precache()
 
-    def Spawn(self):    
+    def Spawn(self):
         super().Spawn()
-        
+
         self.locomotion.desiredheight = 52.0
         self.locomotion.maxheight = 480.0
         self.locomotion.flynoiserate = 48.0
         self.locomotion.flynoisez = 24.0
-        
+
         self.SetBloodColor(DONT_BLEED)
-        
+
         if isserver:
             self.navigator.usesimplifiedroutebuilding = False
-        
+
             self.nextenginesoundtime = gpGlobals.curtime
             self.watersuspendtime = gpGlobals.curtime
-            
+
             self.SetBodygroup(self.MANHACK_BODYGROUP_BLADE, self.MANHACK_BODYGROUP_ON)
             self.SetBodygroup(self.MANHACK_BODYGROUP_BLUR, self.MANHACK_BODYGROUP_ON)
-            
+
             self.StartEye()
             self.BladesInit()
-    
+
     if isserver:
         def UpdateOnRemove(self):
             self.DestroySmokeTrail()
@@ -116,13 +117,13 @@ class UnitManhack(BaseClass):
 
         def UnitThink(self):
             super().UnitThink()
-            
+
             self.PlayFlySound()
             self.CheckCollisions(self.think_freq)
-            
+
         def BladesInit(self):
             if not self.bladesactive:
-                # manhack is packed up, so has no power of its own. 
+                # manhack is packed up, so has no power of its own.
                 # don't start the engine sounds.
                 # make us fall a little slower than we should, for visual's sake
                 self.SetGravity(UTIL_ScaleForGravity(400))
@@ -132,7 +133,7 @@ class UnitManhack(BaseClass):
                 engineSound = False if (self.GetSpawnFlags() & self.SF_NPC_GAG) else True
                 self.StartEngine(engineSound)
                 #SetActivity( ACT_FLY )
-                
+
         def StartEngine(self, fStartSound):
             """ Crank up the engine! """
             if fStartSound:
@@ -167,13 +168,13 @@ class UnitManhack(BaseClass):
             self.enginepitch1time = gpGlobals.curtime
             self.enginepitch2 = -1
             self.enginepitch2time = gpGlobals.curtime
-            
+
         def ShouldGib(self, info):
             return self.gib
-            
+
         def PlayerHasMegaPhysCannon(self):
             return False
-            
+
         def HasPhysicsAttacker(self, dt):
             # If the player is holding me now, or I've been recently thrown
             # then return a pointer to that player
@@ -203,7 +204,7 @@ class UnitManhack(BaseClass):
                 # self can happen if self entity is a func_breakable, and can't move.
                 # Use the velocity of the entity that hit us instead.
                 damageForce = 2.0 * pEvent.postVelocity[not index] * pEvent.pObjects[not index].GetMass()
-            
+
             assert(damageForce != vec3_origin)
             dmgInfo = CTakeDamageInfo(pOther, pOther, damageForce, damagePos, flDamage, DMG_CRUSH)
             self.TakeDamage(dmgInfo)
@@ -280,7 +281,7 @@ class UnitManhack(BaseClass):
 
             if pOther.GetMoveType() == MOVETYPE_VPHYSICS:
                 self.HitPhysicsObject( pOther )
-            
+
             super().VPhysicsShadowCollision( index, pEvent )
 
         def CrashTouch(self, pOther):
@@ -308,10 +309,10 @@ class UnitManhack(BaseClass):
             pSmokeTrail.spawnradius	= 5
             pSmokeTrail.m_minspeed		= 15
             pSmokeTrail.m_maxspeed		= 25
-            
+
             pSmokeTrail.m_startcolor = Vector(0.4, 0.4, 0.4)
             pSmokeTrail.endcolor = Vector(0, 0, 0)
-            
+
             pSmokeTrail.SetLifetime(-1)
             pSmokeTrail.FollowEntity(self)
 
@@ -354,19 +355,19 @@ class UnitManhack(BaseClass):
             """ Computes the slice bounce velocity """
             if pHitEntity.IsAlive() and FClassnameIs( pHitEntity, "func_breakable_surf" ):
                 # We want to see if the manhack hits a breakable pane of glass. To keep from checking
-                # The classname of the HitEntity on each impact, we only do this check if we hit 
+                # The classname of the HitEntity on each impact, we only do this check if we hit
                 # something that's alive. Anyway, prevent the manhack bouncing off the pane of glass,
                 # since this impact will shatter the glass and let the manhack through.
                 return
 
             vecDir = Vector()
-            
+
             # If the manhack isn't bouncing away from whatever he sliced, force it.
             VectorSubtract(self.WorldSpaceCenter(), pHitEntity.WorldSpaceCenter(), vecDir)
             VectorNormalize(vecDir)
             vecDir *= 200
             vecDir[2] = 0.0
-            
+
             # Knock it away from us
             if self.VPhysicsGetObject() != None:
                 self.VPhysicsGetObject().ApplyForceOffset(vecDir * 4, self.GetAbsOrigin())
@@ -382,14 +383,14 @@ class UnitManhack(BaseClass):
             dir = (tr.endpos - tr.startpos)
             if dir == vec3_origin:
                 dir = tr.ent.GetAbsOrigin() - self.GetAbsOrigin()
-                
+
              # Tell AI we sliced (or tried to slice)
-            self.DispatchEvent('OnSlice', dir)  
-            
+            self.DispatchEvent('OnSlice', dir)
+
             # Don't hurt the player if I'm in water
             if self.GetWaterLevel() > 0 and pHitEntity.IsPlayer():
                 return
-                
+
             # Can't do damage within nextattacktime
             if gpGlobals.curtime < self.nextattacktime:
                 return
@@ -413,12 +414,12 @@ class UnitManhack(BaseClass):
 
             #if pHitEntity.IsPlayer():
             #    flDamage *= 2.0
-            
+
             # Held manhacks do more damage
             #if self.IsHeldByPhyscannon():
                 # Deal 100 damage/sec
                 #flDamage = 100.0 * flInterval
-            
+
             '''
             #elif pHitEntity.IsNPC() and self.HasPhysicsAttacker(self.MANHACK_SMASH_TIME):
             #    extern ConVar sk_combine_guard_health
@@ -458,7 +459,7 @@ class UnitManhack(BaseClass):
                 data.angles = self.GetAbsAngles()
 
                 VectorNormalize(velocity)
-                
+
                 data.normal = (tr.plane.normal + velocity) * 0.5
 
                 DispatchEffect("ManhackSparks", data)
@@ -478,7 +479,7 @@ class UnitManhack(BaseClass):
 
             # Reset our state and give the player time to react
             #self.StopBurst( True )
-            
+
         def Bump(self, pHitEntity, flInterval, tr):
             """ We've touched something solid. Just bump it. """
             if not self.VPhysicsGetObject():
@@ -507,7 +508,7 @@ class UnitManhack(BaseClass):
                 #    floorZ = self.GetFloorZ(self.GetAbsOrigin())
                 #    if (abs(self.GetAbsOrigin().z - floorZ) < 36)
                 #        moveVec.z = 0
-                        
+
                 myUp = Vector()
                 self.VPhysicsGetObject().LocalToWorldVector(myUp, Vector( 0.0, 0.0, 1.0 ))
 
@@ -520,7 +521,7 @@ class UnitManhack(BaseClass):
                     data.angles = self.GetAbsAngles()
 
                     VectorNormalize( velocity )
-                    
+
                     data.normal = ( tr.plane.normal + velocity ) * 0.5
 
                     DispatchEffect( "ManhackSparks", data )
@@ -528,7 +529,7 @@ class UnitManhack(BaseClass):
                     filter = CBroadcastRecipientFilter()
 
                     te.DynamicLight( filter, 0.0, self.GetAbsOrigin(), 255, 180, 100, 0, 50, 0.3, 150 )
-                    
+
                     # add some spin, but only if we're not already going fast..
                     vecVelocity = Vector()
                     vecAngVelocity = AngularImpulse()
@@ -538,7 +539,7 @@ class UnitManhack(BaseClass):
                         #torque = myUp * (1000 - flDot * 10)
                         torque = myUp * (1000 - flDot * 2)
                         self.VPhysicsGetObject().ApplyTorqueCenter( torque )
-                    
+
                     if not (self.GetSpawnFlags() & self.SF_NPC_GAG):
                         self.EmitSound( "NPC_Manhack.Grind" )
 
@@ -551,7 +552,7 @@ class UnitManhack(BaseClass):
                         # Leave decal only if colliding horizontally
                         if (DotProduct(Vector(0,0,1),decalTrace.plane.normal)<0.5) and (DotProduct(Vector(0,0,-1),decalTrace.plane.normal)<0.5):
                             UTIL_DecalTrace( decalTrace, "ManhackCut" )
-                
+
                 # See if we will not have a valid surface
                 if tr.allsolid or tr.startsolid:
                     # Build a fake reflection back along our current velocity because we can't know how to reflect off
@@ -594,7 +595,7 @@ class UnitManhack(BaseClass):
             physobj = self.VPhysicsGetObject()
             if not physobj:
                 return
-            
+
             vecTraceDir = Vector()
             vecCheckPos = Vector()
             physobj.GetVelocity(vecTraceDir, None)
@@ -607,13 +608,13 @@ class UnitManhack(BaseClass):
                         vecTraceDir *= 40.0
 
             VectorAdd(self.GetAbsOrigin(), vecTraceDir, vecCheckPos)
-            
+
             tr = trace_t()
             pHitEntity = None
-            
-            UTIL_TraceHull( self.GetAbsOrigin(), 
-                            vecCheckPos, 
-                            self.WorldAlignMins(), 
+
+            UTIL_TraceHull( self.GetAbsOrigin(),
+                            vecCheckPos,
+                            self.WorldAlignMins(),
                             self.WorldAlignMaxs(),
                             self.movecollisionmask,
                             self,
@@ -629,10 +630,10 @@ class UnitManhack(BaseClass):
                     #Msg("Ignoring!\n")
                     return
 
-                if (pHitEntity != None and 
-                     pHitEntity.takedamage == DAMAGE_YES and 
+                if (pHitEntity != None and
+                     pHitEntity.takedamage == DAMAGE_YES and
                      gpGlobals.curtime > self.watersuspendtime):
-                
+
                     # Slice self thing
                     self.Slice(pHitEntity, flInterval, tr)
                     self.bladespeed = 20.0
@@ -659,17 +660,17 @@ class UnitManhack(BaseClass):
                     self.enginepitch2 = MANHACK_WATER_PITCH2
                     self.enginepitch2time = gpGlobals.curtime + 0.5
                     self.dirtypitch = False
-            
+
             # Spin sound based on distance from enemy (unless we're crashing)
             elif self.enemy and self.IsAlive():
                 if flEnemyDist < MANHACK_PITCH_DIST1:
                     # recalculate pitch.
-                    flDistFactor = min( 1.0, 1 - flEnemyDist / MANHACK_PITCH_DIST1 ) 
-                    iPitch1 = MANHACK_MIN_PITCH1 + ( ( MANHACK_MAX_PITCH1 - MANHACK_MIN_PITCH1 ) * flDistFactor) 
+                    flDistFactor = min( 1.0, 1 - flEnemyDist / MANHACK_PITCH_DIST1 )
+                    iPitch1 = MANHACK_MIN_PITCH1 + ( ( MANHACK_MAX_PITCH1 - MANHACK_MIN_PITCH1 ) * flDistFactor)
 
                     # NOTE: MANHACK_PITCH_DIST2 must be < MANHACK_PITCH_DIST1
-                    flDistFactor = min( 1.0, 1 - flEnemyDist / MANHACK_PITCH_DIST2 ) 
-                    iPitch2 = MANHACK_MIN_PITCH2 + ( ( MANHACK_MAX_PITCH2 - MANHACK_MIN_PITCH2 ) * flDistFactor) 
+                    flDistFactor = min( 1.0, 1 - flEnemyDist / MANHACK_PITCH_DIST2 )
+                    iPitch2 = MANHACK_MIN_PITCH2 + ( ( MANHACK_MAX_PITCH2 - MANHACK_MIN_PITCH2 ) * flDistFactor)
 
                     self.enginepitch1 = int(iPitch1)
                     self.enginepitch1time = gpGlobals.curtime + 0.1
@@ -683,8 +684,8 @@ class UnitManhack(BaseClass):
                     self.enginepitch2 = MANHACK_MIN_PITCH2
                     self.enginepitch2time = gpGlobals.curtime + 0.2
                     self.dirtypitch = False
-                
-            
+
+
             # If no enemy just play low sound
             elif self.IsAlive() and self.dirtypitch:
                 self.enginepitch1 = MANHACK_MIN_PITCH1
@@ -704,8 +705,8 @@ class UnitManhack(BaseClass):
             # turn off the blur!
             self.SetBodygroup(self.MANHACK_BODYGROUP_BLUR, self.MANHACK_BODYGROUP_OFF)
 
-            filter = CBroadcastRecipientFilter()
-            
+            filter = CPVSFilter(self.GetAbsOrigin())
+
             # Sparks
             for i in range(0, 3):
                 sparkPos = self.GetAbsOrigin()
@@ -713,7 +714,7 @@ class UnitManhack(BaseClass):
                 sparkPos.y += random.uniform(-12,12)
                 sparkPos.z += random.uniform(-12,12)
                 te.Sparks(filter, 0.0, sparkPos, 2, 1, None)
-            
+
             # Light
             te.DynamicLight(filter, 0.0, self.GetAbsOrigin(), 255, 180, 100, 0, 100, 0.1, 0 )
             if self.enginepitch1 < 0:
@@ -726,13 +727,13 @@ class UnitManhack(BaseClass):
                 self.gib = True
             else:
                 self.gib = False
-                
+
                 #FIXME: These don't stay with the ragdolls currently -- jdw
                 # Long fadeout on the sprites!!
                 self.KillSprites(0.0)
 
             super().Event_Killed( info )
-        
+
         def HitPhysicsObject(self, pOther):
             pOtherPhysics = pOther.VPhysicsGetObject()
             pos = Vector()
@@ -791,7 +792,7 @@ class UnitManhack(BaseClass):
                 m_hLightTrail.FadeAndDie( flDelay )
                 m_hLightTrail = None
             '''
-        
+
         def ShowHostile(self, hostile=True):
             if self.showinghostile == hostile:
                 return
@@ -803,13 +804,13 @@ class UnitManhack(BaseClass):
                 self.EmitSound( "NPC_Manhack.ChargeAnnounce" )
             else:
                 self.EmitSound( "NPC_Manhack.ChargeEnd" )
-                
+
         def StartEye(self):
             #Create our Eye sprite
             if self.eyeglow == None:
                 self.eyeglow = CSprite.SpriteCreate(MANHACK_GLOW_SPRITE, self.GetLocalOrigin(), False)
                 self.eyeglow.SetAttachment(self, self.LookupAttachment( "Eye" ))
-                
+
                 if self.hackedbyalyx:
                     self.eyeglow.SetTransparency(kRenderTransAdd, 0, 255, 0, 128, kRenderFxNoDissipation)
                     self.eyeglow.SetColor(0, 255, 0)
@@ -836,7 +837,7 @@ class UnitManhack(BaseClass):
                 self.lightglow.SetBrightness( 164, 0.1 )
                 self.lightglow.SetScale( 0.25, 0.1 )
                 self.lightglow.SetAsTemporary()
-                
+
         def SetEyeState(self, state):
             # Make sure we're active
             self.StartEye()
@@ -848,13 +849,13 @@ class UnitManhack(BaseClass):
                     self.eyeglow.SetScale( 0.15, 0.1 )
                     self.eyeglow.SetBrightness( 164, 0.1 )
                     self.eyeglow.renderfx = kRenderFxStrobeFast
-                
+
                 if self.lightglow:
                     self.lightglow.SetColor( 255, 128, 0 )
                     self.lightglow.SetScale( 0.15, 0.1 )
                     self.lightglow.SetBrightness( 164, 0.1 )
                     self.lightglow.renderfx = kRenderFxStrobeFast
-                    
+
                 self.EmitSound("NPC_Manhack.Stunned")
             elif state == self.MANHACK_EYE_STATE_CHARGE:
                     if self.eyeglow:
@@ -880,12 +881,30 @@ class UnitManhack(BaseClass):
             else:
                 if self.eyeglow:
                     self.eyeglow.renderfx = kRenderFxNone
-                    
+
     if isclient:
+        def ShouldDraw(self):
+            draw = super().ShouldDraw()
+
+            if not draw or self.IsDormant() or not self.FOWShouldShow():
+                self.SoundShutdown()
+            else:
+                self.SoundInit()
+
+            return draw
+
+        def NotifyShouldTransmit(self, state):
+            super().NotifyShouldTransmit(state)
+
+            if state == SHOULDTRANSMIT_END:
+                self.SoundShutdown()
+            elif state == SHOULDTRANSMIT_START:
+                self.SoundInit()
+
         def OnDataChanged(self, type):
             super().OnDataChanged(type)
-            
-            if (self.enginepitch1 < 0) or (self.enginepitch2 < 0):
+
+            if self.IsDormant() or not self.FOWShouldShow() or (self.enginepitch1 < 0) or (self.enginepitch2 < 0):
                 self.SoundShutdown()
             else:
                 self.SoundInit()
@@ -906,7 +925,10 @@ class UnitManhack(BaseClass):
 
         def SoundInit(self):
             """ Start the manhack's engine sound. """
-            if (self.enginepitch1 < 0) or (self.enginepitch2 < 0):
+            if self.IsDormant() or not self.FOWShouldShow() or (self.enginepitch1 < 0) or (self.enginepitch2 < 0):
+                return
+
+            if self.enginesound1 and self.enginesound2 and self.bladesound:
                 return
 
             # play an engine start sound!!
@@ -946,32 +968,32 @@ class UnitManhack(BaseClass):
             if self.bladesound:
                 CSoundEnvelopeController.GetController().SoundDestroy( self.bladesound )
                 self.bladesound = None
-                
+
     def StartMeleeAttack(self, enemy):
         self.nextattacktime = gpGlobals.curtime + self.unitinfo.AttackMelee.attackspeed
         return False
     def RepairStep(self, intervalamount, repairhpps):
         if self.health >= self.maxhealth:
             return True
-            
+
         # Cap speed at four or more workers
         n = len(self.constructors)
         if n > 1:
             intervalamount *= (1 + ((n - 1) ** 0.5)) / n
-            
+
         self.health += int(ceil(intervalamount*repairhpps))
         self.health = min(self.health, self.maxhealth)
         if self.health >= self.maxhealth:
             self.OnHealed()
             return True
-        return False  
+        return False
     def OnHealed(self):pass
     def NeedsUnitConstructing(self, unit=None):
         return True
     repairable = True
     constructors = SetField(networked=True, save=False)
     constructability = 'combine_repair'
-        
+
     # Animation state
     animconfig = UnitAnimConfig(
         maxbodyyawdegrees=90.0,
@@ -982,7 +1004,7 @@ class UnitManhack(BaseClass):
         def __init__(self, *args, **kwargs):
             super().__init__(*args, **kwargs)
             self.playfallactinair = False
-        
+
     if isserver:
          class BehaviorGenericClass(BaseClass.BehaviorGenericClass):
             class ActionAttack(BaseClass.BehaviorGenericClass.ActionAttack):
@@ -992,30 +1014,30 @@ class UnitManhack(BaseClass):
                 def OnStart(self):
                     self.last_moveaway = gpGlobals.curtime
                     return super().OnStart()
-                    
+
                 def Update(self):
                     outer = self.outer
                     enemy = self.enemy
 
                     if not outer.IsValidEnemy(enemy):
                         return self.Done('Lost enemy')
-                    
+
                     # Might be waiting until moving closer until we are under attack or until we have LOS
                     if self.waitmoveuntilunderattack and (self.atgoal or (gpGlobals.curtime - outer.lastenemyattack) < 2.0 or outer.FastLOSCheck(enemy.WorldSpaceCenter())):
                         self.ClearWaitMoveUntilUnderAttack()
 
                     if self.last_dir and self.outer.mv.HasBlocker(self.outer.enemy):
                         return self.OnSlice(self.last_dir)
-                        
+
                     vel = outer.GetAbsVelocity().Length()
                     if vel < 20.0 and self.last_moveaway + 0.5 < gpGlobals.curtime:
                         if not self.last_dir:
                             self.last_dir = enemy.GetAbsOrigin() - outer.GetAbsOrigin()
                         outer.SetNavIgnore(2.0) # Temporary ignore other units
                         return self.OnSlice(self.last_dir)
-                            
+
                     return super().Update()
-                
+
                 def OnSlice(self, dir):
                     self.last_dir = Vector(dir)
                     self.last_dir.z = 0
@@ -1052,29 +1074,29 @@ class UnitManhack(BaseClass):
                     Does nothing. """
                 def OnStart(self):
                     self.outer.aimoving = True
-                    
+
                 def OnEnd(self):
                     self.outer.aimoving = False
-                    
+
                 def Release(self):
                     return self.ChangeTo(self.behavior.ActionIdle, 'Released!')
-                    
+
     # Activity list
     activitylist = list(BaseClass.activitylist)
     activitylist.extend([
         'ACT_MANHACK_UNPACK',
     ])
-    
+
     # Activity translation table
     acttables = {
         Activity.ACT_IDLE : Activity.ACT_FLY,
         Activity.ACT_RUN : Activity.ACT_FLY,
     }
-    
+
     selectionparticlename = 'unit_circle_ground'
     cancappcontrolpoint = False
     jumpheight = 0
-    
+
     movecollisionmask = MASK_NPCSOLID
     smoketrail = None
     hackedbyalyx = False
@@ -1097,12 +1119,12 @@ class UnitManhack(BaseClass):
     enginesound1 = None
     enginesound2 = None
     bladesound = None
-    
+
     enginepitch1 = IntegerField(value=-1, networked=True, propname='propint1')
     enginepitch1time = FloatField(value=0.0, networked=True, propname='propfloat1')
     enginepitch2 = IntegerField(value=-1, networked=True, propname='propint2')
     enginepitch2time = FloatField(value=0.0, networked=True, propname='propfloat2')
-    
+
     # Spawn flags
     spawnflags = FlagsField(keyname='spawnflags', flags=[
                             ('SF_NPC_GAG', (1 << 1), False),
@@ -1112,12 +1134,12 @@ class UnitManhack(BaseClass):
                             ('SF_MANHACK_CARRIED', (1 << 19), False),  # Being carried by a metrocop
                             ('SF_MANHACK_NO_DANGER_SOUNDS', (1 << 20), False)],
                             cppimplemented=True)
-        
+
     MANHACK_EYE_STATE_IDLE = 0
     MANHACK_EYE_STATE_CHASE = 1
     MANHACK_EYE_STATE_CHARGE = 2
     MANHACK_EYE_STATE_STUNNED = 3
-    
+
     MANHACK_BODYGROUP_BLADE = 1
     MANHACK_BODYGROUP_BLUR = 2
     MANHACK_BODYGROUP_OFF = 0
@@ -1139,14 +1161,14 @@ class ManhackInfo(UnitInfo):
     maxspeed = 328.0
     viewdistance = 896
     displayname = '#CombManhack_Name'
-    description = '#CombManhack_Description' 
+    description = '#CombManhack_Description'
     image_name = 'vgui/combine/units/unit_manhack'
     modelname = 'models/manhack.mdl'
     attributes = ['mechanic', 'slash']
     hulltype = 'HULL_TINY_CENTERED'
     #accuracy = 2.0
     #sai_hint = set(['sai_unit_support'])
-    
+
     class AttackMelee(UnitInfo.AttackMelee):
         maxrange = 0.0
         damage = 5

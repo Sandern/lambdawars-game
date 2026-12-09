@@ -11,19 +11,34 @@ from fields import StringField, EHandleField, FloatField, BooleanField
 from playermgr import relationships
 import ndebugoverlay
 if isserver:
-    from entities import CreateEntityByName, DispatchSpawn, FL_EDICT_ALWAYS, CTakeDamageInfo, D_HT
+    from entities import CreateEntityByName, DispatchSpawn, CTakeDamageInfo, D_HT, FOWFLAG_HIDDEN, FOWFLAG_NOTRANSMIT
     from utils import UTIL_SetSize, UTIL_EntitiesInBox, UTIL_SetOrigin
     
 @entity('projectile_homing', networked=True)
 class HomingProjectile(BaseClass):
     """Projectile entity that steers toward a target. Always hits the target."""
-    def UpdateTransmitState(self):
-        return self.SetTransmitState(FL_EDICT_ALWAYS)
-        
     projfx = None
+
+    if isclient:
+        def ShouldDraw(self):
+            draw = super().ShouldDraw()
+            if not draw or self.IsDormant() or not self.FOWShouldShow():
+                if self.projfx:
+                    self.projfx.StopEmission()
+                    self.projfx = None
+            elif not self.projfx and self.particleeffect and self.projtarget:
+                self.OnParticleEffectChanged()
+            return draw
+
     def OnDataChanged(self, type):
         """Client update hook used to keep the particle trail in sync."""
         super().OnDataChanged(type)
+
+        if self.IsDormant() or not self.FOWShouldShow():
+            if self.projfx:
+                self.projfx.StopEmission()
+                self.projfx = None
+            return
 
         if self.projfx:
             self.UpdateLastKnowOrigin()
@@ -37,6 +52,12 @@ class HomingProjectile(BaseClass):
                 
     def OnParticleEffectChanged(self):
         """(Client) Create or clear the homing particle effect if settings change."""
+        if self.IsDormant() or not self.FOWShouldShow():
+            if self.projfx:
+                self.projfx.StopEmission()
+                self.projfx = None
+            return
+
         if self.particleeffect and self.projtarget:
             prop = self.ParticleProp()
             
@@ -74,6 +95,7 @@ class HomingProjectile(BaseClass):
             """Initialize collision, model, and trigger/think behavior."""
             self.health = 1
             self.Precache()
+            self.AddFOWFlags(FOWFLAG_HIDDEN | FOWFLAG_NOTRANSMIT)
 
             self.SetCollisionGroup(self.CalculateIgnoreOwnerCollisionGroup())
 
