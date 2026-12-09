@@ -90,6 +90,7 @@ class UnitManhack(BaseClass):
         super().Spawn()
         
         self.locomotion.desiredheight = 52.0
+        self.locomotion.maxheight = 480.0
         self.locomotion.flynoiserate = 48.0
         self.locomotion.flynoisez = 24.0
         

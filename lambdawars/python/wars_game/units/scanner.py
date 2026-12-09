@@ -37,6 +37,7 @@ class UnitBaseScanner(BaseClass):
         
         self.SetBloodColor(DONT_BLEED)
         self.locomotion.desiredheight = 370.0
+        self.locomotion.maxheight = 420.0
         self.locomotion.flynoiserate = 32.0
         self.locomotion.flynoisez = 24.0
 

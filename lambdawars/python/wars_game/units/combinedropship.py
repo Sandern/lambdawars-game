@@ -345,6 +345,7 @@ class UnitCombineDropship(BaseClass):
         super().Spawn()
 
         self.locomotion.desiredheight = 600.0
+        self.locomotion.maxheight = 650.0
         #self.ammotype = GetAmmoDef().Index("CombineCannon")
         self.SetCollisionGroup(WARS_COLLISION_GROUP_IGNORE_ALL_UNITS)
         

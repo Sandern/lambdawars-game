@@ -40,6 +40,7 @@ class BaseHelicopter(BaseClass):
         self.SetBloodColor(DONT_BLEED)
         
         self.locomotion.desiredheight = self.flyheight
+        self.locomotion.maxheight = self.flyheight + 50.0
         self.locomotion.flynoiserate = self.flynoiserate
         self.locomotion.flynoisez = self.flynoisez
         
@@ -121,6 +122,7 @@ class BaseHelicopter(BaseClass):
         
     def Ascend(self):
         self.locomotion.desiredheight = self.flyheight
+        self.locomotion.maxheight = self.flyheight + 50.0
         self.locomotion.flynoiserate = self.flynoiserate
         self.locomotion.flynoisez = self.flynoisez
         

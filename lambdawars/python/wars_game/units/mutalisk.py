@@ -21,6 +21,7 @@ class UnitMutalisk(BaseClass):
         super().Spawn()
         
         self.locomotion.desiredheight = 240.0
+        self.locomotion.maxheight = 300.0
         self.locomotion.flynoiserate = 64.0
         self.locomotion.flynoisez = 32.0
         
