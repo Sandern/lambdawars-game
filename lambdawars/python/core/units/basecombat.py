@@ -437,9 +437,12 @@ class UnitBaseCombat(BaseClass):
         def OnTeamColorChanged(self):
             super().OnTeamColorChanged()
             
+            teamcolor = self.GetTeamColor(True)
             # Update glow color if active
             if self.glowidx != None:
-                glowobjectmanager.SetColor(self.glowidx, self.GetTeamColor())
+                glowobjectmanager.SetColor(self.glowidx, teamcolor)
+            if self.incoverparticle:
+                self.incoverparticle.SetControlPoint(1, teamcolor)
                 
     def UpdateSensingDistance(self):
         if not self.senses:

@@ -814,8 +814,11 @@ class UnitBaseShared(object):
             c = dbplayers[self.GetOwnerNumber()].color if self.overrideteamcolor is None else self.overrideteamcolor
             self.SetTeamColor(Vector(c.r()/255.0, c.g()/255.0, c.b()/255.0))
             
+            teamcolor = self.GetTeamColor(True)
             if self.selectionparticle:
-                self.selectionparticle.SetControlPoint(self.selectionparticlecolorcp, self.GetTeamColor())
+                self.selectionparticle.SetControlPoint(self.selectionparticlecolorcp, teamcolor)
+            if self.stunnedparticle:
+                self.stunnedparticle.SetControlPoint(1, teamcolor)
 
     def CanPlayerControlUnit(self, player):
         """ Base method for checking if a player can control this unit. """

@@ -19,6 +19,8 @@ if isserver:
     from core.signals import clientactive
 else:
     from entities import C_HL2WarsPlayer
+    from gameinterface import ConVarRef
+    cl_teamcolor_relationbased = ConVarRef('cl_teamcolor_relationbased')
 
 
 #
@@ -72,6 +74,25 @@ dbplayers = PlayerDB(PlayerInfo)
 # Called by the chat hud element.
 def _GetColorForOwnerNumber(ownernumber):
     return dbplayers[ownernumber].color
+
+
+if isclient:
+    def GetOwnerTeamColor(ownernumber):
+        """ Return the display Color for an owner, respecting cl_teamcolor_relationbased. """
+        if cl_teamcolor_relationbased.GetBool():
+            player = C_HL2WarsPlayer.GetLocalHL2WarsPlayer()
+            if player:
+                localowner = player.GetOwnerNumber()
+                if localowner == ownernumber:
+                    return Color(0, 255, 0, 255)
+                d = GetPlayerRelationShip(localowner, ownernumber)
+                if d == Disposition_t.D_HT:
+                    return Color(255, 0, 0, 255)
+                elif d == Disposition_t.D_LI:
+                    return Color(255, 255, 0, 255)
+                else:
+                    return Color(153, 153, 153, 255)
+        return dbplayers[ownernumber].color
 
 # Relationship info
 #MAX_PLAYERS = 33
