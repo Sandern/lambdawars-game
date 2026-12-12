@@ -1,5 +1,6 @@
 "tutorial_annihilation_rebels"
 {
+	"displayname"	"Tutorial Annihilation Rebels"
 // minimap info
 
 	//Overview: scale 6.00, pos_x -5611, pos_y 3087

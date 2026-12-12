@@ -1,6 +1,7 @@
 //Overview: scale 24.00, pos_x -11672, pos_y 11610
 "sp_abandoned"
 {
+	"displayname"	"Abandoned"
 	// Mission information
 	"name" "Abandoned"
 	"description" "#Sp_Abandoned_MissionDescription"

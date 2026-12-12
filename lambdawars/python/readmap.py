@@ -3,6 +3,33 @@ from vmath import Vector, QAngle
 from gameinterface import GetMapHeader, LUMP_ENTITIES
 from collections import defaultdict
 import filesystem
+import kvdict
+
+_map_displayname_cache = {}
+
+
+def ClearMapDisplayNameCache():
+    """ Clear cached map display names (e.g. when rebuilding map list). """
+    _map_displayname_cache.clear()
+
+
+def GetMapDisplayName(mapname, kvres=None):
+    """ Return the human-readable display name for a map from its .res file.
+        Falls back to raw mapname if .res or displayname key is missing.
+        Optionally accepts already-loaded kvres dict to avoid re-reading disk.
+    """
+    if kvres is None and mapname in _map_displayname_cache:
+        return _map_displayname_cache[mapname]
+
+    if kvres is None:
+        maprespath = 'maps/%s.res' % (mapname)
+        if filesystem.FileExists(maprespath):
+            kvres = kvdict.LoadFileIntoDictionaries(maprespath)
+
+    customname = kvres.get('displayname', None) if kvres else None
+    displayname = customname.strip() if isinstance(customname, str) and customname.strip() else mapname
+    _map_displayname_cache[mapname] = displayname
+    return displayname
 
 def ParseMapEntitiesToBlocks(mapname):
     """ Read all entity blocks from a map.

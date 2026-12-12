@@ -1,5 +1,6 @@
 "hlw_outland"
 {
+	"displayname"	"Outland"
     // minimap info
 	"material"	"overviews/hlw_outland"	// texture file
 	"pos_x"		"-10981"	// X coordinate,

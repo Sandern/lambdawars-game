@@ -1,5 +1,6 @@
 "hlw_uzvara"
 {
+	"displayname"	"Uzvara"
 	// minimap info
 	"material" "overviews/hlw_uzvara"
 	"pos_x" "-8093"

@@ -1,5 +1,6 @@
 "hlw_battlemounds"
 {
+	"displayname"	"City 16"
 	// Overview: scale 10.00, pos_x -11687, pos_y 5385
 
 

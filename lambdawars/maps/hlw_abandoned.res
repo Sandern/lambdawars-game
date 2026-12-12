@@ -1,5 +1,6 @@
 "hlw_abandoned"
 {
+	"displayname"	"Abandoned"
     // minimap info
 	"material"	"overviews/hlw_abandoned"	// texture file
 	"pos_x"		"-8200"						// X coordinate,

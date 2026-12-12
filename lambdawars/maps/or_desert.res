@@ -1,5 +1,6 @@
 "or_desert"
 {
+	"displayname"	"Desert"
     	// minimap info
 	"material"	"overviews/or_desert"	// texture file
 	"pos_x"		"-4520"				// X coordinate,

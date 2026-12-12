@@ -1,5 +1,6 @@
 "hlw_synth"
 {
+	"displayname"	"Antarctica"
 	// minimap info
 	"material"	"overviews/hlw_antarctica"	// texture file
 	"pos_x"		"-5110"	// X coordinate,

@@ -1,5 +1,6 @@
 "hlw_forest"
 {
+	"displayname"	"Forest"
 //Overview: scale 13.00, pos_x -6429, pos_y 6276
 
     // minimap info

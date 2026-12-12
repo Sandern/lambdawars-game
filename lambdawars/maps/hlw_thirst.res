@@ -1,5 +1,6 @@
 "hlw_thirst"
 {
+	"displayname"	"Thirst"
 	// minimap info
 	"material"	"overviews/hlw_thirst"	// texture file
 	"pos_x"		"-6076"						// X coordinate,

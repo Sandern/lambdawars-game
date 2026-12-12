@@ -1,5 +1,6 @@
 "hlw_meltdown"
 {
+	"displayname"	"Meltdown"
 	// minimap info
 	"material"	"overviews/hlw_meltdown"	// texture file
 	"pos_x"		"-5128"						// X coordinate,

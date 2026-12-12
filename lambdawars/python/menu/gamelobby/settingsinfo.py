@@ -161,6 +161,7 @@ class SettingsInfo(object):
             Each entry also contains additional information, such as the positions.
         """
         self.allmaps = {}
+        readmap.ClearMapDisplayNameCache()
         
         # Make a list of all maps
         maplist = []
@@ -235,6 +236,7 @@ class SettingsInfo(object):
             numplayers = mapinfocache_entry.get('numplayers', 0)
 
             # Parse resource info for overview file
+            kvres = None
             maprespath = 'maps/%s.res' % (mapname)
             if filesystem.FileExists(maprespath):
                 kvres = kvdict.LoadFileIntoDictionaries(maprespath)
@@ -261,7 +263,9 @@ class SettingsInfo(object):
                     
             entry['id'] = mapname
             entry['mapname'] = mapname
-            entry['displayname'] = '%s (%d)' % (mapname, numplayers)
+            showname = readmap.GetMapDisplayName(mapname, kvres=kvres)
+            entry['title'] = showname
+            entry['displayname'] = '%s (%d)' % (showname, numplayers)
             self.allmaps[mapname] = entry
 
         if mapinfocache_changed:

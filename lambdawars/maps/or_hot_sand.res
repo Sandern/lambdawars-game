@@ -1,5 +1,6 @@
 "or_hot_sand"
 {
+	"displayname"	"Hot Sand"
     // minimap info
 	"material"	"overviews/or_hot_sand"	// texture file
 	"pos_x"		"-4888"	// X coordinate,

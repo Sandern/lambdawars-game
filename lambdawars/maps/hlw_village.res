@@ -1,5 +1,6 @@
 "hlw_village"
 {
+	"displayname"	"Village"
 	// Overview: scale 16.00, pos_x -16057, pos_y 8207
     // minimap info
 	"material"	"overviews/hlw_village"	// texture file

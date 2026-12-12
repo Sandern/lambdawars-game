@@ -1,5 +1,6 @@
 hlw_mine
 {
+	"displayname"	"Mine"
 	material	overviews/hlw_mine	// texture file
 	pos_x		-5397			// X coordinate  -1765
 	pos_y		5607			// Y coordinate  6709

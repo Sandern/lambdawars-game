@@ -1,5 +1,6 @@
 "hlw_slums"
 {
+	"displayname"	"Slums"
 	// minimap info
 	"material"	"overviews/hlw_slums"	// texture file
 	"pos_x"		"-5114"	// X coordinate,

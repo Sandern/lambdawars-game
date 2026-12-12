@@ -1,5 +1,6 @@
 "hlw_aurora"
 {
+	"displayname"	"Aurora"
     // minimap info
 	"material"	"overviews/hlw_aurora"	// texture file
 	"pos_x"		"-8178"						// X coordinate,
