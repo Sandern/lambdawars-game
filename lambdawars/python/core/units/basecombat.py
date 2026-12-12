@@ -432,7 +432,7 @@ class UnitBaseCombat(BaseClass):
             
             # Update glow color if active
             if self.glowidx != None:
-                glowobjectmanager.SetColor(self.glowidx, self.GetTeamColor())
+                glowobjectmanager.SetColor(self.glowidx, self.GetTeamColor(True))
                 
         def OnTeamColorChanged(self):
             super().OnTeamColorChanged()

@@ -16,7 +16,7 @@ from gamerules import GameRules, gamerules
 from fields import IntegerField, FloatField, StringField, ListField, DictField, VectorField, BooleanField, GetField, ObjSetField
 from core.usermessages import usermessage
 from core.dispatch import receiver
-from core.signals import postlevelshutdown, prelevelinit, playerchangedcolor, saverestore_save, saverestore_restore
+from core.signals import postlevelshutdown, prelevelinit, playerchangedcolor, playerchangedownernumber, saverestore_save, saverestore_restore
 from core.abilities import AbilityTargetGroup, GetAbilityInfo, GetTechNode
 from core.abilities.info import dbid as abilitydbid, AbilityInfoMetaClass
 import core.attributes  # Ensure base attributes are loaded
@@ -24,10 +24,11 @@ from . import hull
 
 if isclient:
     from vgui import HudIcons
+    from entities import C_HL2WarsPlayer
 else:
     from entities import CreateEntityByName, DispatchSpawn
     from utils import UTIL_GetCommandClient, UTIL_DropToFloor, UTIL_RemoveImmediate
-    from core.signals import clientactive, playerchangedownernumber
+    from core.signals import clientactive
     from core.usermessages import CRecipientFilter, CSingleUserRecipientFilter
 
 # Keeps track of the available units
@@ -1444,6 +1445,12 @@ if isclient:
     def RefreshAllUnitTeamColors():
         for ownernumber in unitlist:
             PlayerColorChanged(ownernumber, None)
+
+
+    @receiver(playerchangedownernumber)
+    def ClientPlayerChangedOwnerNumber(player, oldownernumber, **kwargs):
+        if player == C_HL2WarsPlayer.GetLocalHL2WarsPlayer():
+            RefreshAllUnitTeamColors()
 
 
     @receiver(playerchangedcolor)

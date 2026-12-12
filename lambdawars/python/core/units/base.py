@@ -928,7 +928,7 @@ class UnitBaseShared(object):
         
     def CreateParticleSelectionEffect(self):
         self.selectionparticle = self.ParticleProp().Create(self.selectionparticlename, PATTACH_ABSORIGIN_FOLLOW)
-        self.selectionparticle.SetControlPoint(self.selectionparticlecolorcp, self.GetTeamColor())
+        self.selectionparticle.SetControlPoint(self.selectionparticlecolorcp, self.GetTeamColor(True))
         radius = self.CollisionProp().BoundingRadius2D()
         self.selectionparticle.SetControlPoint(2, Vector(radius*self.scaleprojectedtexture, radius*self.scaleprojectedtexture, 0))
         
@@ -1060,7 +1060,7 @@ class UnitBaseShared(object):
             maxs = self.CollisionProp().OBBMaxs()
             self.stunnedparticle = self.ParticleProp().Create(self.stunnedparticlename, 
                 PATTACH_CUSTOMORIGIN_FOLLOW, -1, Vector(0,0,maxs.z+self.barsoffsetz))
-            self.stunnedparticle.SetControlPoint(1, self.GetTeamColor())
+            self.stunnedparticle.SetControlPoint(1, self.GetTeamColor(True))
             radius = self.CollisionProp().BoundingRadius2D() * 1.4
             self.stunnedparticle.SetControlPoint(2, Vector(radius, 0, 0))
         else:
