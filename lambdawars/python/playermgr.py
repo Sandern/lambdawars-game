@@ -220,6 +220,8 @@ def ClientSetPlayerInfo(id, r, g, b, a, faction, **kwargs):
 @usermessage(messagename='setr')
 def ClientSetRelationship(key, r, **kwargs):
     relationships[key] = Disposition_t(r)
+    from core.units.info import PlayerColorChanged
+    PlayerColorChanged(key[1], None)
 
 
 #

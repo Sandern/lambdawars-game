@@ -31,9 +31,7 @@ class UnitStalker(BaseClass):
     def Precache(self):
         self.PrecacheModel("sprites/laser.vmt")
 
-        self.PrecacheModel("sprites/redglow1.vmt")
-        self.PrecacheModel("sprites/orangeglow1.vmt")
-        self.PrecacheModel("sprites/yellowglow1.vmt")
+        self.PrecacheModel("sprites/glow01.vmt")
 
         self.PrecacheScriptSound("NPC_Stalker.BurnFlesh")
         self.PrecacheScriptSound("NPC_Stalker.BurnWall")
@@ -209,23 +207,9 @@ class UnitStalker(BaseClass):
                 self.beam.AddFOWFlags(self.GetFOWFlags())
 
                 color = dbplayers[self.GetOwnerNumber()].color
-                if self.beampower is self.STALKER_BEAM_LOW:
-                    # self.beam.SetColor( 255, 0, 0 )
-                    self.beam.SetColor(color.r(), color.g(), color.b())
-                    self.lightglow = CSprite.SpriteCreate("sprites/redglow1.vmt", origin, False)
-                elif self.beampower is self.STALKER_BEAM_MED:
-                    # self.beam.SetColor( 255, 50, 0 )
-                    self.beam.SetColor(color.r(), color.g(), color.b())
-                    self.lightglow = CSprite.SpriteCreate("sprites/orangeglow1.vmt", origin, False)
-                elif self.beampower is self.STALKER_BEAM_HIGH:
-                    # self.beam.SetColor( 255, 150, 0 )
-                    self.beam.SetColor(color.r(), color.g(), color.b())
-                    self.lightglow = CSprite.SpriteCreate("sprites/yellowglow1.vmt", origin, False)
+                self.beam.SetColor(color.r(), color.g(), color.b())
+                self.lightglow = CSprite.SpriteCreate("sprites/glow01.vmt", origin, False)
 
-                # ----------------------------
-                # Light myself in a red glow
-                # ----------------------------
-                # self.lightglow.SetTransparency(kRenderGlow, 255, 200, 200, 0, kRenderFxNoDissipation)
                 self.lightglow.SetTransparency(kRenderGlow, color.r(), color.g(), color.b(), 0, kRenderFxNoDissipation)
                 self.lightglow.SetAttachment(self, 1)
                 self.lightglow.SetBrightness(255)
