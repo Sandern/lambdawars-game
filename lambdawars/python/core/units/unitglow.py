@@ -13,7 +13,7 @@ from core.dispatch import receiver
 from core.signals import postlevelshutdown
 
 cl_unit_glow_max_studio = ConVar(
-    'cl_unit_glow_max_studio', '40', FCVAR_ARCHIVE,
+    'cl_unit_glow_max_studio', '100', FCVAR_ARCHIVE,
     'Max on-screen units that keep studio outline glow; above this, occluded units use cheap sprites.')
 cl_unit_glow_cull = ConVar(
     'cl_unit_glow_cull', '1', FCVAR_ARCHIVE,
