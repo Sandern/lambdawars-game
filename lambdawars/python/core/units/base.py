@@ -58,6 +58,7 @@ if isserver:
     unit_debugoverlay = ConVar('unit_debugoverlay', '', FCVAR_CHEAT)
 else:
     cl_unit_disable_order_sounds = ConVarRef('cl_unit_disable_order_sounds')
+    cl_selection_circle_batched = ConVarRef('cl_selection_circle_batched')
     
 # Reset per level variables
 @receiver(postlevelshutdown)
@@ -934,6 +935,9 @@ class UnitBaseShared(object):
         
     def CheckDrawSelection(self):
         if not isclient or not self.selectionparticlename:
+            return
+        if cl_selection_circle_batched.IsValid() and cl_selection_circle_batched.GetBool():
+            self.ClearSelectionCircle()
             return
         if not self.IsAlive():
             self.ClearSelectionCircle()
