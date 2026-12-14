@@ -4,7 +4,7 @@ from gameinterface import concommand, FCVAR_CHEAT
 from gamemgr import dblist, BaseInfo, BaseInfoMetaclass
 from fields import LocalizedStringField
 from core.dispatch import receiver
-from core.signals import postlevelshutdown, saverestore_save, saverestore_restore
+from core.signals import postlevelshutdown, playerdefeated, saverestore_save, saverestore_restore
 
 # Strategic AI db of different types (for custom implementations)
 dbid = 'strategicai'
@@ -17,6 +17,16 @@ strategicplayers = {}
 def LevelShutdown(sender, **kwargs):
     """Shut down all active strategic AI instances when the map ends."""
     ShutdownAllStrategicAI()
+
+@receiver(playerdefeated)
+def OnPlayerDefeated(sender, ownernumber, **kwargs):
+    """Shut down the strategic AI when its player is defeated.
+
+    Args:
+        sender: Signal sender.
+        ownernumber (int): Owner number of the defeated player.
+    """
+    DisableStrategicAI(ownernumber)
     
 # Creation
 def CreateAIForFaction(owner, cputype='cpu_wars_default', difficulty=None):
