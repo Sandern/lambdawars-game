@@ -84,7 +84,15 @@ $lb-danger: #e0645c;
 	margin-right: 1.4rem;
 }
 
-// Header: breadcrumb with the lobby status, lobby name and lobby controls
+.lb-page .lb-label {
+	font-family: $font-body;
+	font-weight: 400;
+	font-size: 1.5rem;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+// Header: lobby name with the lobby status below it, and the lobby controls
 
 .lb-header {
 	flex-shrink: 0;
@@ -115,27 +123,22 @@ $lb-danger: #e0645c;
 	display: flex;
 	flex-direction: row;
 	align-items: center;
-	margin: 0 0 1rem;
+	margin: 0.6rem 0 0;
 	white-space: nowrap;
 	overflow: hidden;
-	@include lb-caps(1.3rem);
-	color: $ui-text-muted;
-}
-
-.lb-breadcrumb-section {
-	color: $orange;
+	font-family: $font-body;
+	font-size: 1.6rem;
+	color: $ui-text-secondary;
 }
 
 .lb-breadcrumb-separator {
-	margin: 0 1.2rem;
-	color: $white20;
+	margin: 0 0.6rem;
 }
 
 .lb-status {
 	display: flex;
 	align-items: center;
 	min-width: 0;
-	color: $ui-text-soft;
 
 	span {
 		overflow: hidden;
@@ -143,27 +146,18 @@ $lb-danger: #e0645c;
 	}
 }
 
-.lb-status-dot {
-	flex-shrink: 0;
-	width: 0.6rem;
-	height: 0.6rem;
-	margin-right: 1rem;
-	border-radius: 50%;
-	background: $ui-text-muted;
+// Only the status part is coloured
+.lb-status-creating, .lb-status-joining, .lb-status-searchingserver, .lb-status-startinglocalserver {
+	color: $ui-accent-text;
+}
 
-	.lb-status-creating &, .lb-status-joining &, .lb-status-searchingserver &, .lb-status-startinglocalserver & {
-		background: $orange;
-		animation: lb-pulse 1.2s infinite;
-	}
-
-	.lb-status-gamestarted & {
-		background: $ui-green;
-	}
+.lb-status-gamestarted {
+	color: $ui-green;
 }
 
 .lb-breadcrumb-count {
 	flex-shrink: 0;
-	margin-left: 1rem;
+	font-variant-numeric: tabular-nums;
 }
 
 .lb-title {
@@ -452,11 +446,9 @@ $lb-danger: #e0645c;
 	display: flex;
 	flex-direction: row;
 	align-items: center;
-	margin: 0;
-	padding: 0 0 1.2rem;
+	height: 4rem;
 	border-bottom: 1px solid $lb-border;
-	@include lb-caps(1.5rem, 0.3rem);
-	color: $white;
+	@include v6-heading(1.9rem);
 }
 
 .lb-team-marker {
@@ -468,7 +460,9 @@ $lb-danger: #e0645c;
 
 .lb-team-count {
 	margin-left: auto;
-	font-size: 1.3rem;
+	font-weight: 400;
+	font-size: 1.5rem;
+	font-variant-numeric: tabular-nums;
 	color: $ui-text-muted;
 }
 
@@ -610,12 +604,13 @@ $lb-danger: #e0645c;
 .lb-tag {
 	flex-shrink: 0;
 	margin-left: 1rem;
-	@include lb-caps(1.05rem, 0.2rem);
+	font-family: $font-body;
+	font-size: 1.4rem;
 	color: $ui-text-muted;
 }
 
 .lb-tag-host {
-	color: $orange;
+	color: $ui-accent-text;
 }
 
 // The own slot is already highlighted, so the "You" tag is left out when space is short
@@ -711,29 +706,28 @@ $lb-danger: #e0645c;
 	}
 }
 
-// Chat with lobby and global tabs
+// Chat: lobby chat, with global chat as a second heading
 
 .lb-chat {
 	display: flex;
 	flex-direction: column;
 	flex: 1;
 	min-height: 16rem;
-	background: $lb-panel;
-	border: 1px solid $lb-border;
 }
 
 .lb-tabs {
 	display: flex;
 	flex-direction: row;
 	flex-shrink: 0;
-	padding: 0 2rem;
 	border-bottom: 1px solid $lb-border;
 
 	a {
 		position: relative;
-		padding: 1.6rem 0;
+		display: flex;
+		align-items: center;
+		height: 4rem;
+		@include v6-heading(1.9rem);
 		margin-right: 3rem;
-		@include lb-caps(1.4rem);
 		color: $ui-text-muted;
 
 		&:hover {
@@ -770,7 +764,7 @@ $lb-danger: #e0645c;
 
 	.chat-messages {
 		height: 100%;
-		padding: 1.4rem 2rem;
+		padding: 1.4rem 0;
 		overflow-x: hidden;
 		overflow-y: auto;
 	}
@@ -789,8 +783,8 @@ $lb-danger: #e0645c;
 	.chat-time {
 		display: inline-block;
 		width: 5.6rem;
-		font-family: Consolas, 'Courier New', monospace;
 		font-size: 1.3rem;
+		font-variant-numeric: tabular-nums;
 		color: $ui-text-muted;
 	}
 
@@ -805,9 +799,10 @@ $lb-danger: #e0645c;
 	flex-direction: row;
 	align-items: center;
 	flex-shrink: 0;
-	height: 5.6rem;
-	padding: 0 2rem;
-	border-top: 1px solid $lb-border;
+	height: 5.4rem;
+	padding: 0 1.6rem 0 1.4rem;
+	background: $ui-panel-solid;
+	border: 1px solid $white10;
 }
 
 .lb-chat-form {
@@ -903,7 +898,6 @@ $lb-danger: #e0645c;
 	max-height: 42vh;
 	overflow: hidden;
 	background: $ui-panel-solid;
-	border: 1px solid $lb-border;
 
 	img {
 		display: block;
@@ -987,13 +981,14 @@ $lb-danger: #e0645c;
 }
 
 .lb-map-mode {
-	margin: 0 0 0.6rem;
-	@include lb-caps(1.3rem);
-	color: $orange;
+	margin: 0 0 0.4rem;
+	font-family: $font-body;
+	font-size: 1.5rem;
+	color: $ui-text-soft;
 }
 
 .lb-map-name {
-	margin: 0 0 0.6rem;
+	margin: 0 0 0.2rem;
 	overflow: hidden;
 	white-space: nowrap;
 	text-overflow: ellipsis;
@@ -1212,7 +1207,6 @@ $lb-danger: #e0645c;
 	width: 41rem;
 	background: $ui-panel-solid;
 	border: 1px solid $white20;
-	border-radius: $ui-radius;
 	box-shadow: 0 2.4rem 6rem rgba($black, 0.7);
 	animation: lb-flyout-in .16s ease-out;
 }
@@ -1243,17 +1237,9 @@ $lb-danger: #e0645c;
 	border-bottom: 1px solid $lb-border;
 
 	h2 {
+		@include v6-heading(1.9rem);
 		margin: 0 1rem 0 0;
-		@include lb-caps(1.5rem, 0.3rem);
-		color: $ui-text;
 	}
-}
-
-.lb-flyout-marker {
-	width: 0.8rem;
-	height: 0.8rem;
-	margin-right: 1rem;
-	background: $orange;
 }
 
 .lb-flyout-subtitle {

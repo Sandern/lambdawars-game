@@ -2,30 +2,28 @@
 
 	<section class="lb-main">
 		<header class="lb-header">
-			<p class="lb-breadcrumb noselect">
-				<span class="lb-breadcrumb-section">{{ (lobbytype.value === 'offline' ? 'GL_OfflineGame' : 'GL_CustomGame') | translate }}</span>
-				<span class="lb-breadcrumb-separator">/</span>
-				<span class="lb-status" ng-class="'lb-status-' + state">
-					<span class="lb-status-dot"></span>
-					<span ng-if="state === 'lobbying' && lobbyingstate_msg !== null">{{ lobbyingstate_msg | translate }}</span>
-					<span ng-if="state === 'lobbying' && lobbyingstate_msg === null">{{ 'GL_StatusWaiting' | translate }}</span>
-					<span ng-if="state === 'creating'">{{ 'GL_StatusCreating' | translate }}</span>
-					<span ng-if="state === 'joining'">{{ 'GL_StatusJoining' | translate }}</span>
-					<span ng-if="state === 'searchingserver'">{{ 'GL_StatusFindingServer' | translate }}</span>
-					<span ng-if="state === 'startinglocalserver' && lobbytype.value === 'offline'">{{ 'GL_StatusStartingLocal' | translate }}</span>
-					<span ng-if="state === 'startinglocalserver' && lobbytype.value !== 'offline'">{{ 'GL_StatusHostStartingLocal' | translate }}</span>
-					<span ng-if="state === 'gamestarted'">{{ 'GL_StatusInProgress' | translate }}</span>
-					<span ng-if="state === 'gameended'">{{ 'GL_StatusGameEnded' | translate }}</span>
-				</span>
-				<span class="lb-breadcrumb-count" ng-if="numSlots()">&middot; {{ numFilledSlots(slots) }}/{{ numSlots() }} {{ 'GL_Players' | translate }}</span>
-			</p>
-
 			<div class="lb-header-row">
 				<div class="lb-heading">
 					<div ng-if="islobbyowner">
 						<input class="lb-title lb-title-input" type="text" maxlength="50" ng-model="lobbyname" ng-change="updateLobbyName(lobbyname)" />
 					</div>
 					<h1 class="lb-title" ng-if="!islobbyowner">{{ lobbyname }}</h1>
+					<p class="lb-breadcrumb noselect">
+						<span class="lb-breadcrumb-section">{{ (lobbytype.value === 'offline' ? 'GL_OfflineGame' : 'GL_CustomGame') | translate }}</span>
+						<span class="lb-breadcrumb-separator">&middot;</span>
+						<span class="lb-status" ng-class="'lb-status-' + state">
+							<span ng-if="state === 'lobbying' && lobbyingstate_msg !== null">{{ lobbyingstate_msg | translate }}</span>
+							<span ng-if="state === 'lobbying' && lobbyingstate_msg === null">{{ 'GL_StatusWaiting' | translate }}</span>
+							<span ng-if="state === 'creating'">{{ 'GL_StatusCreating' | translate }}</span>
+							<span ng-if="state === 'joining'">{{ 'GL_StatusJoining' | translate }}</span>
+							<span ng-if="state === 'searchingserver'">{{ 'GL_StatusFindingServer' | translate }}</span>
+							<span ng-if="state === 'startinglocalserver' && lobbytype.value === 'offline'">{{ 'GL_StatusStartingLocal' | translate }}</span>
+							<span ng-if="state === 'startinglocalserver' && lobbytype.value !== 'offline'">{{ 'GL_StatusHostStartingLocal' | translate }}</span>
+							<span ng-if="state === 'gamestarted'">{{ 'GL_StatusInProgress' | translate }}</span>
+							<span ng-if="state === 'gameended'">{{ 'GL_StatusGameEnded' | translate }}</span>
+						</span>
+						<span class="lb-breadcrumb-count" ng-if="numSlots()"><span class="lb-breadcrumb-separator">&middot;</span>{{ numFilledSlots(slots) }}/{{ numSlots() }} {{ 'GL_Players' | translate }}</span>
+					</p>
 				</div>
 
 				<div class="lb-header-controls">
@@ -127,8 +125,8 @@
 
 			<section class="lb-chat" ng-controller="GameLobbyChatController">
 				<nav class="lb-tabs noselect">
-					<a href ng-class="{active: lobbychat}" ng-click="lobbychat = true">{{ 'GL_LobbyTab' | translate }}</a>
-					<a href ng-class="{active: !lobbychat}" ng-click="lobbychat = false">{{ 'GL_GlobalTab' | translate }}</a>
+					<a href ng-class="{active: lobbychat}" ng-click="lobbychat = true">{{ 'GL_LobbyChat' | translate }}</a>
+					<a href ng-class="{active: !lobbychat}" ng-click="lobbychat = false">{{ 'Chat_Global' | translate }}</a>
 				</nav>
 
 				<div class="lb-chat-pane" ng-show="lobbychat">
@@ -174,8 +172,8 @@
 
 			<div class="lb-map-info">
 				<div class="lb-map-text">
-					<p class="lb-map-mode">{{ mode.name }}<span ng-if="teamsetup"> &middot; {{ teamSetupLabel(teamsetup.id) }}</span></p>
 					<h2 class="lb-map-name">{{ map.mapname || mapname }}</h2>
+					<p class="lb-map-mode">{{ mode.name }}<span ng-if="teamsetup"> {{ teamSetupLabel(teamsetup.id) }}</span></p>
 					<p class="lb-map-meta">
 						<span ng-if="workshopEnabled && mapworkshop">{{ 'GL_WorkshopMapBy' | translate }} {{ mapworkshop.author }}<span ng-if="map.numplayers"> &middot; </span></span>
 						<span ng-if="map.numplayers">{{ map.numplayers }} {{ 'GL_Players' | translate }}</span>
@@ -231,7 +229,7 @@
 			</li>
 			<li>
 				<button type="button" class="lb-modifiers-row" ng-class="{open: modifiersOpen}" ng-disabled="!modifierFields.length" ng-click="toggleModifiers($event)" aria-haspopup="dialog" aria-expanded="{{ modifiersOpen }}">
-					<span class="lb-label">{{ 'GL_Modifiers' | translate }} <span class="lb-count" ng-class="{active: activeModifiers().length}">{{ activeModifiers().length }}</span></span>
+					<span class="lb-label">{{ 'GL_Modifiers' | translate }}</span>
 					<span class="lb-modifiers-summary" ng-class="{'lb-muted': !activeModifiers().length}">{{ modifiersSummary() || ('GL_None' | translate) }}</span>
 					<wars-icon name="chevron-left" ng-if="modifierFields.length"></wars-icon>
 				</button>
@@ -242,7 +240,6 @@
 		<div class="lb-flyout" ng-if="modifiersOpen" ng-style="modifiersStyle" role="dialog" aria-label="{{ 'GL_Modifiers' | translate }}">
 			<span class="lb-flyout-arrow"></span>
 			<div class="lb-flyout-header">
-				<span class="lb-flyout-marker"></span>
 				<h2>{{ 'GL_Modifiers' | translate }}</h2>
 				<span class="lb-flyout-subtitle" ng-if="islobbyowner">{{ activeModifiers().length }} {{ 'GL_ModifiersActive' | translate }}</span>
 				<span class="lb-flyout-subtitle" ng-if="!islobbyowner">{{ 'GL_ModifiersSetByHost' | translate }}</span>
