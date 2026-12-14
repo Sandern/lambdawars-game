@@ -1,10 +1,9 @@
 <div class="pg-page wb-page">
 	<header class="wb-heading">
 		<div>
-			<span class="pg-eyebrow">{{ 'WB_Eyebrow' | translate }}</span>
 			<h1 class="pg-title">{{ 'WB_Headline' | translate }}</h1>
 		</div>
-		<a href="#!/WorkshopPublish" class="lb-btn lb-btn-outline wb-publish"><wars-icon name="upload"></wars-icon>{{ 'WB_Publish' | translate }}</a>
+		<a href="#!/WorkshopPublish" class="lb-btn lb-btn-launch wb-publish"><wars-icon name="upload"></wars-icon>{{ 'WB_Publish' | translate }}</a>
 	</header>
 
 	<!-- A map being published, when the publish page was left during the upload -->
@@ -39,7 +38,7 @@
 		<span class="wb-search-active" ng-if="filter.search && filter.list === 'all'">{{ 'WB_SearchResultsFor' | translate }} <span class="wb-search-text">{{ filter.search }}</span></span>
 
 		<label class="br-sort">
-			<span class="lb-label">{{ 'WB_SortBy' | translate }}</span>
+			<span class="wb-filter-label">{{ 'WB_Sort' | translate }}</span>
 			<span class="lb-select-wrap">
 				<select class="lb-select" ng-model="filter.sort" ng-change="changeSort()"
 					ng-options="sort.value as (sort.label | translate) for sort in sortOptions()"></select>
@@ -74,7 +73,8 @@
 			<li class="wb-card" ng-repeat="item in items track by item.id" ng-click="showDetails(item)">
 				<div class="wb-thumb" ng-class="{'ms-hatch': !item.previewurl}">
 					<img ng-if="item.previewurl" ng-src="{{ item.previewurl }}" alt="" />
-					<wars-icon ng-if="!item.previewurl" name="image"></wars-icon>
+					<img class="v6-nologo" src="../images/logo-icon.png" alt="" ng-if="!item.previewurl" />
+					<span class="wb-nopreview" ng-if="!item.previewurl">{{ 'WB_NoPreview' | translate }}</span>
 					<span class="wb-badge" ng-if="stateLabel(item)" ng-class="'wb-state-' + item.state">
 						<wars-icon name="{{ stateIcon(item) }}"></wars-icon>{{ stateLabel(item) | translate }}<span ng-if="item.state === 'downloading'">&nbsp;{{ item.progress }}%</span>
 					</span>
@@ -124,12 +124,11 @@
 			<div class="wb-details-top">
 				<div class="wb-thumb wb-details-thumb" ng-class="{'ms-hatch': !selected.previewurl}">
 					<img ng-if="selected.previewurl" ng-src="{{ selected.previewurl }}" alt="" />
-					<wars-icon ng-if="!selected.previewurl" name="image"></wars-icon>
+					<img class="v6-nologo" src="../images/logo-icon.png" alt="" ng-if="!selected.previewurl" />
 				</div>
 				<div class="wb-details-info">
-					<span class="pg-eyebrow">{{ 'WB_WorkshopMap' | translate }}<span ng-if="selected.mine"> &middot; {{ 'WB_Yours' | translate }}</span></span>
 					<h2 class="ws-dialog-title" id="wb-details-title">{{ selected.title }}</h2>
-					<p class="wb-card-meta" ng-if="selected.author">{{ 'WB_By' | translate }} {{ selected.author }}</p>
+					<p class="wb-card-meta" ng-if="selected.author || selected.mine">{{ 'WB_By' | translate }} {{ selected.author }}<span class="wb-mine" ng-if="selected.mine">{{ 'WB_Yours' | translate }}</span></p>
 					<p class="wb-details-state" ng-if="stateLabel(selected)" ng-class="'wb-state-' + selected.state">
 						<wars-icon name="{{ stateIcon(selected) }}"></wars-icon>
 						<span>{{ stateText(selected) | translate }}<span ng-if="selected.state === 'downloading'"> {{ selected.progress }}%</span><span ng-if="selected.error">: {{ selected.error }}</span></span>
