@@ -102,6 +102,14 @@ class HomeController {
             $scope.lastGameType = LOBBY_TYPE_LABELS[lastGame.lobbytype] || 'GL_Public';
             $scope.hostAgainUrl = '#!/Gamelobby?preset=last' + (lastGame.lobbytype ? '&lobbytype=' + encodeURIComponent(lastGame.lobbytype) : '');
         }
+
+        // The large map: the lobby to join, or the last game when nobody is waiting
+        $scope.heroMap = function() {
+            if( $scope.best ) {
+                return $scope.best.overviewsrc;
+            }
+            return lastGame ? lastGame.overviewsrc : '';
+        };
     }
 
 }

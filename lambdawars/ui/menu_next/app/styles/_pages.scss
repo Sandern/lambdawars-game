@@ -537,6 +537,11 @@
 	> img {
 		display: block;
 	}
+
+	.hm-nomap img {
+		width: 9.6rem;
+		height: auto;
+	}
 }
 
 // Corner brackets around the minimap
@@ -575,6 +580,12 @@
 	display: flex;
 	flex-direction: column;
 	margin-top: 4rem;
+}
+
+.hm-join-label {
+	margin-bottom: 0.6rem;
+	font-size: 1.5rem;
+	color: $ui-text-muted;
 }
 
 .hm-join-name {

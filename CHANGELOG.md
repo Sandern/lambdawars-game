@@ -8,3 +8,5 @@
 ### Changed
 - Updated the main menu, game lobby and waiting-for-players screen to the new design
 - The Online tab now opens the lobby list straight away
+- The main menu now grows with the window, so it is no longer tiny on 1440p and 4K screens
+- When no lobby is waiting, the home screen offers to host your last game again
