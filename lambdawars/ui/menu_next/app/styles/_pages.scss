@@ -2987,7 +2987,7 @@ img.v6-nologo {
 }
 
 .ws-dialog-title {
-	margin: 0.6rem 0 0;
+	margin: 0;
 	font-family: 'Roboto';
 	font-weight: 500;
 	font-size: 2.6rem;
@@ -3176,10 +3176,27 @@ img.v6-nologo {
 	margin-right: 6.4rem;
 }
 
+.wp-back {
+	display: inline-flex;
+	align-items: center;
+	align-self: flex-start;
+	@include lb-caps(1.2rem);
+	color: $ui-text-secondary;
+
+	.icon {
+		width: 1.2rem;
+		height: 1.2rem;
+		margin-right: 0.6rem;
+	}
+
+	&:hover {
+		color: $ui-text;
+	}
+}
+
 .wp-list-title {
+	@include v6-heading(1.9rem);
 	margin: 1.8rem 0 1.2rem;
-	@include lb-caps(1.5rem, 0.27rem);
-	color: $ui-text;
 }
 
 .wp-items {
@@ -3398,7 +3415,7 @@ img.v6-nologo {
 	display: flex;
 	justify-content: space-between;
 	margin-bottom: 0.8rem;
-	@include lb-caps(1.3rem, 0.2rem);
+	font-size: 1.5rem;
 	color: $ui-text-muted;
 }
 
@@ -3412,7 +3429,7 @@ img.v6-nologo {
 }
 
 .wp-count {
-	font-family: monospace;
+	font-variant-numeric: tabular-nums;
 	font-weight: normal;
 	font-size: 1.2rem;
 	letter-spacing: 0;

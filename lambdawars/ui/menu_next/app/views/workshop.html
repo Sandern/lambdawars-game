@@ -1,7 +1,7 @@
 <div class="pg-page wp-page">
 	<!-- Publishing a new map, or one of the player's Workshop items -->
 	<aside class="wp-list">
-		<a href="#!/Workshop" class="br-back"><wars-icon name="chevron-left"></wars-icon>{{ 'WS_BackToWorkshop' | translate }}</a>
+		<a href="#!/Workshop" class="wp-back"><wars-icon name="chevron-left"></wars-icon>{{ 'WS_BackToWorkshop' | translate }}</a>
 		<h1 class="wp-list-title">{{ 'WS_MyItems' | translate }}</h1>
 
 		<div class="wp-items">
@@ -29,7 +29,6 @@
 	<section class="wp-main">
 		<header class="wp-heading">
 			<div>
-				<span class="pg-eyebrow">{{ (mode === 'new' ? 'WS_EyebrowNew' : 'WS_EyebrowUpdate') | translate }}</span>
 				<h2 class="pg-title">{{ mode === 'new' ? ('WS_HeadingNew' | translate) : entry.title }}</h2>
 			</div>
 			<a href class="wp-item-link" ng-if="mode === 'item'" ng-click="openItem(entry.id)">
@@ -189,7 +188,6 @@
 	<!-- Generating the minimap: confirm loading the map, then approve or discard the result -->
 	<div class="ws-dialog-backdrop" ng-if="minimapDialog" ng-switch="minimapDialog">
 		<div class="ws-dialog" role="dialog" aria-modal="true" aria-labelledby="wp-minimap-title" ng-class="{'ws-dialog-wide': minimapDialog === 'review'}">
-			<span class="pg-eyebrow" ng-class="{'ws-error': minimapDialog === 'failed'}">{{ ('WS_MinimapKicker_' + minimapDialog) | translate }}</span>
 			<h2 class="ws-dialog-title" id="wp-minimap-title">{{ ('WS_MinimapTitle_' + minimapDialog) | translate:{map: (generated ? generated.mapname : selected.map.name)} }}</h2>
 
 			<div ng-switch-when="confirm">
@@ -259,7 +257,6 @@
 	<!-- Confirming a new map, reviewing an update, the upload and its result -->
 	<div class="ws-dialog-backdrop" ng-if="dialogOpen && dialogPhase()" ng-switch="dialogPhase()">
 		<div class="ws-dialog" role="dialog" aria-modal="true" aria-labelledby="ws-dialog-title" ng-class="{'ws-dialog-wide': dialogPhase() === 'review'}">
-			<span class="pg-eyebrow" ng-class="{'ws-error': dialogPhase() === 'failed'}">{{ ('WS_Kicker_' + dialogPhase()) | translate }}</span>
 			<h2 class="ws-dialog-title" id="ws-dialog-title">
 				<span ng-switch-when="confirmnew">{{ 'WS_ConfirmNewTitle' | translate:{title: form.title} }}</span>
 				<span ng-switch-when="reviewing">{{ 'WS_ReviewingTitle' | translate }}</span>
