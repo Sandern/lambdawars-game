@@ -19,7 +19,7 @@
 
         <ul id="main-menu" class="menu">
             <li ng-if="!ingame && steam_available">
-                <a href="#!/Multiplayer" class="menu-btn" id="menu-multiplayer" ng-class="{active: isSection('online')}" translate="MenuOnline"></a>
+                <a href="#!/OnlineGames" class="menu-btn" id="menu-multiplayer" ng-class="{active: isSection('online')}" translate="MenuOnline"></a>
             </li>
             <li ng-if="ingame && steam_available">
                 <a href="#!/InGame" class="menu-btn" id="menu-ingame" ng-class="{active: isSection('ingame')}" translate="MenuInGame"></a>
@@ -41,7 +41,10 @@
                 <wars-icon name="chat"></wars-icon>{{ 'Menu_Chat' | translate }}
                 <span class="menu-chat-online">{{ numcurplayers }} {{ 'Menu_StatusOnline' | translate }}</span>
             </button>
-            <span class="top-bar-divider" ng-if="chatdrawer.available() && steam_available"></span>
+            <button type="button" id="menu-discord" class="lb-btn lb-btn-small" ng-click="openDiscord()" aria-label="{{ 'Menu_DiscordLabel' | translate }}">
+                {{ 'Menu_Discord' | translate }}<wars-icon name="external"></wars-icon>
+            </button>
+            <span class="top-bar-divider"></span>
 
             <div ng-controller="SwarmKeeperBonusController" ng-if="steam_available">
                 <img id="swarm_keeper_bonus" ng-show="showSwarmBonus" alt="swarm_keeper_bonus"
@@ -54,7 +57,7 @@
             <a href="#!/Profile" id="player-info" ng-controller="PlayerInfoController">
                 <span class="player-text" ng-tooltip="{{ 'Menu_TooltipOpenProfile' | translate }} {{ playername }}">
                     <span class="player-name">{{ playername }}</span>
-                    <span class="player-status" ng-class="{offline: !steam_available}">{{ (steam_available ? 'Menu_StatusOnline' : 'Menu_StatusOffline') | translate }}</span>
+                    <span class="player-status offline" ng-if="!steam_available">{{ 'Menu_StatusOffline' | translate }}</span>
                 </span>
                 <img class="player-avatar" ng-src="{{ avatarsrc }}" />
             </a>
@@ -76,7 +79,6 @@
     <aside id="chat-drawer" ng-if="drawer.open && drawer.available()" aria-label="{{ 'Chat_Global' | translate }}">
         <div class="chat-drawer-header">
             <h2>{{ 'Chat_Global' | translate }}</h2>
-            <span class="chat-drawer-online">{{ numcurplayers }} {{ 'Menu_StatusOnline' | translate }}</span>
             <button type="button" class="lb-icon-btn" ng-click="drawer.close()" aria-label="{{ 'Dialog_Cancel' | translate }}"><wars-icon name="close"></wars-icon></button>
         </div>
         <div class="lb-chat-pane">
@@ -89,6 +91,6 @@
         </div>
     </aside>
     </div>
-<script type="text/javascript" src="bundle.ab01e7691fc70224b7ad.js"></script></body>
+<script type="text/javascript" src="bundle.d777871fb211cf57d877.js"></script></body>
 
 </html>
