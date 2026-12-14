@@ -5,7 +5,7 @@ import { teamSetupLabel } from '../core/format';
 
 class SingleplayerController {
     /*@ngInject*/
-    constructor($scope, $location, missions, recent) {
+    constructor($scope, $location, $timeout, missions, recent) {
 		$scope.pageID = 'page';
 
         $scope.loaded = false;
@@ -54,8 +54,15 @@ class SingleplayerController {
             $scope.lastSkirmishTitle = lastGame.modename + (lastGame.teamsetup && lastGame.mode !== 'overrun' ? ' · ' + teamSetupLabel(lastGame.teamsetup) : '');
         }
 
+        // Shows that the tutorial is loading until the game takes over (or this long if it doesn't)
+        $scope.tutorialLoading = false;
         $scope.playtutorial = function() {
+            if( $scope.tutorialLoading ) {
+                return;
+            }
+            $scope.tutorialLoading = true;
             gameui.creategametutorial();
+            $timeout(function() { $scope.tutorialLoading = false; }, 8000);
         };
     }
 
