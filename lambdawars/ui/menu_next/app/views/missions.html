@@ -1,7 +1,7 @@
 <div class="pg-page pg-missions">
 	<aside class="ms-list">
 		<div class="ms-list-header">
-			<h1 class="ms-list-title">{{ 'MS_Missions' | translate }} <span class="lb-count">{{ visible.length }}</span></h1>
+			<h1 class="ms-list-title">{{ 'MS_Missions' | translate }} <span class="ms-list-count">{{ visible.length }}</span></h1>
 			<span class="lb-segmented" ng-if="workshopEnabled">
 				<button type="button" ng-repeat="f in filters track by f.id" ng-class="{active: filter === f.id}" ng-click="setFilter(f.id)">{{ f.label | translate }}</button>
 			</span>
@@ -12,7 +12,7 @@
 				aria-current="{{ mission === selected }}" ng-click="select(mission)">
 				<span class="ms-item-image" ng-class="{'ms-hatch': !mission.image}">
 					<img ng-if="mission.image" ng-src="{{ mission.image }}" />
-					<wars-icon ng-if="!mission.image" name="image"></wars-icon>
+					<img class="v6-nologo" src="../images/logo-icon.png" alt="" ng-if="!mission.image" />
 				</span>
 				<span class="ms-item-text">
 					<span class="ms-item-title">{{ mission.title }}</span>
@@ -32,7 +32,7 @@
 		<div class="ms-top">
 			<div class="ms-info">
 				<div class="ms-info-header">
-					<span class="pg-eyebrow">{{ 'MS_Mission' | translate }} {{ position() }}</span>
+					<span class="ms-position">{{ 'MS_Mission' | translate }} {{ position() }}</span>
 					<span class="ms-nav">
 						<button type="button" class="lb-btn lb-btn-small" ng-click="go(-1)" aria-label="{{ 'Button_Previous' | translate }}"><wars-icon name="chevron-left"></wars-icon></button>
 						<button type="button" class="lb-btn lb-btn-small" ng-click="go(1)" aria-label="{{ 'Button_Next' | translate }}"><wars-icon name="chevron-right"></wars-icon></button>
@@ -56,8 +56,8 @@
 				<i class="lb-corner lb-corner-br"></i>
 				<img ng-if="selected.image" ng-src="{{ selected.image }}" alt="{{ selected.title }}" />
 				<div class="ms-preview-none ms-hatch" ng-if="!selected.image">
-					<wars-icon name="image"></wars-icon>
-					<span>{{ 'MS_NoPreview' | translate }}</span>
+					<img class="v6-nologo" src="../images/logo-icon.png" alt="" />
+					<span class="ms-nopreview-tag">{{ 'MS_NoPreview' | translate }}</span>
 				</div>
 			</figure>
 		</div>

@@ -128,7 +128,7 @@
 	}
 
 	.pg-card-title, .pg-card-icon .icon, .pg-card-footer .icon {
-		color: $orange;
+		color: $ui-accent-text;
 	}
 
 	.pg-card-text {
@@ -1502,9 +1502,21 @@
 .ms-list-title {
 	display: flex;
 	align-items: center;
-	margin: 0;
-	@include lb-caps(1.6rem, 0.3rem);
-	color: $ui-text;
+	@include v6-heading(1.9rem);
+}
+
+.ms-list-count {
+	margin-left: 0.8rem;
+	font-weight: 400;
+	font-variant-numeric: tabular-nums;
+	color: $ui-text-muted;
+}
+
+// "Mission 1 / 10"
+.ms-position {
+	font-size: 1.5rem;
+	font-variant-numeric: tabular-nums;
+	color: $ui-text-secondary;
 }
 
 .ms-items {
@@ -1546,8 +1558,35 @@
 
 // Hatched area where an image is missing
 .ms-hatch {
-	background-color: $ui-panel-solid;
-	background-image: repeating-linear-gradient(135deg, rgba($white, 0.04) 0, rgba($white, 0.04) 6px, transparent 6px, transparent 12px);
+	@include v6-hatch;
+}
+
+// The faded Lambda Wars logo on a hatch, where a mission or map has no image (V6 "no preview")
+img.v6-nologo {
+	display: block;
+	width: 3rem;
+	height: auto;
+	opacity: 0.35;
+	filter: grayscale(1) brightness(1.5);
+
+	.ms-item-image > & {
+		width: 2.6rem;
+		height: auto;
+		object-fit: contain;
+	}
+
+	.ms-preview-none > & {
+		width: 6rem;
+	}
+}
+
+.ms-nopreview-tag {
+	margin-top: 1.4rem;
+	padding: 0.4rem 0.8rem;
+	border: 1px solid $ui-line;
+	border-radius: $ui-radius;
+	@include lb-caps(1.2rem, 0.2rem);
+	color: $ui-text-muted;
 }
 
 .ms-item-image {
@@ -1732,7 +1771,6 @@
 	max-width: 50%;
 	margin: 0.6rem;
 	background: $ui-panel-solid;
-	border: 1px solid $lb-border;
 
 	&::before {
 		content: "";
