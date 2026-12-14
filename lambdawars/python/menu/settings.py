@@ -2,7 +2,7 @@
 
     Reads and applies the same settings as the native option dialogs of the game
     (client/lambdawars/gameui/wars: vvideo.cpp, vaudio.cpp, vkeyboardmouse.cpp and
-    vmultiplayer.cpp, the gamma dialog and the key bindings of scripts/kb_act.lst).
+    vmultiplayer.cpp, the gamma dialog and the key bindings of the keyboard options).
     Settings are passed to the page by id, with values the page shows directly. What
     Python can't reach (video modes, anti-aliasing modes, the voice tweak API and the
     audio language) comes from the _gamesettings module of the client.
@@ -21,8 +21,26 @@ try:
 except ImportError:
     _gamesettings = None
 
-KEY_ACTIONS_PATH = 'scripts/kb_act.lst'
-DEFAULT_CONFIG_PATH = 'cfg/config_default.cfg'
+#: The two key layouts of the game, switched by cl_active_config (hl2wars_in_main.cpp): the actions of the
+#: key list, the file the keys are kept in and the keys of a new installation. Only the active layout is
+#: bound, the other one is changed in its file. The engine refreshes the first person keys from their
+#: default on each switch, unless the menu wrote config_fps_custom.cfg.
+KEY_LAYOUTS = {
+    'rts': {
+        'config': 'config_rts',
+        'actions': 'scripts/kb_act_config_rts.lst',
+        'file': 'cfg/config_rts.cfg',
+        'default': 'cfg/config_rts_default.cfg',
+    },
+    'fps': {
+        'config': 'config_fps',
+        'actions': 'scripts/kb_act.lst',
+        'file': 'cfg/config_fps_custom.cfg',
+        'default': 'cfg/config_fps_default.cfg',
+    },
+}
+#: Commands of the key lists that the configs bind under another name: control group 10 is slot0 on key 0
+KEY_COMMAND_ALIASES = {'slot10': 'slot0'}
 
 #: Windowed modes the video dialog always offers, besides the fullscreen modes (vvideo.cpp)
 EXTRA_WINDOWED_MODES = [(1280, 720), (1920, 1080)]
@@ -70,6 +88,46 @@ def ParseQuotedLine(line):
         return shlex.split(line)
     except ValueError:
         return []
+
+
+def ParseConfigLine(line):
+    """ Splits a line of a config file into its words. Unlike ParseQuotedLine a backslash is a plain
+        character, so bind "\\" keeps its key. """
+    line = line.strip()
+    if not line or line.startswith('//'):
+        return []
+    return [quoted or plain for quoted, plain in re.findall(r'"([^"]*)"|(\S+)', line)]
+
+
+def ReadBindings(path):
+    """ The key bindings of a config file, as an ordered list of [key, command] with each key once. Keys are
+        lower case. Returns None when the file doesn't exist. """
+    if not filesystem.FileExists(path, 'MOD'):
+        return None
+    bindings = []
+    content = filesystem.ReadFile(path, 'MOD', textmode=True) or ''
+    for line in content.splitlines():
+        words = ParseConfigLine(line)
+        if not words:
+            continue
+        name = words[0].lower()
+        if name == 'unbindall':
+            bindings = []
+        elif name == 'unbind' and len(words) >= 2:
+            bindings = [binding for binding in bindings if binding[0] != words[1].lower()]
+        elif name == 'bind' and len(words) >= 3:
+            key = words[1].lower()
+            bindings = [binding for binding in bindings if binding[0] != key]
+            bindings.append([key, words[2]])
+    return bindings
+
+
+def FirstKeys(bindings):
+    """ The first key of each command of a list of [key, command]. """
+    keys = {}
+    for key, command in bindings:
+        keys.setdefault(command, key)
+    return keys
 
 
 class WebSettings(WebViewComponent):
@@ -210,11 +268,20 @@ class WebSettings(WebViewComponent):
             if available.get(setting, True):
                 available[setting] = ConVar(convarname).IsValid()
 
-        # Key bindings
-        keys = self.LoadKeyActions()
-        for section in keys:
-            for action in section['actions']:
-                values['key:' + action['command']] = engine.Key_LookupBinding(action['command']) or ''
+        # Key bindings, of each layout: values 'key:<layout>:<command>'. The active layout is bound, the
+        # other one is read from its file.
+        keys = {}
+        defaultkeys = {}
+        active = self.ActiveKeyLayout()
+        for layout in KEY_LAYOUTS:
+            keys[layout] = self.LoadKeyActions(layout)
+            defaultkeys[layout] = FirstKeys(ReadBindings(KEY_LAYOUTS[layout]['default']) or [])
+            filekeys = None if layout == active else FirstKeys(self.LayoutBindings(layout))
+            for section in keys[layout]:
+                for action in section['actions']:
+                    command = action['command']
+                    key = engine.Key_LookupBinding(command) if filekeys is None else filekeys.get(command)
+                    values['key:%s:%s' % (layout, command)] = key or ''
 
         return {
             'values': values,
@@ -224,7 +291,8 @@ class WebSettings(WebViewComponent):
             'recommended': self.BuildRecommendedVideoSettings(antialiasmodes),
             'languages': languages,
             'keys': keys,
-            'defaultkeys': self.LoadDefaultKeys(),
+            'defaultkeys': defaultkeys,
+            'activekeys': active,
             'micvolumefound': bool(voice and voice['micvolumefound']),
         }
 
@@ -271,15 +339,25 @@ class WebSettings(WebViewComponent):
             'pagedpool': recommended['mem_level'],
         }
 
-    def LoadKeyActions(self):
-        """ The actions of kb_act.lst, as sections [{'title', 'actions': [{'command', 'label'}]}]. """
+    def ActiveKeyLayout(self):
+        """ The layout that is bound now: first person only while playing in that mode. """
+        return 'fps' if ConVar('cl_active_config').GetString() == KEY_LAYOUTS['fps']['config'] else 'rts'
+
+    def LayoutBindings(self, layout):
+        """ The keys of a layout that isn't bound now, from its file or else its default. """
+        files = KEY_LAYOUTS[layout]
+        bindings = ReadBindings(files['file'])
+        return bindings if bindings is not None else (ReadBindings(files['default']) or [])
+
+    def LoadKeyActions(self, layout):
+        """ The actions of the key list of a layout, as sections [{'title', 'actions': [{'command', 'label'}]}]. """
         sections = []
-        content = filesystem.ReadFile(KEY_ACTIONS_PATH, 'GAME', textmode=True) or ''
+        content = filesystem.ReadFile(KEY_LAYOUTS[layout]['actions'], 'GAME', textmode=True) or ''
         for line in content.splitlines():
             words = ParseQuotedLine(line)
             if len(words) < 2:
                 continue
-            command, label = words[0], words[1]
+            command, label = KEY_COMMAND_ALIASES.get(words[0], words[0]), words[1]
             if command == 'blank':
                 if label.startswith('#'):
                     sections.append({'title': Localize(label), 'actions': []})
@@ -289,15 +367,27 @@ class WebSettings(WebViewComponent):
             sections[-1]['actions'].append({'command': command, 'label': Localize(label)})
         return [section for section in sections if section['actions']]
 
-    def LoadDefaultKeys(self):
-        """ The first key of each command bound in config_default.cfg, used by "Use defaults". """
-        defaultkeys = {}
-        content = filesystem.ReadFile(DEFAULT_CONFIG_PATH, 'MOD', textmode=True) or ''
-        for line in content.splitlines():
-            words = ParseQuotedLine(line)
-            if len(words) >= 3 and words[0].lower() == 'bind':
-                defaultkeys.setdefault(words[2], words[1])
-        return defaultkeys
+    def ApplyKeyChanges(self, layout, keychanges, current, active):
+        """ Moves the actions of a layout to their new keys, [(command, key)]. The old key of each action is
+            unbound first, so keys can be swapped. The active layout is bound, the other one is written to
+            its file. The first person keys are written to their file in both cases, the engine doesn't
+            keep them. """
+        oldkeys = [current.get('key:%s:%s' % (layout, command)) for command, key in keychanges]
+        if layout == active:
+            for oldkey in oldkeys:
+                if oldkey:
+                    engine.ClientCmd_Unrestricted('unbind "%s"' % oldkey)
+            for command, key in keychanges:
+                if key:
+                    engine.ClientCmd_Unrestricted('bind "%s" "%s"' % (key, command))
+        if layout != active or layout == 'fps':
+            oldkeys = set(oldkey.lower() for oldkey in oldkeys if oldkey)
+            newkeys = dict((key.lower(), command) for command, key in keychanges if key)
+            bindings = [[key, command] for key, command in self.LayoutBindings(layout)
+                        if key not in oldkeys and key not in newkeys]
+            bindings += [[key, command] for key, command in newkeys.items()]
+            content = 'unbindall\r\n' + ''.join('bind "%s" "%s"\r\n' % (key, command) for key, command in bindings)
+            filesystem.WriteFile(KEY_LAYOUTS[layout]['file'], 'MOD', content)
 
     # Applying
     def ApplySettings(self, changes):
@@ -375,15 +465,14 @@ class WebSettings(WebViewComponent):
         if changed('console'):
             ConVar('con_enable').SetValue(bool(values['console']))
 
-        # Key bindings: the old key of each changed action is unbound first, so keys can be swapped
-        keychanges = [(setting[4:], values[setting]) for setting in changes if setting.startswith('key:') and changed(setting)]
-        for command, key in keychanges:
-            oldkey = current.get('key:' + command)
-            if oldkey:
-                engine.ClientCmd_Unrestricted('unbind "%s"' % oldkey)
-        for command, key in keychanges:
-            if key:
-                engine.ClientCmd_Unrestricted('bind "%s" "%s"' % (key, command))
+        # Key bindings, per layout
+        active = self.ActiveKeyLayout()
+        for layout in KEY_LAYOUTS:
+            prefix = 'key:%s:' % layout
+            keychanges = [(setting[len(prefix):], values[setting]) for setting in changes
+                          if setting.startswith(prefix) and changed(setting)]
+            if keychanges:
+                self.ApplyKeyChanges(layout, keychanges, current, active)
 
         # Multiplayer, like Multiplayer::OnCommand
         if changed('landiscovery'):
