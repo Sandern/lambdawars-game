@@ -1,5 +1,6 @@
 "hlw_meltdown"
 {
+	"displayname"	"Washed Away"
 	// minimap info
 	"material"	"overviews/hlw_washedaway"	// texture file
 	"pos_x"		"-5126"						// X coordinate,

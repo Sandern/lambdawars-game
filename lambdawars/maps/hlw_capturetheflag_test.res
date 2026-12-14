@@ -1,5 +1,6 @@
 "hlw_capturetheflag_test"
 {
+	"displayname"	"Capture the Flag Test"
     // minimap info
 	"material"	"overviews/hlw_capturetheflag_test"	// texture file
 	"pos_x"		"-8612"					// X coordinate,

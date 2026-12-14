@@ -1,5 +1,6 @@
 "hlw_battlemounds"
 {
+	"displayname"	"Battle Mounds"
     	// minimap info
 	"material"	"overviews/hlw_battlemounds"	// texture file
 	"pos_x"		"-7165"				// X coordinate,

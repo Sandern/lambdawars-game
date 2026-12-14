@@ -474,8 +474,6 @@ class UnitBaseBuildingShared(object):
     def OnUnitTypeChanged(self, oldunittype):
         super().OnUnitTypeChanged(oldunittype)
 
-        self.RebuildSelectionBounds()
-
         unitinfo = self.unitinfo
 
         if oldunittype:
@@ -594,17 +592,6 @@ class UnitBaseBuildingShared(object):
                 return False
         return super().IsSelectableByPlayer(player, target_selection)
 
-    # Show selection circle when the mouse hovers on us
-    def OnCursorEntered(self, player):
-        super().OnCursorEntered(player)
-        self.drawselection += 1
-        self.CheckDrawSelection()
-
-    def OnCursorExited(self, player):
-        super().OnCursorExited(player)
-        self.drawselection -= 1
-        self.CheckDrawSelection()
-
     def BuildThink(self):
         # Update abilities if they want to be updated
         for abi in self.checkabilities:
@@ -718,52 +705,15 @@ class UnitBaseBuildingShared(object):
                     continue
                 res_info.UpdateResourceCap(self.addrescapsowner, amount)
 
-    def SetSelectionParticleCornerCP(self, particle, cp, origin, offset, yaw):
-        VectorYawRotate(offset, yaw, offset)
-        point = origin + offset
-        particle.SetControlPoint(cp, point)
-
-    def RebuildSelectionBounds(self):
-        unitinfo = self.unitinfo
-        self.selectionmins = self.CollisionProp().OBBMins() if not unitinfo.mins else unitinfo.mins
-        self.selectionmaxs = self.CollisionProp().OBBMaxs() if not unitinfo.maxs else unitinfo.maxs
-
-    def CreateParticleSelectionEffect(self):
-        unitinfo = self.unitinfo
-        projorigin = self.GetAbsOrigin()
-        angles = self.GetAbsAngles()
-        mins = self.selectionmins
-        maxs = self.selectionmaxs
-        offsetz = 64.0
-        yaw = angles.y
-
-        offset1 = Vector(mins.x, mins.y, offsetz)
-        VectorYawRotate(offset1, yaw, offset1)
-
-        self.selectionparticle = self.ParticleProp().Create(self.selectionparticlename, PATTACH_ABSORIGIN_FOLLOW, -1, offset1)
-        self.selectionparticle.SetControlPoint(self.selectionparticlecolorcp, self.GetTeamColor())
-        radius = self.CollisionProp().BoundingRadius2D() * self.scaleprojectedtexture
-
-        projorigin += offset1
-        # ndebugoverlay.Box(projorigin, -Vector(16, 16, 0), Vector(16, 16, 16), 0, 255, 0, 255, 15.0)
-        self.SetSelectionParticleCornerCP(self.selectionparticle, 1, projorigin, Vector(maxs.x - mins.x, 0, 0), yaw)
-        self.SetSelectionParticleCornerCP(self.selectionparticle, 2, projorigin, Vector(0, maxs.y - mins.y, 0), yaw)
-        self.SetSelectionParticleCornerCP(self.selectionparticle, 3, projorigin, Vector(maxs.x - mins.x, maxs.y - mins.y, 0), yaw)
-
     def GetBuildProgress(self):
         ''' Returns build/construct progress for UnitProgressBarScreen. '''
         return 0
 
     # Selection texture
     scaleprojectedtexture = 1.2
-    # Selection particle
+    # Selection visual kind marker ('unit_square' = box), read by the
+    # batched C++ selection mesh. No particle is spawned anymore.
     selectionparticlename = 'unit_square'
-    # Control point for color of selection particle
-    selectionparticlecolorcp = 4
-    # Selection mins bounds
-    selectionmins = vec3_origin
-    # Selection maxs bounds
-    selectionmaxs = vec3_origin
     # Radius used for flattening flora
     flora_flatten_radius = None
 
@@ -822,34 +772,6 @@ class UnitBaseBuilding(UnitBaseBuildingShared, BaseClass):
         if isserver:
             self.UseClientSideAnimation()
             self.SetAlwaysSendFullSelectionData(True)  # Always send Health/Energy at full resolution for buildings
-
-    def RebuildSelectionBounds(self):
-        unitinfo = self.unitinfo
-        mins = self.CollisionProp().OBBMins() if not unitinfo.mins else unitinfo.mins
-        maxs = self.CollisionProp().OBBMaxs() if not unitinfo.maxs else unitinfo.maxs
-
-        for dunitinfo in unitinfo.dummies:
-            if dunitinfo.decorative:
-                continue
-
-            modelname = dunitinfo.modellist[0] if dunitinfo.modellist else dunitinfo.modelname
-            if dunitinfo.mins and dunitinfo.maxs:
-                dmins = dunitinfo.mins
-                dmaxs = dunitinfo.maxs
-            else:
-                model = modelinfo.FindOrLoadModel(modelname)
-                dmins, dmaxs = modelinfo.GetModelBounds(model)
-
-            mins.x = min(mins.x, dmins.x)
-            mins.y = min(mins.y, dmins.y)
-            mins.z = min(mins.z, dmins.z)
-
-            maxs.x = max(maxs.x, dmaxs.x)
-            maxs.y = max(maxs.y, dmaxs.y)
-            maxs.z = max(maxs.z, dmaxs.z)
-
-        self.selectionmins = mins
-        self.selectionmaxs = maxs
 
     if isserver:
         def UpdateOnRemove(self):
@@ -1274,8 +1196,9 @@ class UnitBaseBuilding(UnitBaseBuildingShared, BaseClass):
 
             self.onconstructed.FireOutput(self, self)
 
-        self.CreateCoverSpots()
 
+        self.CreateCoverSpots()
+        
     def CheckTech(self):
         if not isserver:
             return

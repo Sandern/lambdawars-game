@@ -20,8 +20,10 @@ if isserver:
     from playermgr import ListPlayersForOwnerNumber
     from particles import PrecacheParticleSystem, DispatchParticleEffect, PATTACH_POINT_FOLLOW
     from utils import UTIL_Remove, UTIL_EntitiesInBox, UTIL_ScreenShake, SHAKE_START
-    from entities import CBeam, CSprite, SpawnBlood, CTakeDamageInfo, RadiusDamage
+    from entities import CBeam, CSprite, SpawnBlood, CTakeDamageInfo, RadiusDamage, FOWFLAG_HIDDEN, FOWFLAG_NOTRANSMIT
     from wars_game.achievements import IsCommonGameMode
+else:
+    from entities import SHOULDTRANSMIT_END
 
 
 @entity('unit_dog', networked=True)
@@ -75,6 +77,22 @@ class UnitDog(BaseClass):
     def StopSounds(self):
         self.StopSound('NPC_dog.Idlemode_loop')
         self.StopSound('NPC_dog.Combatmode_loop')
+
+    if isclient:
+        def ShouldDraw(self):
+            draw = super().ShouldDraw()
+            if not draw or self.IsDormant() or not self.FOWShouldShow():
+                self.StopSounds()
+            return draw
+
+        def NotifyShouldTransmit(self, state):
+            super().NotifyShouldTransmit(state)
+            if state == SHOULDTRANSMIT_END:
+                self.StopSounds()
+
+        def UpdateOnRemove(self):
+            super().UpdateOnRemove()
+            self.StopSounds()
 
     if isserver:
         def Event_Killed(self, info):
@@ -176,6 +194,7 @@ class UnitDog(BaseClass):
             ]
 
             self.beams[i] = CBeam.BeamCreate( "sprites/physcannon_bluelight2.vmt", 5.0 )
+            self.beams[i].AddFOWFlags(FOWFLAG_HIDDEN | FOWFLAG_NOTRANSMIT)
 
             self.beams[i].EntsInit( self.physicsent, self )
             self.beams[i].SetEndAttachment( self.LookupAttachment( attachNames[i] ) )

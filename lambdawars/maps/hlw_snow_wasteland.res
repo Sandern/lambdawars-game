@@ -1,5 +1,6 @@
 "hlw_snow_wasteland"
 {
+	"displayname"	"Snow Wasteland"
 	// minimap info
 	"material"	"overviews/hlw_snow_wasteland"	// texture file
 	"pos_x"		"-10205"	// X coordinate,

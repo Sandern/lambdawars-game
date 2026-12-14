@@ -1,5 +1,6 @@
 "or_trapped"
 {
+	"displayname"	"Trapped v2"
     // minimap info
 	"material"	"overviews/or_trapped"	// texture file
 	"pos_x"		"-2977"	// X coordinate,

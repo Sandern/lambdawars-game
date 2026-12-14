@@ -1,5 +1,6 @@
 "hlw_woodland"
 {
+	"displayname"	"Woodland"
     // minimap info
 	"material"	"overviews/hlw_woodland"	// texture file
 	"pos_x"		"-8200"						// X coordinate,

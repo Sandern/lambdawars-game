@@ -1,5 +1,6 @@
 "sp_waste"
 {
+	"displayname"	"Waste"
     // minimap info
 	"name" "Waste"
 	"description" "#sp_waste_MissionDescription"

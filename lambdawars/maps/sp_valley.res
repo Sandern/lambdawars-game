@@ -1,5 +1,6 @@
 "sp_valley"
 {
+	"displayname"	"Valley"
 	// Mission information
 	"name" "Valley"
 	"description" "#Sp_Valley_MissionDescription"

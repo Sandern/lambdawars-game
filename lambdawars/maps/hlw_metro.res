@@ -1,5 +1,6 @@
 "hlw_metro"
 {
+	"displayname"	"Metro"
 	// Overview: scale 17.50, pos_x -16455, pos_y 8972
     // minimap info
 	"material"	"overviews/hlw_metro"	// texture file

@@ -1,5 +1,6 @@
 "hlw_fortress"
 {
+	"displayname"	"Fortress"
 	// minimap info
 
 

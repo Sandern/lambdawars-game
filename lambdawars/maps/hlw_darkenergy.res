@@ -1,5 +1,6 @@
 "hlw_darkenergy"
 {
+	"displayname"	"Dark Energy"
 	"material"	"overviews/hlw_darkenergy"
 	"pos_x"		"-8703"
 	"pos_y"		"8723"

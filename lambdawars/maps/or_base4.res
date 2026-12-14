@@ -1,5 +1,6 @@
 "hlw_battlemounds"
 {
+	"displayname"	"Base 4"
     	// minimap info
 
 	"material"	"overviews/hlw_base4"	// texture file

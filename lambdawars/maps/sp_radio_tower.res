@@ -1,5 +1,6 @@
 "sp_radio_tower"
 {
+	"displayname"	"Radio Tower"
 	// Mission information
 	"name" "Radio Tower"
 	"description" "#Sp_Radio_Tower_MissionDescription"

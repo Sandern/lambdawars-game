@@ -1,5 +1,6 @@
 "or_city"
 {
+	"displayname"	"City"
     	// minimap info
 	"material"	"overviews/or_city"	// texture file
 	"pos_x"		"-205"				// X coordinate,

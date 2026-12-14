@@ -1,5 +1,6 @@
 "hlw_waste"
 {
+	"displayname"	"Waste"
     // minimap info Overview: scale 16.00, pos_x -10139, pos_y 2232
 	"material"	"overviews/hlw_waste"	// texture file
 	"pos_x"		"-9295"					// X coordinate,

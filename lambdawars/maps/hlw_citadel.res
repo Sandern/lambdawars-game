@@ -1,5 +1,6 @@
 "hlw_citadel"
 {
+	"displayname"	"Citadel"
 	//Overview: scale 14.00, pos_x -7389, pos_y 7150
 
 	"material"	"overviews/hlw_citadel"

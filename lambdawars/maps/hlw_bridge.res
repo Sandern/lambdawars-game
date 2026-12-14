@@ -1,5 +1,6 @@
 "hlw_bridge"
 {
+	"displayname"	"Bridge"
 	"material" "overviews/hlw_bridge"
 	"pos_x" "-11013"
 	"pos_y"	"10571"

@@ -19,6 +19,14 @@ if isserver:
     from core.signals import clientactive
 else:
     from entities import C_HL2WarsPlayer
+    from gameinterface import ConVarRef
+    cl_teamcolor_relationbased = ConVarRef('cl_teamcolor_relationbased')
+    cl_teamcolor_self = ConVarRef('cl_teamcolor_self')
+    cl_teamcolor_ally = ConVarRef('cl_teamcolor_ally')
+    cl_teamcolor_enemy = ConVarRef('cl_teamcolor_enemy')
+    cl_teamcolor_self_override = ConVarRef('cl_teamcolor_self_override')
+    cl_teamcolor_ally_override = ConVarRef('cl_teamcolor_ally_override')
+    cl_teamcolor_enemy_override = ConVarRef('cl_teamcolor_enemy_override')
 
 
 #
@@ -72,6 +80,43 @@ dbplayers = PlayerDB(PlayerInfo)
 # Called by the chat hud element.
 def _GetColorForOwnerNumber(ownernumber):
     return dbplayers[ownernumber].color
+
+
+if isclient:
+    def _ParseConVarColor(convar, default_color):
+        try:
+            parts = convar.GetString().split()
+            if len(parts) == 3:
+                r = max(0, min(255, int(parts[0])))
+                g = max(0, min(255, int(parts[1])))
+                b = max(0, min(255, int(parts[2])))
+                return Color(r, g, b, 255)
+        except ValueError:
+            pass
+        return default_color
+
+    def GetOwnerTeamColor(ownernumber):
+        """ Return the display Color for an owner, respecting cl_teamcolor_relationbased and custom ConVars. """
+        if cl_teamcolor_relationbased.GetBool():
+            player = C_HL2WarsPlayer.GetLocalHL2WarsPlayer()
+            if player:
+                localowner = player.GetOwnerNumber()
+                if localowner == ownernumber:
+                    if cl_teamcolor_self_override.GetBool():
+                        return _ParseConVarColor(cl_teamcolor_self, Color(0, 255, 0, 255))
+                    return dbplayers[ownernumber].color
+                d = GetPlayerRelationShip(localowner, ownernumber)
+                if d == Disposition_t.D_HT:
+                    if cl_teamcolor_enemy_override.GetBool():
+                        return _ParseConVarColor(cl_teamcolor_enemy, Color(255, 0, 0, 255))
+                    return dbplayers[ownernumber].color
+                elif d == Disposition_t.D_LI:
+                    if cl_teamcolor_ally_override.GetBool():
+                        return _ParseConVarColor(cl_teamcolor_ally, Color(255, 255, 0, 255))
+                    return dbplayers[ownernumber].color
+                else:
+                    return Color(153, 153, 153, 255)
+        return dbplayers[ownernumber].color
 
 # Relationship info
 #MAX_PLAYERS = 33
@@ -175,6 +220,8 @@ def ClientSetPlayerInfo(id, r, g, b, a, faction, **kwargs):
 @usermessage(messagename='setr')
 def ClientSetRelationship(key, r, **kwargs):
     relationships[key] = Disposition_t(r)
+    from core.units.info import PlayerColorChanged
+    PlayerColorChanged(key[1], None)
 
 
 #

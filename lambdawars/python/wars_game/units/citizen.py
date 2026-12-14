@@ -87,11 +87,16 @@ class UnitCitizen(BaseClass):
         #DispatchParticleEffect("pg_heal", PATTACH_ABSORIGIN_FOLLOW, target)
         target.DoAnimation(target.EFFECT_DOHEAL)
         
+    def OnTeamColorChanged(self):
+        super().OnTeamColorChanged()
+        if isclient and self.revolutionaryfervorfx:
+            self.revolutionaryfervorfx.SetControlPoint(1, self.GetTeamColor(True))
+
     def OnRevolutionaryFervorChanged(self):
         if self.revolutionaryfervoractive:
             if not self.revolutionaryfervorfx:
                 self.revolutionaryfervorfx = self.ParticleProp().Create("pg_partisan_revolution", PATTACH_ABSORIGIN_FOLLOW)
-                self.revolutionaryfervorfx.SetControlPoint(1, self.GetTeamColor())
+                self.revolutionaryfervorfx.SetControlPoint(1, self.GetTeamColor(True))
                 self.revolutionaryfervorfx.SetControlPoint(2, Vector(self.CollisionProp().BoundingRadius2D(), 1.0, 0.0))
         else:
             if self.revolutionaryfervorfx:

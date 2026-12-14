@@ -528,6 +528,7 @@ class UnitHunter(BaseClass):
 
         # Dispatch the elight
         data = CEffectData()
+        data.origin = self.GetAbsOrigin()
         data.attachmentindex = nAttachment
         data.entindex = self.entindex()
         DispatchEffect("HunterMuzzleFlash", data)

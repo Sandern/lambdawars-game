@@ -1,5 +1,6 @@
 "hlw_jungle"
 {
+	"displayname"	"Jungle"
     // minimap info
 	"material"	"overviews/hlw_jungle"	// texture file
 	"pos_x"		"-9220"						// X coordinate,

@@ -1,5 +1,6 @@
 "hlw_skyfight"
 {
+	"displayname"	"Skyfight"
 	// Overview: scale 12.00, pos_x -5827, pos_y 5971
 	"material"	"overviews/hlw_skyfight"
 	"pos_x"		"-5827"

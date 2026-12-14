@@ -1,5 +1,6 @@
 "or_hill"
 {
+	"displayname"	"Hill"
 	// minimap info
 	"material"	"overviews/or_hill"	// texture file
 	"pos_x"		"-4343"	// X coordinate,

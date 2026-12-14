@@ -1,5 +1,6 @@
 "hlw_synth"
 {
+	"displayname"	"Synth"
 	"material"	"overviews/hlw_synth"	// texture file
 	"pos_x"		"-5902"						// X coordinate,
 	"pos_y"		"5902"						// Y coordinate,

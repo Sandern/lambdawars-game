@@ -1,5 +1,6 @@
 "hlw_breakout"
 {
+	"displayname"	"Breakout"
 	// minimap info
 	"material" "overviews/hlw_breakout"
 	"pos_x" "-7483"

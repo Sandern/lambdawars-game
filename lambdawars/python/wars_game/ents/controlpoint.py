@@ -335,6 +335,8 @@ if isserver:
         )
         
 if isclient:
+    from playermgr import GetOwnerTeamColor
+
     class ControlCaptureBarScreen(UnitBarScreen):
         """ Draws the unit health bar. """
         def __init__(self, unit):
@@ -351,9 +353,9 @@ if isclient:
             
             owner = self.unit.GetOwnerNumber()
             if owner != OWNER_NEUTRAL:
-                panel.barcolor = dbplayers[OWNER_NEUTRAL].color
+                panel.barcolor = GetOwnerTeamColor(OWNER_NEUTRAL)
             else:
-                panel.barcolor = dbplayers[self.unit.playercapturing].color
+                panel.barcolor = GetOwnerTeamColor(self.unit.playercapturing)
                     
             super(ControlCaptureBarScreen, self).Draw()
 

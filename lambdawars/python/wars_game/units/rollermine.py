@@ -1,7 +1,7 @@
 from srcbase import *
 from vmath import *
 from core.units import UnitInfo, UnitBaseCombat as BaseClass, UnitVPhysicsLocomotion, UnitBaseAnimState
-from entities import entity, CBeam, D_HT, D_FR, EFL_NO_DISSOLVE
+from entities import entity, CBeam, D_HT, D_FR, EFL_NO_DISSOLVE, FOWFLAG_HIDDEN, FOWFLAG_NOTRANSMIT
 from sound import CSoundEnvelopeController
 from utils import UTIL_TraceHull, trace_t
 from gameinterface import CPVSFilter, CPASAttenuationFilter, PrecacheMaterial
@@ -301,6 +301,7 @@ class UnitRollerMine(BaseClass):
         animating = other if hasattr(other, 'LookupAttachment') else None
 
         if pBeam is not None:
+            pBeam.AddFOWFlags(FOWFLAG_HIDDEN | FOWFLAG_NOTRANSMIT)
             pBeam.EntsInit(other, self)
 
             if animating:

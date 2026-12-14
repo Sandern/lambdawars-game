@@ -1,6 +1,7 @@
 // Overview: scale 19.00, pos_x -7909, pos_y 9480
 "hlw_ruins"
 {
+	"displayname"	"Ruins"
 	"material"	"overviews/hlw_ruins"
 	"pos_x"		"-7909"
 	"pos_y"		"9480"

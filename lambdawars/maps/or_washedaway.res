@@ -1,5 +1,6 @@
 "or_meltdown"
 {
+	"displayname"	"Washed Away"
 	// minimap info
 	"material"	"overviews/or_washedaway"	// texture file
 	"pos_x"		"-4853"						// X coordinate,

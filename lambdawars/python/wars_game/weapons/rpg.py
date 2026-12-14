@@ -9,7 +9,7 @@ from entities import entity, WeaponSound
 from core.weapons import WarsWeaponBase
 from core.ents.homingprojectile import HomingProjectile
 if isserver:
-    from entities import CBaseEntity, RocketTrail
+    from entities import CBaseEntity, RocketTrail, FOWFLAG_HIDDEN, FOWFLAG_NOTRANSMIT
     from utils import (UTIL_SetSize, UTIL_Remove, ExplosionCreate, SF_ENVEXPLOSION_NOSPARKS, SF_ENVEXPLOSION_NODLIGHTS, SF_ENVEXPLOSION_NOSMOKE,
                        UTIL_TraceLine, trace_t, UTIL_PrecacheOther)
     from te import DispatchEffect, CEffectData
@@ -99,6 +99,7 @@ if isserver:
             # Smoke trail.
             self.rockettrail = RocketTrail.CreateRocketTrail()
             if self.rockettrail:
+                self.rockettrail.AddFOWFlags(FOWFLAG_HIDDEN | FOWFLAG_NOTRANSMIT)
                 self.rockettrail.opacity = 0.2
                 self.rockettrail.spawnrate = 100
                 self.rockettrail.particlelifetime = 0.5

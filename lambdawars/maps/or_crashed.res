@@ -1,5 +1,6 @@
 "or_crashed"
 {
+	"displayname"	"Crashed"
     // minimap info
 	"material"	"overviews/hlw_crashed"	// texture file
 	"pos_x"		"-2919"	// X coordinate,

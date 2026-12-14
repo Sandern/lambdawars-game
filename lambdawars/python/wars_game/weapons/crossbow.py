@@ -1,6 +1,7 @@
 from srcbase import *
 from vmath import *
-from entities import entity, WeaponSound, CSprite, CBaseCombatCharacter, CreateEntityByName, MOVECOLLIDE_FLY_CUSTOM
+from entities import (entity, WeaponSound, CSprite, CBaseCombatCharacter, CreateEntityByName,
+                      MOVECOLLIDE_FLY_CUSTOM, FOWFLAG_HIDDEN, FOWFLAG_NOTRANSMIT)
 from core.weapons import WarsWeaponBase, VECTOR_CONE_6DEGREES
 from core.abilities import AttackAbilityAsAttack, AbilityAsAttack
 from core.units import UnitInfo, UnitDamageControllerInfo, CreateUnit
@@ -51,17 +52,36 @@ class CrossbowBolt(HomingProjectile):
         return bolt
 
     if isclient:
+        bolttrailfx = None
+
+        def ShouldDraw(self):
+            draw = super().ShouldDraw()
+            if not draw or self.IsDormant() or not self.FOWShouldShow():
+                if self.bolttrailfx:
+                    self.bolttrailfx.StopEmission()
+                    self.bolttrailfx = None
+            elif not self.bolttrailfx:
+                self.bolttrailfx = self.ParticleProp().Create(self.particletrailname, PATTACH_ABSORIGIN_FOLLOW)
+            return draw
+
         def OnDataChanged(self, type):
             super().OnDataChanged(type)
 
-            if type == DATA_UPDATE_CREATED:
-                self.ParticleProp().Create(self.particletrailname, PATTACH_ABSORIGIN_FOLLOW)
+            if self.IsDormant() or not self.FOWShouldShow():
+                if self.bolttrailfx:
+                    self.bolttrailfx.StopEmission()
+                    self.bolttrailfx = None
+                return
+
+            if not self.bolttrailfx:
+                self.bolttrailfx = self.ParticleProp().Create(self.particletrailname, PATTACH_ABSORIGIN_FOLLOW)
 
     def CreateSprites(self):
         # Start up the eye glow
         self.glowsprite = CSprite.SpriteCreate("sprites/light_glow02_noz.vmt", self.GetLocalOrigin(), False)
 
         if self.glowsprite is not None:
+            self.glowsprite.AddFOWFlags(FOWFLAG_HIDDEN | FOWFLAG_NOTRANSMIT)
             self.glowsprite.FollowEntity(self)
             self.glowsprite.SetTransparency(kRenderGlow, 255, 255, 255, 128, kRenderFxNoDissipation)
             self.glowsprite.SetScale(0.2)
