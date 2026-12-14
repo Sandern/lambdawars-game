@@ -2552,39 +2552,10 @@ img.v6-nologo {
 	width: 60rem;
 	margin: 6rem 0 2rem;
 	padding: 3.6rem 4rem 3.2rem;
-	background: rgba(18, 20, 22, 0.94);
+	background: rgba($ui-panel-solid, 0.96);
 	border: 1px solid $white10;
 	box-shadow: 0 3rem 8rem rgba($black, 0.65);
 	animation: st-up .18s ease-out;
-}
-
-.ig-heading {
-	display: flex;
-	align-items: center;
-}
-
-.ig-chip {
-	display: flex;
-	align-items: center;
-	height: 2.2rem;
-	margin-left: 1rem;
-	padding: 0 0.8rem;
-	border: 1px solid rgba($white, 0.14);
-	border-radius: $ui-radius;
-	@include lb-caps(1.2rem, 0.16rem);
-	color: $ui-text-soft;
-}
-
-.ig-chip-extra {
-	margin-left: 0.5rem;
-}
-
-.ig-chip-dot {
-	width: 0.6rem;
-	height: 0.6rem;
-	margin-right: 0.6rem;
-	border-radius: 50%;
-	background: $ui-green;
 }
 
 .ig-title {
@@ -2600,7 +2571,6 @@ img.v6-nologo {
 	margin: 0.6rem 0 0;
 	font-size: 1.6rem;
 	line-height: 1.45;
-	font-variant-numeric: tabular-nums;
 	color: $ui-text-soft;
 }
 
@@ -2630,6 +2600,7 @@ img.v6-nologo {
 	font-family: $font-body;
 	font-weight: normal;
 	font-size: 1.3rem;
+	font-variant-numeric: tabular-nums;
 	letter-spacing: 0;
 }
 
@@ -2703,6 +2674,7 @@ img.v6-nologo {
 }
 
 .ig-section-title {
+	@include v6-heading(1.6rem);
 	margin: 2.6rem 0 1.2rem;
 }
 

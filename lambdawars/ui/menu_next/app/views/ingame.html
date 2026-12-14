@@ -1,13 +1,5 @@
 <div class="pg-page ig-page">
 	<section class="ig-card" aria-labelledby="ig-title">
-		<span class="pg-card-corner"></span>
-
-		<div class="ig-heading">
-			<span class="pg-eyebrow">{{ 'MenuInGame' | translate }}</span>
-			<span class="ig-chip" ng-if="isoffline">{{ 'IG_Offline' | translate }}</span>
-			<span class="ig-chip" ng-if="!isoffline"><span class="ig-chip-dot"></span>{{ 'IG_Online' | translate }}</span>
-			<span class="ig-chip" ng-if="ishosting && !isoffline">{{ 'IG_Hosting' | translate }}<span class="ig-chip-extra" ng-if="host_numplayers > 1">&middot; {{ host_numplayers }} {{ 'IG_Players' | translate }}</span></span>
-		</div>
 		<h1 class="ig-title" id="ig-title">{{ 'IG_Title' | translate }}</h1>
 		<p class="ig-status">{{ (isoffline ? 'IG_Status_Offline' : (ishosting ? 'IG_Status_Host' : 'IG_Status_Online')) | translate }}</p>
 
