@@ -715,7 +715,7 @@ class WarsBaseGameRules(CHL2WarsGameRules):
         
         FireSignalRobust(playerdefeated, ownernumber=ownernumber)
 
-        for unit in unitlist[ownernumber]:
+        for unit in list(unitlist[ownernumber]):
             unit.OnPlayerDefeated()
         
         if self.spectateondefeat:
