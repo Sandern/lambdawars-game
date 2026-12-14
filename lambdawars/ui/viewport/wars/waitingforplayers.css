@@ -26,7 +26,6 @@
 	overflow: hidden;
 	background: rgba(18, 20, 22, 0.94);
 	border: 1px solid rgba(255, 255, 255, 0.1);
-	border-radius: 4px;
 	box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
 	font-family: 'WFP Roboto', Arial, sans-serif;
 	color: #ece9e2;
@@ -43,17 +42,6 @@
 	font-family: 'WFP Roboto Condensed', Arial, sans-serif;
 	font-weight: 700;
 	text-transform: uppercase;
-}
-
-.wfp-corner {
-	position: absolute;
-	z-index: 1;
-	left: -1px;
-	top: -1px;
-	width: 22px;
-	height: 22px;
-	border-left: 2px solid #cf880d;
-	border-top: 2px solid #cf880d;
 }
 
 /* Banner, fading into the panel */
@@ -84,38 +72,8 @@
 	min-width: 0;
 }
 
-.wfp-eyebrow {
-	display: flex;
-	align-items: center;
-	font-family: 'WFP Roboto Condensed', Arial, sans-serif;
-	font-weight: 700;
-	font-size: 13px;
-	letter-spacing: 2.3px;
-	text-transform: uppercase;
-	color: #cf880d;
-}
-
-.wfp-dot {
-	width: 7px;
-	height: 7px;
-	margin-right: 8px;
-	border-radius: 50%;
-	background: #cf880d;
-	animation: wfp-pulse 1.6s ease-in-out infinite;
-}
-
-.wfp.wfp-starting .wfp-dot {
-	background: #5cc28b;
-	animation: none;
-}
-
-@keyframes wfp-pulse {
-	0%, 100% { opacity: 1; }
-	50% { opacity: .35; }
-}
-
 .wfp-title {
-	margin: 8px 0 0;
+	margin: 0;
 	overflow: hidden;
 	font-weight: 500;
 	font-size: 34px;
@@ -144,18 +102,15 @@
 }
 
 .wfp-timer-label {
-	font-family: 'WFP Roboto Condensed', Arial, sans-serif;
-	font-weight: 700;
-	font-size: 12px;
-	letter-spacing: 2px;
-	text-transform: uppercase;
-	color: #8f897f;
+	font-size: 14px;
+	color: #8b9194;
 }
 
 .wfp-countdown {
 	margin-top: 4px;
-	font-family: Consolas, monospace;
+	font-weight: 500;
 	font-size: 40px;
+	font-variant-numeric: tabular-nums;
 	line-height: 44px;
 	color: #ece9e2;
 }
@@ -178,8 +133,8 @@
 }
 
 .wfp-progress-count {
-	font-family: Consolas, monospace;
 	font-size: 14px;
+	font-variant-numeric: tabular-nums;
 	color: #a3a7a9;
 }
 
@@ -194,7 +149,7 @@
 .wfp-progress-fill {
 	height: 4px;
 	width: 0;
-	background: #cf880d;
+	background: #e9952a;
 	transition: width .3s;
 }
 
@@ -220,12 +175,9 @@
 
 .wfp-team h2 {
 	margin: 0 0 6px;
-	font-family: 'WFP Roboto Condensed', Arial, sans-serif;
-	font-weight: 700;
-	font-size: 13px;
-	letter-spacing: 2.3px;
-	text-transform: uppercase;
-	color: #a3a7a9;
+	font-weight: 500;
+	font-size: 16px;
+	color: #ece9e2;
 }
 
 .wfp-team ul {
@@ -247,7 +199,7 @@
 	height: 12px;
 	margin-right: 12px;
 	border-radius: 50%;
-	background: #8f897f;
+	background: #8b9194;
 	box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.4);
 }
 
@@ -262,16 +214,12 @@
 
 .wfp-tag {
 	margin-left: 8px;
-	font-family: 'WFP Roboto Condensed', Arial, sans-serif;
-	font-weight: 700;
-	font-size: 11px;
-	letter-spacing: 1.8px;
-	text-transform: uppercase;
-	color: #8f897f;
+	font-size: 14px;
+	color: #8b9194;
 }
 
 .wfp-tag-you {
-	color: #cf880d;
+	color: #e9952a;
 }
 
 .wfp-state {
@@ -309,7 +257,7 @@
 }
 
 .wfp-player-disconnected .wfp-name {
-	color: #8f897f;
+	color: #8b9194;
 }
 
 @keyframes wfp-spin {
@@ -330,12 +278,9 @@
 
 .wfp-motd-section h2 {
 	margin: 0;
-	font-family: 'WFP Roboto Condensed', Arial, sans-serif;
-	font-weight: 700;
-	font-size: 12px;
-	letter-spacing: 2.2px;
-	text-transform: uppercase;
-	color: #8f897f;
+	font-weight: 500;
+	font-size: 16px;
+	color: #ece9e2;
 }
 
 #wars_waitingforplayers_motd {
