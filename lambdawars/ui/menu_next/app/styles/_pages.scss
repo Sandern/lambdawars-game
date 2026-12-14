@@ -434,87 +434,494 @@
 	}
 }
 
-// Home dashboard: actions, lobbies and the last game on the left, the global chat docked on the right
+// Home (V6): the quick join and the single player column on top, the other lobbies and host again below.
+// Shares the mission card, row text and host again classes with the Offline page.
 
-.pg-home {
-	flex-direction: row;
+.hm-warning {
+	color: $orange;
 }
 
-.hm-main {
-	display: flex;
-	flex-direction: column;
-	flex: 1;
-	min-width: 0;
+.hm-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 52rem;
+	grid-template-rows: 44rem minmax(0, 1fr);
+	grid-column-gap: 4.8rem;
+	grid-row-gap: 4.8rem;
+	height: 100%;
+	padding: 0.6rem 0.6rem 0;
+	font-family: $font-body;
+	color: $ui-text-secondary;
+}
+
+.hm-grow {
+	flex-grow: 1;
 }
 
 .hm-heading {
-	display: flex;
-	flex-direction: row;
-	align-items: flex-end;
+	@include v6-heading(1.9rem);
 	flex-shrink: 0;
+	height: 3.2rem;
+}
 
-	.pg-heading {
-		flex: 1;
-		min-width: 0;
+.hm-meta {
+	font-size: 1.5rem;
+	color: $ui-text-secondary;
+}
+
+.hm-link {
+	font-size: 1.7rem;
+	@include v6-link;
+}
+
+// The filled accent button: the one main action of the page
+.lb-btn.hm-btn-primary {
+	width: 30rem;
+	height: 5.8rem;
+	background: $orange;
+	border-color: $orange;
+	@include lb-caps(2rem, 0.36rem);
+	color: $ui-on-orange;
+
+	.icon {
+		width: 1.8rem;
+		height: 1.8rem;
+		margin: 0 0 0 1.2rem;
+	}
+
+	&:hover:not(:disabled) {
+		background: $lightorange;
+		border-color: $lightorange;
+		color: $ui-on-orange;
 	}
 }
 
-.hm-stats {
-	display: flex;
-	flex-direction: row;
-	padding-bottom: 0.6rem;
-}
-
-.hm-stat {
-	display: flex;
-	flex-direction: column;
-	align-items: flex-end;
-	margin-left: 3.6rem;
-}
-
-.hm-stat-value {
+// Hatched "no image" area with the faded logo
+.hm-nomap {
 	display: flex;
 	align-items: center;
+	justify-content: center;
+	@include v6-hatch;
+
+	img {
+		width: 6rem;
+		height: 5.3rem;
+		opacity: 0.35;
+		filter: grayscale(1) brightness(1.5);
+	}
+}
+
+// Quick join
+
+.hm-join {
+	display: flex;
+	flex-direction: row;
+	min-width: 0;
+	background: $ui-panel-solid;
+	border: 1px solid $ui-line;
+}
+
+.hm-join-map {
+	position: relative;
+	flex-shrink: 0;
+	width: 44rem;
+	height: 44rem;
+	margin: -1px 0 0 -1px;
+	// Shows when the overview image can't be loaded
+	@include v6-hatch;
+
+	> img, > .hm-nomap {
+		display: block;
+		width: 100%;
+		height: 100%;
+	}
+}
+
+// Corner brackets around the minimap
+.hm-bracket {
+	position: absolute;
+	width: 1.8rem;
+	height: 1.8rem;
+	border: 0 solid $orange;
+}
+.hm-bracket-tl { left: -0.6rem; top: -0.6rem; border-left-width: 2px; border-top-width: 2px; }
+.hm-bracket-tr { right: -0.6rem; top: -0.6rem; border-right-width: 2px; border-top-width: 2px; }
+.hm-bracket-bl { left: -0.6rem; bottom: -0.6rem; border-left-width: 2px; border-bottom-width: 2px; }
+.hm-bracket-br { right: -0.6rem; bottom: -0.6rem; border-right-width: 2px; border-bottom-width: 2px; }
+
+.hm-join-body {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	min-width: 0;
+	padding: 4rem 4.4rem;
+}
+
+.hm-join-title {
+	@include v6-heading(4rem);
+	letter-spacing: -0.015em;
+}
+
+.hm-join-need {
+	margin: 0.8rem 0 0;
+	font-size: 1.7rem;
+	line-height: 1.4;
+	color: $ui-text-secondary;
+}
+
+.hm-join-lobby {
+	display: flex;
+	flex-direction: column;
+	margin-top: 4rem;
+}
+
+.hm-join-name {
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
 	font-weight: 500;
-	font-size: 2.8rem;
+	font-size: 2.6rem;
 	color: $ui-text;
+}
 
-	.pg-pulse {
-		margin-right: 0.8rem;
+.hm-join-mode {
+	margin-top: 0.4rem;
+	font-size: 1.7rem;
+	color: $ui-text-secondary;
+}
+
+.hm-join-players {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	margin-top: 1.8rem;
+	margin-bottom: auto;
+}
+
+// One square per slot, filled for the players in the lobby
+.hm-pips {
+	display: flex;
+	flex-wrap: wrap;
+	max-width: 36rem;
+}
+
+.hm-pip {
+	width: 1.8rem;
+	height: 1.8rem;
+	margin: 0 0.6rem 0.2rem 0;
+	border: 1px solid rgba($white, 0.28);
+
+	&.taken {
+		background: $orange;
+		border-color: $orange;
 	}
 }
 
-.hm-stat-label {
-	margin-top: 0.2rem;
-	@include lb-caps(1.2rem, 0.2rem);
-	color: $ui-text-muted;
+.hm-join-count {
+	margin-left: 0.8rem;
+	font-size: 1.6rem;
+	font-variant-numeric: tabular-nums;
+	color: $ui-text-soft;
 }
 
-.pg-home {
-	.pg-cards {
-		margin-top: 2.8rem;
+.hm-join-actions {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	margin-top: 2.4rem;
+
+	> * + * {
+		margin-left: 2.8rem;
+	}
+}
+
+// Single player
+
+.hm-single {
+	display: flex;
+	flex-direction: column;
+	min-height: 0;
+}
+
+.hm-mission {
+	display: flex;
+	flex-direction: column;
+	margin-top: 1.2rem;
+	border: 1px solid transparent;
+	color: inherit;
+	transition: border-color .15s;
+
+	&:hover {
+		border-color: rgba($white, 0.28);
+	}
+}
+
+.hm-mission-shot {
+	display: block;
+	height: 22.8rem;
+	background-position: center;
+	background-size: cover;
+}
+
+.hm-mission-text {
+	display: flex;
+	flex-direction: row;
+	align-items: flex-end;
+	justify-content: space-between;
+	margin-top: 1.4rem;
+
+	.icon {
+		width: 1.8rem;
+		height: 1.8rem;
+		margin-bottom: 0.4rem;
+		color: $ui-text-secondary;
+	}
+}
+
+.hm-mission-titles {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.hm-mission-title {
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	font-weight: 500;
+	font-size: 2rem;
+	color: $ui-text;
+	margin-bottom: 0.2rem;
+}
+
+.hm-tutorial {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	flex-shrink: 0;
+	width: 100%;
+	height: 7.2rem;
+	padding: 0 0.4rem;
+	background: transparent;
+	border: 0;
+	border-top: 1px solid $ui-line;
+	font-family: $font-body;
+	text-align: left;
+	color: inherit;
+	cursor: pointer;
+	transition: background-color .15s;
+
+	&:hover:not(:disabled) {
+		background: rgba($white, 0.03);
 	}
 
-	.pg-cards .pg-card {
-		height: 22rem;
-		padding: 2.8rem;
+	&:disabled {
+		cursor: default;
 	}
 
-	.pg-card-title {
-		margin-top: 1.8rem;
-		font-size: 2.6rem;
+	> wars-icon:last-child .icon {
+		display: block;
+		flex-shrink: 0;
+		width: 1.4rem;
+		height: 1.4rem;
+		color: $ui-text-secondary;
 	}
 
-	.pg-card-text {
-		font-size: 1.6rem;
+	.hm-tutorial-icon .icon {
+		width: 2.6rem;
+		height: 2.6rem;
+		color: $ui-text-soft;
+	}
+}
+
+.hm-tutorial-text {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	min-width: 0;
+	margin: 0 1.6rem;
+}
+
+.hm-tutorial-title {
+	margin-bottom: 0.2rem;
+	font-weight: 500;
+	font-size: 1.7rem;
+	color: $ui-text;
+}
+
+.hm-loading {
+	color: $ui-accent-text;
+}
+
+// Other lobbies
+
+.hm-waiting {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	min-height: 0;
+}
+
+.hm-row {
+	color: $ui-text-secondary;
+}
+
+.hm-row-name {
+	flex: 0 0 30rem;
+	min-width: 0;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	font-weight: 500;
+	font-size: 1.7rem;
+	color: $ui-text;
+}
+
+.hm-row-mode {
+	flex: 1 1 0;
+	min-width: 0;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.hm-row-count {
+	flex: 0 0 6.4rem;
+	font-variant-numeric: tabular-nums;
+	color: $ui-text-soft;
+}
+
+// Host again
+
+.hm-host {
+	display: flex;
+	flex-direction: column;
+	min-height: 0;
+}
+
+.hm-host-game {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	margin-top: 1.6rem;
+}
+
+.pg-thumb.hm-host-thumb {
+	width: 7.2rem;
+	height: 7.2rem;
+}
+
+.hm-host-text {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	margin-left: 1.6rem;
+}
+
+.hm-host-title {
+	margin-bottom: 0.3rem;
+	font-weight: 500;
+	font-size: 1.7rem;
+	color: $ui-text;
+}
+
+.lb-btn.hm-host-btn {
+	width: 100%;
+	margin-top: 1.8rem;
+	@include lb-caps(1.4rem, 0.2rem);
+}
+
+// Narrower screens: a smaller minimap and side column
+@media (max-width: 1400px) {
+	.hm-grid {
+		grid-template-columns: minmax(0, 1fr) 40rem;
+		grid-template-rows: 34rem minmax(0, 1fr);
+		grid-column-gap: 3.2rem;
+		grid-row-gap: 3.6rem;
 	}
 
-	.pg-lower {
-		margin-top: 3.6rem;
+	.hm-join-map {
+		width: 34rem;
+		height: 34rem;
 	}
 
-	.pg-side {
-		margin-left: 4.8rem;
+	.hm-join-body {
+		padding: 3rem 3.2rem;
+	}
+
+	.hm-join-title {
+		font-size: 3.2rem;
+	}
+
+	.hm-join-lobby {
+		margin-top: 2.4rem;
+	}
+
+	.lb-btn.hm-btn-primary {
+		width: 24rem;
+		height: 5rem;
+		font-size: 1.7rem;
+	}
+
+	.hm-mission-shot {
+		height: 16rem;
+	}
+
+	.hm-row-name {
+		flex-basis: 20rem;
+	}
+}
+
+// Smallest screens: one column, the page scrolls
+@media (max-width: 1180px) {
+	.hm-grid {
+		display: flex;
+		flex-direction: column;
+		height: auto;
+
+		> * + * {
+			margin-top: 3.2rem;
+		}
+	}
+
+	.hm-join-map {
+		width: 28rem;
+		height: 28rem;
+	}
+
+	.hm-tutorial {
+		margin-top: 1.6rem;
+	}
+}
+
+@media (max-height: 820px) {
+	.hm-grid {
+		grid-template-rows: 30rem minmax(0, 1fr);
+		grid-row-gap: 2.4rem;
+	}
+
+	.hm-join-map {
+		width: 30rem;
+		height: 30rem;
+	}
+
+	.hm-join-body {
+		padding: 2.4rem 3.2rem;
+	}
+
+	.hm-join-title {
+		font-size: 3rem;
+	}
+
+	.hm-join-lobby {
+		margin-top: 1.6rem;
+	}
+
+	.hm-mission-shot {
+		height: 12rem;
+	}
+
+	.hm-tutorial {
+		height: 6rem;
 	}
 }
 
@@ -603,11 +1010,6 @@
 	margin-top: 1.4rem;
 }
 
-.hm-thumb-large {
-	width: 6.4rem;
-	height: 6.4rem;
-}
-
 .hm-host-again-text {
 	display: flex;
 	flex-direction: column;
@@ -625,54 +1027,6 @@
 	width: 100%;
 	height: 4rem;
 	margin-top: 1.4rem;
-}
-
-.hm-workshop-row {
-	display: flex;
-	flex-direction: row;
-	align-items: center;
-	justify-content: space-between;
-	height: 5rem;
-	border-bottom: 1px solid rgba($white, 0.06);
-}
-
-.hm-workshop-title {
-	font-size: 1.6rem;
-	color: $ui-text;
-}
-
-.hm-warning {
-	color: $orange;
-}
-
-.hm-chat {
-	flex: 0 0 46rem;
-	min-height: 0;
-	margin-left: 5.6rem;
-	border-radius: $ui-radius;
-
-	// No room on smaller screens, the chat opens as a drawer from the top bar instead
-	@media (max-width: 1400px) {
-		display: none;
-	}
-}
-
-@media (max-height: 820px) {
-	.pg-home {
-		.pg-cards .pg-card {
-			height: 19rem;
-			padding: 2.4rem;
-		}
-
-		.pg-card-title {
-			margin-top: 1.2rem;
-			font-size: 2.4rem;
-		}
-
-		.pg-lower {
-			margin-top: 2.4rem;
-		}
-	}
 }
 
 // Lobby browser: filters and the lobby table, details of the selected lobby on the right
