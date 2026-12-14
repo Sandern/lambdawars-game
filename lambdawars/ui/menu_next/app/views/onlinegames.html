@@ -2,10 +2,9 @@
 	<section class="br-main">
 		<header class="br-heading">
 			<div class="pg-heading">
-				<a href="#!/Multiplayer" class="br-back"><wars-icon name="arrow-left"></wars-icon>{{ 'MenuOnline' | translate }}</a>
 				<h1 class="pg-title">{{ 'BR_Title' | translate }}</h1>
 				<p class="pg-status">
-					{{ lobbies.length }} {{ 'OL_Lobbies' | translate }} &middot; {{ numcurplayers }} {{ 'OL_PlayersOnline' | translate }} &middot;
+					{{ lobbies.length }} {{ 'OL_Lobbies' | translate }} &middot;
 					<span class="br-updated" ng-if="refreshing || !loaded">{{ 'BR_Refreshing' | translate }}</span>
 					<span class="br-updated" ng-if="!refreshing && loaded && secondsSinceUpdate < 2">{{ 'BR_UpdatedNow' | translate }}</span>
 					<span class="br-updated" ng-if="!refreshing && loaded && secondsSinceUpdate >= 2">{{ 'BR_Updated' | translate }} {{ secondsSinceUpdate }}s {{ 'BR_Ago' | translate }}</span>
@@ -73,7 +72,7 @@
 				</span>
 			</div>
 		</div>
-		<p class="br-tip" ng-if="visibleLobbies.length > 1">{{ 'BR_Tip' | translate }}</p>
+		<a href class="pg-link pg-dev-link" ng-if="beta === 'dev'" ng-click="openserverbrowser()">{{ 'MP_DedicatedServer' | translate }} (OLD)</a>
 	</section>
 
 	<aside class="br-details" ng-if="selected">
@@ -88,8 +87,8 @@
 			</div>
 			<figcaption class="lb-map-info">
 				<span class="lb-map-text">
-					<span class="lb-map-mode">{{ selected.modeLabel }}</span>
 					<span class="lb-map-name">{{ selected.map }}</span>
+					<span class="br-map-mode">{{ selected.modeLabel }}</span>
 				</span>
 			</figcaption>
 		</figure>

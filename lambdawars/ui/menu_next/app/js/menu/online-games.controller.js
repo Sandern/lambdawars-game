@@ -21,6 +21,10 @@ class OnlineGamesController {
     /*@ngInject*/
     constructor($scope, $interval, gamelobbylist, gamelobbymanager) {
 		$scope.pageID = 'page';
+        // Development builds: the old dedicated server browser (was on the online page)
+        $scope.openserverbrowser = function() {
+            gameui.clientcommand('openserverbrowser');
+        };
 
         $scope.loaded = false;
         $scope.lobbies = [];

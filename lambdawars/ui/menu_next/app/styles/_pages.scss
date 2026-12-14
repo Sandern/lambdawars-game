@@ -1050,23 +1050,6 @@
 	flex-shrink: 0;
 }
 
-.br-back {
-	display: inline-flex;
-	align-items: center;
-	@include lb-caps(1.3rem);
-	color: $orange;
-
-	.icon {
-		width: 1.4rem;
-		height: 1.4rem;
-		margin-right: 0.6rem;
-	}
-
-	&:hover {
-		color: $lightorange;
-	}
-}
-
 .br-updated {
 	margin-left: 0.6rem;
 	color: $ui-text-muted;
@@ -1345,13 +1328,6 @@
 	}
 }
 
-.br-tip {
-	flex-shrink: 0;
-	margin: 1.2rem 0 0;
-	font-size: 1.3rem;
-	color: $ui-text-muted;
-}
-
 // Details of the selected lobby
 
 .br-details {
@@ -1369,9 +1345,25 @@
 	flex-shrink: 0;
 	margin: 0.6rem 0.6rem 2rem;
 
-	.lb-map-mode, .lb-map-name {
+	.lb-map-name, .br-map-mode {
 		display: block;
 	}
+}
+
+// The mode as a caption under the map name
+.br-map-mode {
+	font-size: 1.5rem;
+	color: $ui-text-soft;
+}
+
+// V6: the labels of the browser read as plain text
+.br-sort .lb-label, .br-details-list .lb-label {
+	font-family: $font-body;
+	font-weight: 400;
+	font-size: 1.5rem;
+	letter-spacing: 0;
+	text-transform: none;
+	color: $ui-text-muted;
 }
 
 .br-details-name {

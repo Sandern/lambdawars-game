@@ -4,7 +4,7 @@ import menuModule from './module';
 import angular from 'angular';
 
 // Pages without a chat of their own open the global chat in a drawer, from the top bar
-var DRAWER_PAGES = ['/', '/Multiplayer', '/OnlineGames', '/Singleplayer', '/Missions', '/Settings'];
+var DRAWER_PAGES = ['/', '/OnlineGames', '/Singleplayer', '/Missions', '/Settings'];
 
 /*@ngInject*/
 function chatDrawerService($rootScope, $location, $window) {

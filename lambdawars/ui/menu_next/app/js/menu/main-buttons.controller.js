@@ -6,7 +6,7 @@ var DISCORD_URL = 'https://discord.gg/SdAtwCJhrH';
 
 // Pages belonging to each main menu section, used to highlight the active section
 var SECTION_PAGES = {
-    online: ['/Multiplayer', '/OnlineGames'],
+    online: ['/OnlineGames'],
     offline: ['/Singleplayer', '/Missions', '/LoadGame'],
     ingame: ['/InGame'],
     settings: ['/Settings'],
