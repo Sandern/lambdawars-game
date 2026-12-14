@@ -30,13 +30,16 @@ a#menu-logo {
 		opacity: 1;
 	}
 
+	// Sized in rem (the image is 290 x 52) so it grows with the rest of the menu on big windows
 	img {
 		display: block;
+		width: auto;
+		height: 5.2rem;
 	}
 
 	// Only the lambda icon on small screens
 	@media (max-width: 1180px) {
-		width: 64px;
+		width: 6.4rem;
 		overflow: hidden;
 		margin-right: 2rem;
 	}
@@ -114,6 +117,8 @@ a.menu-btn {
 
 #swarm_keeper_bonus {
 	display: block;
+	width: 6.4rem;
+	height: 6.4rem;
 	margin-right: 2rem;
 	cursor: pointer;
 }

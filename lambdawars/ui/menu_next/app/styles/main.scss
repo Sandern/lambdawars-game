@@ -29,6 +29,9 @@ body, html {
 	height: 100%;
 	min-width: 1024px;
 	font-size: $rem-base;
+	// Bigger windows get a bigger menu: 1rem is 10px at 1920x1080 and grows with the window (20px at 3840x2160).
+	// Unquoted, since LibSass can't compute min()/max() with mixed units. Older Chromium ignores the line.
+	font-size: unquote("max(#{$rem-base}, min(100vw / 192, 100vh / 108))");
 	line-height: 1;
 	overflow: hidden;
 }
