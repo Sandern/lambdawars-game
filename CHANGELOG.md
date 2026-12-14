@@ -12,7 +12,7 @@
 - When no lobby is waiting, the home screen offers to host your last game again
 - Strategy and first person keys are now set separately, so a key can do something different in each mode
 - The ability hotkeys can now be changed in the key settings
-- The frame rate limit now defaults to 400 instead of 300
+- The frame rate limit now defaults to 400 and no longer drops to 100 when a match starts
 
 ### Fixed
 - Fixed "Use defaults" in the key settings replacing the ability hotkeys with first person keys
