@@ -1937,8 +1937,7 @@ img.v6-nologo {
 	align-items: center;
 	height: 3.2rem;
 	margin: 0 0 1.2rem;
-	@include lb-caps(1.5rem, 0.27rem);
-	color: $ui-text;
+	@include v6-heading(1.9rem);
 }
 
 .st-categories {
@@ -2034,6 +2033,7 @@ img.v6-nologo {
 	border-bottom: 1px solid $lb-border;
 
 	.pg-title {
+		margin-top: 0;
 		font-size: 3.8rem;
 		line-height: 4.6rem;
 	}
@@ -2126,7 +2126,8 @@ img.v6-nologo {
 	padding: 0 0.7rem;
 	background: rgba($white, 0.08);
 	border-radius: 1rem;
-	font-family: monospace;
+	font-family: $font-body;
+	font-variant-numeric: tabular-nums;
 	font-weight: normal;
 	font-size: 1.2rem;
 	letter-spacing: 0;
@@ -2178,7 +2179,7 @@ img.v6-nologo {
 
 .st-shared {
 	margin-left: 0.8rem;
-	@include lb-caps(1.1rem, 0.18rem);
+	font-size: 1.4rem;
 	color: $ui-blue;
 }
 
@@ -2201,9 +2202,8 @@ img.v6-nologo {
 	border-bottom: 1px solid rgba($white, 0.1);
 
 	h3 {
+		@include v6-heading(1.8rem);
 		margin: 0 1.4rem 0 0;
-		@include lb-caps(1.4rem, 0.25rem);
-		color: $orange;
 	}
 }
 
@@ -2245,8 +2245,8 @@ img.v6-nologo {
 
 .st-changed {
 	margin-left: 0.8rem;
-	@include lb-caps(1.1rem, 0.18rem);
-	color: $orange;
+	font-size: 1.4rem;
+	color: $ui-accent-text;
 }
 
 .st-control {
@@ -2345,7 +2345,8 @@ img.v6-nologo {
 	width: 5.6rem;
 	margin-left: 1.4rem;
 	text-align: right;
-	font-family: monospace;
+	font-family: $font-body;
+	font-variant-numeric: tabular-nums;
 	font-size: 1.5rem;
 	color: $ui-text-soft;
 }
@@ -2358,7 +2359,8 @@ img.v6-nologo {
 	border: 1px solid rgba($white, 0.16);
 	border-radius: $ui-radius;
 	outline: none;
-	font-family: monospace;
+	font-family: $font-body;
+	font-variant-numeric: tabular-nums;
 	font-size: 1.5rem;
 	color: $ui-text;
 	text-transform: uppercase;
@@ -2552,7 +2554,6 @@ img.v6-nologo {
 	padding: 3.6rem 4rem 3.2rem;
 	background: rgba(18, 20, 22, 0.94);
 	border: 1px solid $white10;
-	border-radius: $ui-radius;
 	box-shadow: 0 3rem 8rem rgba($black, 0.65);
 	animation: st-up .18s ease-out;
 }
@@ -2587,7 +2588,7 @@ img.v6-nologo {
 }
 
 .ig-title {
-	margin: 1rem 0 0;
+	margin: 0;
 	font-family: 'Roboto';
 	font-weight: 500;
 	font-size: 3.8rem;
@@ -2599,6 +2600,7 @@ img.v6-nologo {
 	margin: 0.6rem 0 0;
 	font-size: 1.6rem;
 	line-height: 1.45;
+	font-variant-numeric: tabular-nums;
 	color: $ui-text-soft;
 }
 
@@ -2625,7 +2627,7 @@ img.v6-nologo {
 	padding: 0 0.8rem;
 	border: 1px solid rgba($ui-on-orange, 0.35);
 	border-radius: $ui-radius;
-	font-family: monospace;
+	font-family: $font-body;
 	font-weight: normal;
 	font-size: 1.3rem;
 	letter-spacing: 0;
@@ -2702,8 +2704,6 @@ img.v6-nologo {
 
 .ig-section-title {
 	margin: 2.6rem 0 1.2rem;
-	@include lb-caps(1.3rem, 0.25rem);
-	color: $ui-text-muted;
 }
 
 .ig-leave {

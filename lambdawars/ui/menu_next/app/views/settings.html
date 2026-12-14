@@ -1,6 +1,6 @@
 <div class="pg-page st-page">
 	<nav class="st-nav">
-		<h1 class="st-nav-title">{{ 'Settings_Headline' | translate }}</h1>
+		<h1 class="st-nav-title">{{ 'MenuSettings' | translate }}</h1>
 		<ul class="st-categories">
 			<li ng-repeat="cat in categories track by cat.id">
 				<button type="button" class="st-category" ng-class="{active: cat === category}" ng-click="selectCategory(cat)">
@@ -17,7 +17,6 @@
 
 	<div class="st-main">
 		<header class="pg-heading st-heading">
-			<span class="pg-eyebrow">{{ 'MenuSettings' | translate }}</span>
 			<h2 class="pg-title">{{ category.title | translate }}</h2>
 			<p class="pg-status">{{ category.desc | translate }}</p>
 		</header>
