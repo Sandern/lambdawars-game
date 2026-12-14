@@ -84,6 +84,12 @@ def _GetColorForOwnerNumber(ownernumber):
 
 if isclient:
     def _ParseConVarColor(convar, default_color):
+        """Parse an 'R G B' ConVar string into a Color, falling back to default_color.
+
+        Args:
+            convar (ConVar): ConVar containing space-separated RGB values (0-255).
+            default_color (Color): Color returned if parsing fails.
+        """
         try:
             parts = convar.GetString().split()
             if len(parts) == 3:
