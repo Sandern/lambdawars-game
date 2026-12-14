@@ -71,17 +71,16 @@
 	padding: 3.2rem;
 	background: rgba($ui-black, 0.72);
 	border: 1px solid $white10;
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 	outline: none;
 	font-family: 'Roboto';
 	text-align: left;
 	color: $ui-text;
 	cursor: pointer;
-	transition: border-color .15s, background-color .15s, transform .15s;
+	transition: border-color .15s, background-color .15s;
 
 	&:hover {
 		border-color: rgba($white, 0.28);
-		transform: translateY(-2px);
 	}
 }
 
@@ -222,13 +221,12 @@
 	flex-direction: row;
 	align-items: center;
 	flex-shrink: 0;
-	height: 3.2rem;
-	border-bottom: 1px solid $lb-border;
+	height: 4rem;
+	border-bottom: 1px solid $ui-line;
 
+	// V6: sentence-case headings instead of letter-spaced capitals
 	h2 {
-		margin: 0;
-		@include lb-caps(1.5rem, 0.3rem);
-		color: $ui-text;
+		@include v6-heading(1.9rem);
 	}
 }
 
@@ -236,18 +234,14 @@
 	display: flex;
 	align-items: center;
 	margin-left: auto;
-	@include lb-caps(1.3rem);
-	color: $orange;
-	cursor: pointer;
+	font-family: $font-body;
+	font-size: 1.6rem;
+	@include v6-link;
 
 	.icon {
 		width: 1.2rem;
 		height: 1.2rem;
 		margin-left: 0.4rem;
-	}
-
-	&:hover {
-		color: $lightorange;
 	}
 }
 
@@ -295,7 +289,7 @@
 	height: 3.6rem;
 	overflow: hidden;
 	border: 1px solid rgba($white, 0.08);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	background-color: $ui-panel-solid;
 	background-image: repeating-linear-gradient(135deg, rgba($white, 0.04) 0, rgba($white, 0.04) 6px, transparent 6px, transparent 12px);
 
@@ -358,8 +352,8 @@
 
 .pg-fill-count {
 	margin-left: 1rem;
-	font-family: Consolas, 'Courier New', monospace;
-	font-size: 1.3rem;
+	font-size: 1.5rem;
+	font-variant-numeric: tabular-nums;
 	color: $ui-text-soft;
 }
 
@@ -655,7 +649,7 @@
 	flex: 0 0 46rem;
 	min-height: 0;
 	margin-left: 5.6rem;
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 
 	// No room on smaller screens, the chat opens as a drawer from the top bar instead
 	@media (max-width: 1400px) {
@@ -1210,7 +1204,7 @@
 	height: 7.2rem;
 	overflow: hidden;
 	border: 1px solid $white10;
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 
 	img {
 		display: block;
@@ -1669,7 +1663,7 @@
 	padding: 2.4rem;
 	background: $black;
 	border: 1px solid $lb-border;
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 
 	p {
 		max-width: 36rem;
@@ -1762,7 +1756,7 @@
 	margin-left: 1rem;
 	padding: 0 0.6rem;
 	border: 1px solid rgba($white, 0.18);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	@include lb-caps(1.1rem, 0.16rem);
 	color: $ui-text-muted;
 }
@@ -1776,7 +1770,7 @@
 	background: rgba($white, 0.03);
 	border: 1px solid $lb-border;
 	border-left: 2px solid $ui-text-muted;
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 
 	.icon {
 		flex-shrink: 0;
@@ -1888,7 +1882,7 @@
 		padding: 0 3.4rem 0 1.2rem;
 		background: rgba($white, 0.03);
 		border: 1px solid rgba($white, 0.14);
-		border-radius: 0.3rem;
+		border-radius: $ui-radius;
 
 		&:focus {
 			border-color: $orange;
@@ -1903,13 +1897,13 @@
 .lb-segmented.st-seg {
 	padding: 0.3rem;
 	border: 1px solid rgba($white, 0.1);
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 
 	button {
 		height: 3.2rem;
 		padding: 0 1.2rem;
 		@include lb-caps(1.4rem, 0.1rem);
-		border-radius: 0.3rem;
+		border-radius: $ui-radius;
 		white-space: nowrap;
 
 		&:first-child {
@@ -1978,7 +1972,7 @@
 	padding: 0 1.4rem;
 	background: rgba($white, 0.04);
 	border: 1px solid rgba($white, 0.16);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	outline: none;
 	font-family: monospace;
 	font-size: 1.5rem;
@@ -2012,7 +2006,7 @@
 	margin-right: 1.6rem;
 	overflow: hidden;
 	background: rgba($white, 0.12);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 
 	span {
 		position: absolute;
@@ -2033,7 +2027,7 @@
 	display: flex;
 	align-items: center;
 	background: #15171a;
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 	animation: st-up .18s ease-out;
 }
 
@@ -2174,7 +2168,7 @@
 	padding: 3.6rem 4rem 3.2rem;
 	background: rgba(18, 20, 22, 0.94);
 	border: 1px solid $white10;
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 	box-shadow: 0 3rem 8rem rgba($black, 0.65);
 	animation: st-up .18s ease-out;
 }
@@ -2191,7 +2185,7 @@
 	margin-left: 1rem;
 	padding: 0 0.8rem;
 	border: 1px solid rgba($white, 0.14);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	@include lb-caps(1.2rem, 0.16rem);
 	color: $ui-text-soft;
 }
@@ -2246,7 +2240,7 @@
 	margin-left: auto;
 	padding: 0 0.8rem;
 	border: 1px solid rgba($ui-on-orange, 0.35);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	font-family: monospace;
 	font-weight: normal;
 	font-size: 1.3rem;
@@ -2287,7 +2281,7 @@
 	height: 3.6rem;
 	margin-right: 1.6rem;
 	background: rgba($white, 0.05);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 
 	.icon {
 		width: 1.8rem;
@@ -2344,7 +2338,7 @@
 	padding: 1.2rem 1.6rem;
 	background: transparent;
 	border: 1px solid rgba($white, 0.16);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	outline: none;
 	text-align: left;
 	color: $ui-text;
@@ -2400,7 +2394,7 @@
 	padding: 1.8rem 1.8rem 1.6rem;
 	background: rgba($lb-danger, 0.08);
 	border: 1px solid rgba($lb-danger, 0.45);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	animation: st-up .18s ease-out;
 }
 
@@ -2502,7 +2496,7 @@
 	align-items: flex-start;
 	flex-shrink: 0;
 	padding: 1.4rem 1.6rem;
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 	font-size: 1.5rem;
 	line-height: 1.45;
 	color: $ui-text-soft;
@@ -2627,7 +2621,7 @@
 	overflow-y: auto;
 	background: $ui-panel-solid;
 	border: 1px solid rgba($white, 0.12);
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 	box-shadow: 0 3rem 8rem rgba($black, 0.7);
 	color: $ui-text;
 }
@@ -3162,7 +3156,7 @@
 .lb-segmented.wp-segmented {
 	padding: 0.3rem;
 	border: 1px solid rgba($white, 0.1);
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 
 	button {
 		height: 3.4rem;
@@ -3226,7 +3220,7 @@
 	width: 100%;
 	padding-top: 56.25%;
 	overflow: hidden;
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 
 	img {
 		position: absolute;
@@ -3249,7 +3243,7 @@
 	text-overflow: ellipsis;
 	background: rgba(9, 10, 11, 0.82);
 	border: 1px solid $white20;
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	@include lb-caps(1.15rem, 0.12rem);
 	color: $ui-text-soft;
 }
@@ -3323,7 +3317,7 @@ button.wp-preview-none {
 	height: 17.6rem;
 	margin: 0.4rem 2rem 0.4rem 0.4rem;
 	border: 1px solid $lb-border;
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 
 	> div {
 		height: 100%;
@@ -3334,7 +3328,7 @@ button.wp-preview-none {
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
-		border-radius: 0.3rem;
+		border-radius: $ui-radius;
 		-webkit-user-drag: none;
 		pointer-events: none;
 	}
@@ -3370,7 +3364,7 @@ button.wp-preview-none {
 	height: 100%;
 	padding: 0 1.8rem;
 	border: 1px dashed rgba($white, 0.16);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	text-align: center;
 	font-size: 1.3rem;
 	line-height: 1.4;
@@ -3655,7 +3649,7 @@ button.wp-preview-none {
 	overflow: hidden;
 	background: rgba($ui-black, 0.55);
 	border: 1px solid $lb-border;
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 	cursor: pointer;
 	transition: border-color .15s, background-color .15s;
 
@@ -3710,7 +3704,7 @@ button.wp-preview-none {
 	padding: 0 0.9rem;
 	background: rgba(9, 10, 11, 0.85);
 	border: 1px solid rgba($white, 0.14);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	@include lb-caps(1.15rem, 0.12rem);
 	color: $ui-text-soft;
 
@@ -3781,7 +3775,7 @@ button.wp-preview-none {
 	margin-left: 0.8rem;
 	padding: 0.2rem 0.6rem;
 	border: 1px solid rgba($orange, 0.5);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	@include lb-caps(1.05rem, 0.12rem);
 	color: $orange;
 }
@@ -3893,7 +3887,7 @@ button.wp-preview-none {
 .wb-thumb.wb-details-thumb {
 	flex: 0 0 40rem;
 	padding-top: 22.5rem;
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 }
 
 .wb-details-info {
@@ -3993,7 +3987,7 @@ button.wp-preview-none {
 	padding: 0.8rem 1.2rem;
 	background: rgba($orange, 0.06);
 	border: 1px solid rgba($orange, 0.35);
-	border-radius: 0.3rem;
+	border-radius: $ui-radius;
 	outline: none;
 	font-family: 'Roboto';
 	text-align: left;
@@ -4067,7 +4061,7 @@ button.wp-preview-none {
 	padding: 1rem 1.4rem;
 	background: rgba($orange, 0.06);
 	border: 1px solid rgba($orange, 0.35);
-	border-radius: 0.4rem;
+	border-radius: $ui-radius;
 
 	.ws-progress {
 		flex: 0 0 24rem;

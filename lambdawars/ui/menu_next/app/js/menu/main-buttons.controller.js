@@ -2,6 +2,8 @@
 
 import menuModule from './module';
 
+var DISCORD_URL = 'https://discord.gg/SdAtwCJhrH';
+
 // Pages belonging to each main menu section, used to highlight the active section
 var SECTION_PAGES = {
     online: ['/Multiplayer', '/OnlineGames'],
@@ -18,6 +20,11 @@ class MainButtonsController {
 
         $scope.quit = function() {
             gameui.clientcommand('quit');
+        };
+
+        // Opens in the player's own browser
+        $scope.openDiscord = function() {
+            gameui.openurl(DISCORD_URL);
         };
 
         $scope.isSection = function(section) {

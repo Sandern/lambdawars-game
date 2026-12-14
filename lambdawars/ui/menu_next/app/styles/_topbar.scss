@@ -136,8 +136,9 @@ a.menu-btn {
 		overflow: hidden;
 		white-space: nowrap;
 		text-overflow: ellipsis;
-		color: $white;
-		font-size: 1.7rem;
+		color: $ui-text;
+		font-weight: 500;
+		font-size: 1.6rem;
 		line-height: 2.2rem;
 
 		@media (max-width: 1300px) {
@@ -170,10 +171,9 @@ a.menu-btn {
 
 	.player-avatar {
 		display: block;
-		width: 4.4rem;
-		height: 4.4rem;
-		border-radius: 0.3rem;
-		border: 1px solid $white20;
+		width: 4rem;
+		height: 4rem;
+		border-radius: $ui-radius;
 	}
 
 	&:hover .player-name {
@@ -209,6 +209,17 @@ a.menu-btn {
 	right: 65px;
 	color: red;
 	font-size: 20px;
+}
+
+// Discord, opens in the player's browser
+#menu-discord {
+	margin-left: 1.4rem;
+
+	.icon {
+		width: 1.2rem;
+		height: 1.2rem;
+		margin: 0 0 0 0.8rem;
+	}
 }
 
 // Opens the global chat drawer on pages without a chat
@@ -254,9 +265,7 @@ a.menu-btn {
 	border-bottom: 1px solid $white10;
 
 	h2 {
-		margin: 0;
-		@include lb-caps(1.5rem, 0.3rem);
-		color: $ui-text;
+		@include v6-heading(1.9rem);
 	}
 
 	.lb-icon-btn {
@@ -286,6 +295,13 @@ a.menu-btn {
 	}
 
 	.menu-chat-online {
+		display: none;
+	}
+}
+
+// Smallest screens: no room for the Discord button next to the menu
+@media (max-width: 1180px) {
+	#menu-discord {
 		display: none;
 	}
 }
