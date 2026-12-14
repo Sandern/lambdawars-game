@@ -58,7 +58,6 @@
 					<span class="st-label">
 						<span class="st-label-text">
 							{{ row.text || (row.label | translate) }}
-							<span class="st-shared" ng-if="row.sharedWith">{{ 'ST_KeyShared' | translate }}</span>
 							<span class="st-changed" ng-if="isDirty(row)">{{ 'ST_Changed' | translate }}</span>
 						</span>
 						<span class="st-hint" ng-class="{'st-hint-moved': moved[row.id]}" ng-if="hintText(row)">{{ hintText(row) }}</span>

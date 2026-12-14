@@ -128,9 +128,10 @@ var CATEGORIES = [
 
 // Key binding tabs, with the commands of the game's key list (scripts/kb_act.lst). Strategy holds what the
 // RTS uses: the movement keys pan the camera, +zoom and +lookspin rotate it, +speed (Shift) and +duck (Ctrl)
-// are the order and selection modifiers. First person holds the Half-Life 2 keys of the legacy first person
-// mode. Actions without a label use the label of the key list. A shared action is the command of a strategy
-// action, so it has the same key. Commands of the key list without a place here go to the strategy tab.
+// are the order and selection modifiers, +hotkey_<letter> is a place of the ability grid (q w e r / a s d f /
+// z x c v). First person holds the Half-Life 2 keys of the legacy first person mode. Each tab is its own key
+// layout of the game (config_rts, config_fps), so a key can do one thing on each tab. Actions without a
+// label use the label of the key list of the tab. Commands of that list without a place here go to "Other".
 var KEY_TABS = [
     {id: 'rts', title: 'ST_KeysStrategy', sections: [
         {title: 'ST_KeysCamera', actions: [
@@ -142,6 +143,11 @@ var KEY_TABS = [
             {command: '+lookspin', label: 'ST_Key_RotateRight'},
             'cam_reset',
         ]},
+        {title: 'ST_KeysAbilities', actions: ['q', 'w', 'e', 'r', 'a', 's', 'd', 'f', 'z', 'x', 'c', 'v'].map(function(letter, i) {
+            return {command: '+hotkey_' + letter, label: 'ST_Key_Ability' + (i + 1)};
+        })},
+        {title: 'ST_KeysControlGroups', actions: ['slot1', 'slot2', 'slot3', 'slot4', 'slot5', 'slot6', 'slot7', 'slot8',
+            'slot9', 'slot0']},
         {title: 'ST_KeysOrders', actions: [
             {command: '+speed', label: 'ST_Key_QueueOrders', hint: 'ST_Key_QueueOrders_Hint'},
             {command: '+duck', label: 'ST_Key_SelectionModifier', hint: 'ST_Key_SelectionModifier_Hint'},
@@ -152,17 +158,14 @@ var KEY_TABS = [
     ]},
     {id: 'fps', title: 'ST_KeysFirstPerson', badge: 'ST_KeysLegacy', sections: [
         {title: 'ST_KeysMovement', actions: [
-            {command: '+forward', shared: true},
-            {command: '+back', shared: true},
-            {command: '+moveleft', shared: true},
-            {command: '+moveright', shared: true},
-            {command: '+speed', shared: true},
-            {command: '+duck', shared: true},
-            '+jump', '+walk', 'impulse 50',
+            '+forward', '+back', '+moveleft', '+moveright', '+speed', '+duck', '+jump', '+walk', 'impulse 50',
         ]},
         {title: 'ST_KeysCombat', actions: ['+attack', '+attack2', '+reload', '+use', 'phys_swap', 'impulse 100']},
         {title: 'ST_KeysWeapons', actions: ['slot1', 'slot2', 'slot3', 'slot4', 'slot5', 'slot6', 'invnext', 'invprev', 'lastinv']},
         {title: 'ST_KeysKeyboardLook', actions: ['+left', '+right', '+lookup', '+lookdown', '+moveup', '+movedown', '+strafe', '+klook']},
+        {title: 'ST_KeysCommunication', actions: ['+voicerecord', 'say', 'say_team', '+status_players']},
+        {title: 'ST_KeysGame', actions: ['jpeg', 'save quick', 'load quick', 'pause', 'toggleconsole',
+            'incrementvar closecaption 0 1 1', 'quit']},
     ]},
 ];
 
@@ -268,52 +271,47 @@ class SettingsController {
 
         // The rows of the key binding tabs, from KEY_TABS and the actions of the game's key list
         function buildKeyRows(settings) {
-            // Labels of the key list, the first one of a command listed twice
-            var listLabels = {};
-            settings.keys.forEach(function(section) {
-                section.actions.forEach(function(action) {
-                    if( !listLabels[action.command] ) {
-                        listLabels[action.command] = action.label;
-                    }
-                });
-            });
-            var placed = {};
             keyLabels = {};
 
-            function actionRow(entry) {
-                var action = typeof entry === 'string' ? {command: entry} : entry;
-                var id = 'key:' + action.command;
-                var text = action.label ? translate(action.label) : listLabels[action.command];
-                if( !(id in settings.values) ) {
-                    return null;
-                }
-                placed[action.command] = true;
-                if( !keyLabels[id] ) {
-                    keyLabels[id] = text;
-                }
-                return {id: id, text: text, hint: action.hint || '', type: 'bind', command: action.command,
-                    sharedWith: action.shared ? keyLabels[id] : ''};
-            }
-
+            // The rows of a tab: values 'key:<tab>:<command>', from the key list of the layout of the tab
             $scope.keyTabs = KEY_TABS.map(function(tab) {
+                // Labels of the key list, the first one of a command listed twice
+                var listLabels = {};
+                var listed = settings.keys[tab.id] || [];
+                listed.forEach(function(section) {
+                    section.actions.forEach(function(action) {
+                        if( !listLabels[action.command] ) {
+                            listLabels[action.command] = action.label;
+                        }
+                    });
+                });
+                var placed = {};
+
+                function actionRow(entry) {
+                    var action = typeof entry === 'string' ? {command: entry} : entry;
+                    var id = 'key:' + tab.id + ':' + action.command;
+                    var text = action.label ? translate(action.label) : listLabels[action.command];
+                    if( !(id in settings.values) || placed[action.command] ) {
+                        return null;
+                    }
+                    placed[action.command] = true;
+                    keyLabels[id] = text;
+                    return {id: id, text: text, hint: action.hint || '', type: 'bind', command: action.command};
+                }
+
                 var sections = tab.sections.map(function(section) {
                     return {title: section.title, rows: section.actions.map(actionRow).filter(Boolean)};
                 });
+                // Actions of the key list without a place on the tab
+                var other = [];
+                listed.forEach(function(section) {
+                    section.actions.forEach(function(action) {
+                        other.push(actionRow(action.command));
+                    });
+                });
+                sections.push({title: 'ST_KeysOther', rows: other.filter(Boolean)});
                 return {id: tab.id, title: tab.title, badge: tab.badge, sections: sections};
             });
-
-            // Actions of the key list without a place on the tabs
-            var other = [];
-            settings.keys.forEach(function(section) {
-                section.actions.forEach(function(action) {
-                    if( !placed[action.command] ) {
-                        other.push(actionRow(action.command));
-                    }
-                });
-            });
-            if( other.length ) {
-                $scope.keyTabs[0].sections.push({title: 'ST_KeysOther', rows: other});
-            }
 
             var allRows = [];
             $scope.keyTabs.forEach(function(tab) {
@@ -323,7 +321,7 @@ class SettingsController {
                     tab.rows = tab.rows.concat(section.rows);
                 });
                 tab.count = tab.rows.filter(function(row) { return row.type === 'bind'; }).length;
-                tab.rows.push({id: 'defaultkeys', label: 'ST_DefaultKeys', hint: 'ST_DefaultKeys_Hint', type: 'action', action: 'ST_UseDefaults'});
+                tab.rows.push({id: 'defaultkeys', tab: tab.id, label: 'ST_DefaultKeys', hint: 'ST_DefaultKeys_Hint', type: 'action', action: 'ST_UseDefaults'});
                 allRows = allRows.concat(tab.rows);
             });
             $scope.keyTab = $scope.keyTabs[0];
@@ -349,14 +347,11 @@ class SettingsController {
             return $scope.category.id === 'keys' ? $scope.keyTab.rows : $scope.category.rows;
         };
 
-        // A hint, or where the key of a binding went, or the strategy action with the same key
+        // A hint, or where the key of a binding went
         $scope.hintText = function(row) {
             var moved = $scope.moved[row.id];
             if( moved ) {
                 return translate('ST_KeyMoved', {key: moved.key, action: moved.action});
-            }
-            if( row.sharedWith ) {
-                return translate('ST_KeySharedHint', {action: row.sharedWith});
             }
             return row.hint ? translate(row.hint) : '';
         };
@@ -479,13 +474,15 @@ class SettingsController {
                 changed();
             } else if( row.id === 'defaultkeys' ) {
                 stopListening();
-                var defaultkeys = $scope.settings.defaultkeys;
+                // The keys of the tab of the button only
+                var prefix = 'key:' + row.tab + ':';
+                var defaultkeys = $scope.settings.defaultkeys[row.tab] || {};
                 Object.keys($scope.values).forEach(function(id) {
-                    if( id.indexOf('key:') === 0 ) {
-                        $scope.values[id] = (defaultkeys[id.slice(4)] || '').toUpperCase();
+                    if( id.indexOf(prefix) === 0 ) {
+                        $scope.values[id] = (defaultkeys[id.slice(prefix.length)] || '').toUpperCase();
+                        delete $scope.moved[id];
                     }
                 });
-                $scope.moved = {};
                 changed();
             } else if( row.id === 'testmicrophone' ) {
                 toggleMicrophoneTest();
@@ -545,9 +542,10 @@ class SettingsController {
             if( !key ) {
                 return;
             }
-            // A key does one action, other actions lose it and say where it went
+            // A key does one action of a tab, other actions of the tab lose it and say where it went
+            var prefix = id.slice(0, id.indexOf(':', 4) + 1);
             Object.keys($scope.values).forEach(function(other) {
-                if( other !== id && other.indexOf('key:') === 0 && $scope.values[other] === key ) {
+                if( other !== id && other.indexOf(prefix) === 0 && $scope.values[other] === key ) {
                     $scope.values[other] = '';
                     $scope.moved[other] = {key: key, action: keyLabels[id]};
                 }
