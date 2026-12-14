@@ -31,8 +31,12 @@ _sprite_units = []
 _trace = trace_t()
 
 
+def _UnitValid(unit):
+    return bool(unit) and unit.IsAlive()
+
+
 def _UnitAlive(unit):
-    return bool(unit) and unit.IsAlive() and not unit.IsDormant()
+    return _UnitValid(unit) and not unit.IsDormant()
 
 
 def _ClearStudioGlow(unit):
@@ -115,10 +119,13 @@ def UpdateGlowVisibility():
         # Pass-through: always studio glow when cull is disabled.
         for handle in list(_wanted):
             unit = handle
-            if not _UnitAlive(unit) or not getattr(unit, '_unitglow_wanted', False):
+            if not _UnitValid(unit) or not getattr(unit, '_unitglow_wanted', False):
                 _wanted.discard(handle)
                 if unit:
                     _ApplyMode(unit, GLOW_MODE_NONE)
+                continue
+            if unit.IsDormant():
+                _ApplyMode(unit, GLOW_MODE_NONE)
                 continue
             _ApplyMode(unit, GLOW_MODE_STUDIO)
         _sprite_units = []
@@ -127,10 +134,14 @@ def UpdateGlowVisibility():
     candidates = []
     for handle in list(_wanted):
         unit = handle
-        if not _UnitAlive(unit) or not getattr(unit, '_unitglow_wanted', False):
+        if not _UnitValid(unit) or not getattr(unit, '_unitglow_wanted', False):
             _wanted.discard(handle)
             if unit:
                 _ApplyMode(unit, GLOW_MODE_NONE)
+            continue
+
+        if unit.IsDormant():
+            _ApplyMode(unit, GLOW_MODE_NONE)
             continue
 
         try:
