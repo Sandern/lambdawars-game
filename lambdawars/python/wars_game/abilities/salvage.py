@@ -77,6 +77,19 @@ if isserver:
             fnfilter = lambda cur: (not mustbefree or len(cur.salvagingworkers) < cur.unitinfo.maxworkers) and (not maxrange or (origin - cur.GetAbsOrigin()).Length2D() < maxrange)
             return self.FindNearestBuilding(['scrap_marker', 'scrap_marker_small'], checkownernumber=False, fnfilter=fnfilter)
             
+        def OnStart(self):
+            self._sensing_suppressed = False
+            if hasattr(self.outer, 'PushSuppressSensing'):
+                self.outer.PushSuppressSensing()
+                self._sensing_suppressed = True
+            return super().OnStart()
+
+        def OnEnd(self):
+            if getattr(self, '_sensing_suppressed', False):
+                self.outer.PopSuppressSensing()
+                self._sensing_suppressed = False
+            return super().OnEnd()
+
         def Update(self):
             ability = self.order.ability
             target = self.order.target

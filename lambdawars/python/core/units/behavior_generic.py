@@ -537,9 +537,11 @@ class BehaviorGeneric(BaseBehavior):
                 (order.target if order.target else order.position), tolerance)
 
         def OnStart(self):
+            outer = self.outer
+            self._sensing_suppressed = False
             hidespot = self.order.hidespot
             if hidespot:
-                if self.outer.TakeCoverSpot(hidespot[0], hidespot[1]):
+                if outer.TakeCoverSpot(hidespot[0], hidespot[1]):
                     self.tolerance = 32.0
                 else:
                     self.order.hidespot = None  # For some reason this hiding spot was already taken
@@ -548,11 +550,22 @@ class BehaviorGeneric(BaseBehavior):
 
             self.UpdateGoalFlags()
 
+            followtarget = self.order.target
+            if (not outer.canshootmove and
+                    not (followtarget and followtarget.IsUnit()) and
+                    hasattr(outer, 'PushSuppressSensing')):
+                outer.PushSuppressSensing()
+                self._sensing_suppressed = True
+
             return transition
 
         def OnEnd(self):
             outer = self.outer
             order = self.order
+
+            if getattr(self, '_sensing_suppressed', False):
+                outer.PopSuppressSensing()
+                self._sensing_suppressed = False
 
             # Ensure order is cleaned up when ending this action
             if outer.curorder == order:

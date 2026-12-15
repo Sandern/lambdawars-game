@@ -27,6 +27,13 @@ if isserver:
         def FindNearestColony(self): return self.FindNearest("build_ant_colony")
         def FindNearestPheromoneMarker(self): return self.FindNearest("pheromone_marker")
             
+        def OnStart(self):
+            self._sensing_suppressed = False
+            if hasattr(self.outer, 'PushSuppressSensing'):
+                self.outer.PushSuppressSensing()
+                self._sensing_suppressed = True
+            return super().OnStart()
+
         def Update(self):
             p = self.order.target
             
@@ -48,6 +55,9 @@ if isserver:
             return self.Continue()
             
         def OnEnd(self):
+            if getattr(self, '_sensing_suppressed', False):
+                self.outer.PopSuppressSensing()
+                self._sensing_suppressed = False
             if self.outer.assignedgrub:
                 self.outer.assignedgrub.Get().assignedtoworker = None
                 self.outer.assignedgrub = None
