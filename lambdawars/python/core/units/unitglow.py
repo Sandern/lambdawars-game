@@ -3,6 +3,7 @@
 Culls expensive studio outline glows for FOW / off-screen units, and when many
 units are on screen swaps occluded studio glows for cheap screen-space markers.
 """
+from _entities import PyHandle, CBaseHandle
 from srcbase import Color, MASK_SOLID_BRUSHONLY, COLLISION_GROUP_NONE
 from srcbuiltins import RegisterTickMethod, UnregisterTickMethod, IsTickMethodRegistered
 from gameinterface import ConVar, FCVAR_ARCHIVE
@@ -26,81 +27,100 @@ GLOW_MODE_NONE = 0
 GLOW_MODE_STUDIO = 1
 GLOW_MODE_SPRITE = 2
 
-_wanted = set()
+_HandleGet = PyHandle.Get
+_HandleToInt = CBaseHandle.ToInt
+
+# Keyed by immutable CBaseHandle.ToInt() so lookups avoid PyHandle.__getattribute__
+# and stay valid even after an entity is destroyed. Values are weak PyHandles.
+_wanted = {}
+_modes = {}
+_glowidx = {}
 _sprite_units = []
 _trace = trace_t()
 
 
-def _UnitValid(unit):
-    return bool(unit) and unit.IsAlive()
+def _UnwrapUnit(unit):
+    if isinstance(unit, PyHandle):
+        return unit, _HandleGet(unit)
+    if not unit:
+        return None, None
+    return unit.GetHandle(), unit
 
 
-def _UnitAlive(unit):
-    return _UnitValid(unit) and not unit.IsDormant()
+def _ClearStudioGlow(key, unit):
+    idx = _glowidx.pop(key, None)
+    if idx is None and unit:
+        idx = getattr(unit, 'glowidx', None)
+    if idx is not None:
+        glowobjectmanager.UnregisterGlowObject(idx)
+        if unit:
+            unit.glowidx = None
 
 
-def _ClearStudioGlow(unit):
-    if getattr(unit, 'glowidx', None) is not None:
-        glowobjectmanager.UnregisterGlowObject(unit.glowidx)
-        unit.glowidx = None
+def _SetStudioGlow(key, unit):
+    _ClearStudioGlow(key, unit)
+    idx = glowobjectmanager.RegisterGlowObject(
+        unit, unit.GetTeamColor(), 0.7, True, True, -1)
+    _glowidx[key] = idx
+    unit.glowidx = idx
 
 
-def _SetStudioGlow(unit, enable):
-    _ClearStudioGlow(unit)
-    if enable:
-        unit.glowidx = glowobjectmanager.RegisterGlowObject(
-            unit, unit.GetTeamColor(), 0.7, True, True, -1)
-
-
-def _IsOnScreen(unit):
-    origin = unit.WorldSpaceCenter()
-    success, x, y = GetVectorInScreenSpace(origin)
-    if not success:
-        return False
-    margin = 48
-    return (-margin <= x <= ScreenWidth() + margin and
-            -margin <= y <= ScreenHeight() + margin)
-
-
-def _IsOccluded(unit):
-    origin = unit.WorldSpaceCenter()
-    UTIL_TraceLine(MainViewOrigin(), origin, MASK_SOLID_BRUSHONLY, unit, COLLISION_GROUP_NONE, _trace)
-    return _trace.fraction < 1.0
-
-
-def _ApplyMode(unit, mode):
-    prev = getattr(unit, '_unitglow_mode', GLOW_MODE_NONE)
+def _ApplyMode(key, unit, mode):
+    prev = _modes.get(key, GLOW_MODE_NONE)
     if prev == mode:
-        if mode == GLOW_MODE_STUDIO and unit.glowidx is not None:
-            glowobjectmanager.SetColor(unit.glowidx, unit.GetTeamColor())
+        if mode == GLOW_MODE_STUDIO and unit:
+            idx = _glowidx.get(key)
+            if idx is not None:
+                glowobjectmanager.SetColor(idx, unit.GetTeamColor())
         return
 
     if prev == GLOW_MODE_STUDIO:
-        _ClearStudioGlow(unit)
+        _ClearStudioGlow(key, unit)
 
-    unit._unitglow_mode = mode
-
-    if mode == GLOW_MODE_STUDIO:
-        _SetStudioGlow(unit, True)
+    if mode == GLOW_MODE_NONE:
+        _modes.pop(key, None)
+    else:
+        _modes[key] = mode
+        if mode == GLOW_MODE_STUDIO and unit:
+            _SetStudioGlow(key, unit)
 
 
 def SetWanted(unit, wanted):
-    """Register or unregister a unit that wants team-color glow."""
-    handle = unit.GetHandle()
+    """Register or unregister a unit that wants team-color glow.
+
+    Args:
+        unit: Unit entity or PyHandle.
+        wanted (bool): Whether team-color glow is enabled for this unit.
+    """
+    global _sprite_units
+    handle, ent = _UnwrapUnit(unit)
+    if handle is None:
+        if not wanted and ent:
+            idx = getattr(ent, 'glowidx', None)
+            if idx is not None:
+                glowobjectmanager.UnregisterGlowObject(idx)
+                ent.glowidx = None
+            ent._unitglow_wanted = False
+        return
+
+    key = _HandleToInt(handle)
     if wanted:
-        _wanted.add(handle)
-        unit._unitglow_wanted = True
+        _wanted[key] = handle
+        if ent:
+            ent._unitglow_wanted = True
         _EnsureTick()
         # Provisional studio glow until the next cull tick (avoids O(n^2) on mass spawn).
-        if (not cl_unit_glow_cull.GetBool() or
-                len(_wanted) <= cl_unit_glow_max_studio.GetInt()):
-            _ApplyMode(unit, GLOW_MODE_STUDIO)
+        if ent and (not cl_unit_glow_cull.GetBool() or
+                    len(_wanted) <= cl_unit_glow_max_studio.GetInt()):
+            _ApplyMode(key, ent, GLOW_MODE_STUDIO)
     else:
-        _wanted.discard(handle)
-        unit._unitglow_wanted = False
-        _ApplyMode(unit, GLOW_MODE_NONE)
-        if unit in _sprite_units:
-            _sprite_units.remove(unit)
+        _wanted.pop(key, None)
+        if ent:
+            ent._unitglow_wanted = False
+        prev = _modes.get(key, GLOW_MODE_NONE)
+        _ApplyMode(key, ent, GLOW_MODE_NONE)
+        if prev == GLOW_MODE_SPRITE and _sprite_units:
+            _sprite_units = [h for h in _sprite_units if _HandleToInt(h) != key]
         if not _wanted and IsTickMethodRegistered(UpdateGlowVisibility):
             UnregisterTickMethod(UpdateGlowVisibility)
 
@@ -115,33 +135,44 @@ def _EnsureTick():
 def UpdateGlowVisibility():
     global _sprite_units
 
+    handle_get = _HandleGet
+    apply_mode = _ApplyMode
+    wanted = _wanted
+
     if not cl_unit_glow_cull.GetBool():
         # Pass-through: always studio glow when cull is disabled.
-        for handle in list(_wanted):
-            unit = handle
-            if not _UnitValid(unit) or not getattr(unit, '_unitglow_wanted', False):
-                _wanted.discard(handle)
-                if unit:
-                    _ApplyMode(unit, GLOW_MODE_NONE)
+        for key, handle in list(wanted.items()):
+            unit = handle_get(handle)
+            if not unit or not unit.IsAlive():
+                wanted.pop(key, None)
+                apply_mode(key, unit, GLOW_MODE_NONE)
                 continue
             if unit.IsDormant():
-                _ApplyMode(unit, GLOW_MODE_NONE)
+                apply_mode(key, unit, GLOW_MODE_NONE)
                 continue
-            _ApplyMode(unit, GLOW_MODE_STUDIO)
+            apply_mode(key, unit, GLOW_MODE_STUDIO)
         _sprite_units = []
+        if not wanted and IsTickMethodRegistered(UpdateGlowVisibility):
+            UnregisterTickMethod(UpdateGlowVisibility)
         return
 
+    margin = 48
+    min_x = -margin
+    max_x = ScreenWidth() + margin
+    min_y = -margin
+    max_y = ScreenHeight() + margin
+    get_screen = GetVectorInScreenSpace
+
     candidates = []
-    for handle in list(_wanted):
-        unit = handle
-        if not _UnitValid(unit) or not getattr(unit, '_unitglow_wanted', False):
-            _wanted.discard(handle)
-            if unit:
-                _ApplyMode(unit, GLOW_MODE_NONE)
+    for key, handle in list(wanted.items()):
+        unit = handle_get(handle)
+        if not unit or not unit.IsAlive():
+            wanted.pop(key, None)
+            apply_mode(key, unit, GLOW_MODE_NONE)
             continue
 
         if unit.IsDormant():
-            _ApplyMode(unit, GLOW_MODE_NONE)
+            apply_mode(key, unit, GLOW_MODE_NONE)
             continue
 
         try:
@@ -149,30 +180,40 @@ def UpdateGlowVisibility():
         except Exception:
             in_fow = False
 
-        if in_fow or not _IsOnScreen(unit):
-            _ApplyMode(unit, GLOW_MODE_NONE)
+        if in_fow:
+            apply_mode(key, unit, GLOW_MODE_NONE)
             continue
 
-        candidates.append(unit)
+        origin = unit.WorldSpaceCenter()
+        success, x, y = get_screen(origin)
+        if not success or not (min_x <= x <= max_x and min_y <= y <= max_y):
+            apply_mode(key, unit, GLOW_MODE_NONE)
+            continue
+
+        candidates.append((key, handle, unit, origin))
 
     max_studio = max(0, cl_unit_glow_max_studio.GetInt())
     use_sprites = len(candidates) > max_studio
     sprites = []
 
     if use_sprites:
-        for unit in candidates:
-            if _IsOccluded(unit):
-                _ApplyMode(unit, GLOW_MODE_SPRITE)
-                sprites.append(unit)
+        view_origin = MainViewOrigin()
+        trace_line = UTIL_TraceLine
+        trace = _trace
+        for key, handle, unit, origin in candidates:
+            trace_line(view_origin, origin, MASK_SOLID_BRUSHONLY, unit, COLLISION_GROUP_NONE, trace)
+            if trace.fraction < 1.0:
+                apply_mode(key, unit, GLOW_MODE_SPRITE)
+                sprites.append(handle)
             else:
-                _ApplyMode(unit, GLOW_MODE_NONE)
+                apply_mode(key, unit, GLOW_MODE_NONE)
     else:
-        for unit in candidates:
-            _ApplyMode(unit, GLOW_MODE_STUDIO)
+        for key, handle, unit, origin in candidates:
+            apply_mode(key, unit, GLOW_MODE_STUDIO)
 
     _sprite_units = sprites
 
-    if not _wanted and IsTickMethodRegistered(UpdateGlowVisibility):
+    if not wanted and IsTickMethodRegistered(UpdateGlowVisibility):
         UnregisterTickMethod(UpdateGlowVisibility)
 
 
@@ -216,12 +257,15 @@ def _EnsureHud():
                     return
 
                 s = surface()
-                for unit in _sprite_units:
-                    if not _UnitAlive(unit):
+                handle_get = _HandleGet
+                get_screen = GetVectorInScreenSpace
+                for handle in _sprite_units:
+                    unit = handle_get(handle)
+                    if not unit or not unit.IsAlive() or unit.IsDormant():
                         continue
 
                     origin = unit.WorldSpaceCenter()
-                    success, x, y = GetVectorInScreenSpace(origin)
+                    success, x, y = get_screen(origin)
                     if not success:
                         continue
 
@@ -252,9 +296,12 @@ def _OnLevelShutdown(**kwargs):
     global _sprite_units
     if IsTickMethodRegistered(UpdateGlowVisibility):
         UnregisterTickMethod(UpdateGlowVisibility)
-    for handle in list(_wanted):
-        unit = handle
-        if unit:
-            _ApplyMode(unit, GLOW_MODE_NONE)
-        _wanted.discard(handle)
+    for key, handle in list(_wanted.items()):
+        unit = _HandleGet(handle)
+        _ApplyMode(key, unit, GLOW_MODE_NONE)
+    for idx in list(_glowidx.values()):
+        glowobjectmanager.UnregisterGlowObject(idx)
+    _wanted.clear()
+    _modes.clear()
+    _glowidx.clear()
     _sprite_units = []
