@@ -347,7 +347,7 @@ class CombineHPUpgrade(AbilityUpgradeValue):
 
         ownernumber = self.ownernumber
         from core.units.info import unitlist
-        for unit in unitlist[ownernumber]:
+        for unit in list(unitlist[ownernumber]):
             if not unit.IsAlive():
                 continue
             unit.ApplyHealthUpgrades()

@@ -317,7 +317,9 @@ class UnitBaseShared(object):
         if set_max_health is not None:
             new_max_health = max(1, set_max_health)
         else:
-            new_max_health = max(1, self.unitinfo.health)
+            bonus = self.GetHealthUpgradeBonus()
+            new_max_health = max(1, self.unitinfo.health + bonus)
+            self._hp_bonus_applied = bonus
 
         delta = new_max_health - previous_maxhealth
         self.maxhealth = new_max_health
