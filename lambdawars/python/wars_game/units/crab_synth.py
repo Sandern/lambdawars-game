@@ -55,7 +55,7 @@ class UnitCrabSynth(BaseClass):
         
             while self.nextattacktime < gpGlobals.curtime:
                 attackinfo = self.unitinfo.AttackRange
-                self.nextattacktime += attackinfo.attackspeed
+                self.nextattacktime = gpGlobals.curtime + attackinfo.attackspeed - 0.001
                 self.FireCannon()
                 #self.DoAnimation(self.ANIM_RANGE_ATTACK1)
             return False
