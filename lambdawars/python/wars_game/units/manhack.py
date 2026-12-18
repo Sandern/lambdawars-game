@@ -16,6 +16,7 @@ if isserver:
     from utils import UTIL_Remove, UTIL_ScaleForGravity, UTIL_TraceHull, trace_t, UTIL_DecalTrace, UTIL_TraceLine
     from gameinterface import CBroadcastRecipientFilter, CPVSFilter
     from te import CEffectData, DispatchEffect, te
+    from playermgr import dbplayers
 else:
     from entities import SHOULDTRANSMIT_START, SHOULDTRANSMIT_END
     from sound import CSoundEnvelopeController
@@ -806,6 +807,7 @@ class UnitManhack(BaseClass):
                 self.EmitSound( "NPC_Manhack.ChargeEnd" )
 
         def StartEye(self):
+            color = dbplayers[self.GetOwnerNumber()].color
             #Create our Eye sprite
             if self.eyeglow == None:
                 self.eyeglow = CSprite.SpriteCreate(MANHACK_GLOW_SPRITE, self.GetLocalOrigin(), False)
@@ -815,8 +817,8 @@ class UnitManhack(BaseClass):
                     self.eyeglow.SetTransparency(kRenderTransAdd, 0, 255, 0, 128, kRenderFxNoDissipation)
                     self.eyeglow.SetColor(0, 255, 0)
                 else:
-                    self.eyeglow.SetTransparency(kRenderTransAdd, 255, 0, 0, 128, kRenderFxNoDissipation)
-                    self.eyeglow.SetColor(255, 0, 0)
+                    self.eyeglow.SetTransparency(kRenderTransAdd, color.r(), color.g(), color.b(), 128, kRenderFxNoDissipation)
+                    self.eyeglow.SetColor(color.r(), color.g(), color.b())
 
                 self.eyeglow.SetBrightness(164, 0.1)
                 self.eyeglow.SetScale(0.25, 0.1)
@@ -831,8 +833,8 @@ class UnitManhack(BaseClass):
                     self.lightglow.SetTransparency(kRenderTransAdd, 0, 255, 0, 128, kRenderFxNoDissipation)
                     self.lightglow.SetColor( 0, 255, 0 )
                 else:
-                    self.lightglow.SetTransparency(kRenderTransAdd, 255, 0, 0, 128, kRenderFxNoDissipation)
-                    self.lightglow.SetColor( 255, 0, 0 )
+                    self.lightglow.SetTransparency(kRenderTransAdd, color.r(), color.g(), color.b(), 128, kRenderFxNoDissipation)
+                    self.lightglow.SetColor(color.r(), color.g(), color.b())
 
                 self.lightglow.SetBrightness( 164, 0.1 )
                 self.lightglow.SetScale( 0.25, 0.1 )
@@ -858,12 +860,13 @@ class UnitManhack(BaseClass):
 
                 self.EmitSound("NPC_Manhack.Stunned")
             elif state == self.MANHACK_EYE_STATE_CHARGE:
+                    color = dbplayers[self.GetOwnerNumber()].color
                     if self.eyeglow:
                         #Toggle our state
                         if self.hackedbyalyx:
                             self.eyeglow.SetColor( 0, 255, 0 )
                         else:
-                            self.eyeglow.SetColor( 255, 0, 0 )
+                            self.eyeglow.SetColor(color.r(), color.g(), color.b())
 
                         self.eyeglow.SetScale( 0.25, 0.5 )
                         self.eyeglow.SetBrightness( 164, 0.1 )
@@ -873,7 +876,7 @@ class UnitManhack(BaseClass):
                         if self.hackedbyalyx:
                             self.lightglow.SetColor( 0, 255, 0 )
                         else:
-                            self.lightglow.SetColor( 255, 0, 0 )
+                            self.lightglow.SetColor(color.r(), color.g(), color.b())
 
                         self.lightglow.SetScale( 0.25, 0.5 )
                         self.lightglow.SetBrightness( 164, 0.1 )
