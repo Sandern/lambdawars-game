@@ -44,7 +44,9 @@ class BaseHudMinimap(BaseMinimap):
         """
         # Vars
         self.backgroundtextureid = -1
-        self.maptextureid = -1    
+        self.maptextureid = -1
+        self._fow_points = None
+        self._boundary_lines = None
     
         super().__init__(GetClientMode().GetViewport(), "BaseHudMinimap")
     
@@ -105,6 +107,7 @@ class BaseHudMinimap(BaseMinimap):
         surface().DrawSetTextureFile(self.fowtextureid, 'fow/fow' , True, False)
         self.fowsize = FogOfWarMgr().GetGridSize() #FOW_SIZE / FOW_TILESIZE
         self.fowsizeworldhalf = (FogOfWarMgr().GetGridSize() * FogOfWarMgr().GetTileSize()) / 2.0
+        self._fow_points = None
         
     def PerformLayout(self):
         """Recalculate vertex positions whenever the minimap is resized."""
@@ -117,6 +120,8 @@ class BaseHudMinimap(BaseMinimap):
             FontVertex_t(self.MapToPanel(Vector2D(self.OVERVIEW_MAP_SIZE-1,self.OVERVIEW_MAP_SIZE-1)), Vector2D(1,1)),
             FontVertex_t(self.MapToPanel(Vector2D(0,self.OVERVIEW_MAP_SIZE-1)), Vector2D(0,1))        
         ]
+        self._fow_points = None
+        self._boundary_lines = None
     
     #@profile('Minimap.OnThink')
     def OnThink(self):    
@@ -139,6 +144,8 @@ class BaseHudMinimap(BaseMinimap):
     def SetMap(self, mapname):   
         """Load the overview texture referenced by the map name."""
         super().SetMap(mapname)
+        self._fow_points = None
+        self._boundary_lines = None
         
         if self.minimap_material == None:
             return
@@ -228,6 +235,9 @@ class BaseHudMinimap(BaseMinimap):
         
     def DrawPings(self):
         """Animate ping rings for player alerts."""
+        if not self.pings:
+            return
+
         scale = scheme().GetProportionalScaledValueEx(self.GetScheme(), 16)
         for i in range(len(self.pings)-1, -1, -1):
             p = self.pings[i]
@@ -246,35 +256,32 @@ class BaseHudMinimap(BaseMinimap):
         if self.fowtextureid < 0:
             return
 
-        surface().DrawSetTexture(self.fowtextureid)
-        surface().DrawSetColor(255, 255, 255, 255)
+        fow_points = self._fow_points
+        if fow_points is None:
+            inv_fow_world = 1.0 / (FOW_TILESIZE * self.fowsize)
+            half = self.fowsizeworldhalf
+            max_idx = self.OVERVIEW_MAP_SIZE - 1
+            corners = (
+                Vector2D(0, 0),
+                Vector2D(max_idx, 0),
+                Vector2D(max_idx, max_idx),
+                Vector2D(0, max_idx),
+            )
+            fow_points = []
+            for i, corner in enumerate(corners):
+                world = self.MapToWorld(corner)
+                fow_points.append(
+                    FontVertex_t(
+                        points[i].m_Position,
+                        Vector2D((world.x + half) * inv_fow_world, (world.y + half) * inv_fow_world),
+                    )
+                )
+            self._fow_points = fow_points
 
-        points_coords = [
-            # upper left 0,0
-            FontVertex_t( points[0].m_Position, Vector2D( 
-                    ((self.MapToWorld( Vector2D( 0,0 ) ).x + self.fowsizeworldhalf ) / FOW_TILESIZE) / self.fowsize, 
-                    ((self.MapToWorld( Vector2D( 0,0 ) ).y + self.fowsizeworldhalf ) / FOW_TILESIZE) / self.fowsize
-                    ) ),
-
-            # UPPER RIGHT 1023, 0
-            FontVertex_t( points[1].m_Position, Vector2D(  
-                    ((self.MapToWorld( Vector2D(self.OVERVIEW_MAP_SIZE-1,0) ).x + self.fowsizeworldhalf ) / FOW_TILESIZE) / self.fowsize,
-                    ((self.MapToWorld( Vector2D(self.OVERVIEW_MAP_SIZE-1,0) ).y + self.fowsizeworldhalf ) / FOW_TILESIZE) / self.fowsize 
-                    ) ),
-
-            # LOWER LEFT 1023, 1
-            FontVertex_t( points[2].m_Position, Vector2D(  
-                    ((self.MapToWorld( Vector2D(self.OVERVIEW_MAP_SIZE-1,self.OVERVIEW_MAP_SIZE-1) ).x + self.fowsizeworldhalf ) / FOW_TILESIZE) / self.fowsize,
-                    ((self.MapToWorld( Vector2D(self.OVERVIEW_MAP_SIZE-1,self.OVERVIEW_MAP_SIZE-1) ).y + self.fowsizeworldhalf ) / FOW_TILESIZE) / self.fowsize 
-                    ) ), 
-
-            FontVertex_t( points[3].m_Position, Vector2D(  
-                    ((self.MapToWorld( Vector2D(0,self.OVERVIEW_MAP_SIZE-1) ).x + self.fowsizeworldhalf ) / FOW_TILESIZE) / self.fowsize,
-                    ((self.MapToWorld( Vector2D(0,self.OVERVIEW_MAP_SIZE-1) ).y + self.fowsizeworldhalf ) / FOW_TILESIZE) / self.fowsize 
-                    ) ), 
-        ]
-
-        surface().DrawTexturedPolygon( points_coords )
+        surf = surface()
+        surf.DrawSetTexture(self.fowtextureid)
+        surf.DrawSetColor(255, 255, 255, 255)
+        surf.DrawTexturedPolygon(fow_points)
 
     def DrawMapTexture(self, points):
         """Draw the overview map texture or a fallback background."""
@@ -342,42 +349,56 @@ class BaseHudMinimap(BaseMinimap):
         
     def DrawMapBoundaries(self):
         """Render collision boundary boxes so players see play-space limits."""
-        surface().DrawSetColor(0, 0, 255, 200)
-        
-        boundary = GetMapBoundaryList()
-        while boundary:
-            point1 = Vector()
-            point2 = Vector()
-            point3 = Vector()
-            point4 = Vector()
-            mins = Vector()
-            maxs = Vector()
-            boundary.CollisionProp().WorldSpaceAABB(mins, maxs)
+        lines = self._boundary_lines
+        if lines is None or self.followangle:
+            lines = []
+            boundary = GetMapBoundaryList()
+            if boundary:
+                point1 = Vector()
+                point2 = Vector()
+                point3 = Vector()
+                point4 = Vector()
+                mins = Vector()
+                maxs = Vector()
+                while boundary:
+                    boundary.CollisionProp().WorldSpaceAABB(mins, maxs)
 
-            point1[0] = mins[0]
-            point1[1] = mins[1]
-            point2[0] = mins[0]
-            point2[1] = maxs[1]
-            point3[0] = maxs[0]
-            point3[1] = maxs[1]
-            point4[0] = maxs[0]
-            point4[1] = mins[1]
+                    point1[0] = mins[0]
+                    point1[1] = mins[1]
+                    point2[0] = mins[0]
+                    point2[1] = maxs[1]
+                    point3[0] = maxs[0]
+                    point3[1] = maxs[1]
+                    point4[0] = maxs[0]
+                    point4[1] = mins[1]
 
-            point2d1 = self.MapToPanel(self.WorldToMap(point1))
-            point2d2 = self.MapToPanel(self.WorldToMap(point2))
-            point2d3 = self.MapToPanel(self.WorldToMap(point3))
-            point2d4 = self.MapToPanel(self.WorldToMap(point4))
+                    p1 = self.MapToPanel(self.WorldToMap(point1))
+                    p2 = self.MapToPanel(self.WorldToMap(point2))
+                    p3 = self.MapToPanel(self.WorldToMap(point3))
+                    p4 = self.MapToPanel(self.WorldToMap(point4))
 
-            surface().DrawLine(int(point2d1.x), int(point2d1.y), 
-                int(point2d2.x), int(point2d2.y))
-            surface().DrawLine(int(point2d2.x), int(point2d2.y),
-                int(point2d3.x), int(point2d3.y))
-            surface().DrawLine(int(point2d3.x), int(point2d3.y), 
-                int(point2d4.x), int(point2d4.y))
-            surface().DrawLine(int(point2d4.x), int(point2d4.y), 
-                int(point2d1.x), int(point2d1.y))
-                
-            boundary = boundary.GetNext()
+                    x1, y1 = int(p1.x), int(p1.y)
+                    x2, y2 = int(p2.x), int(p2.y)
+                    x3, y3 = int(p3.x), int(p3.y)
+                    x4, y4 = int(p4.x), int(p4.y)
+                    lines.append((x1, y1, x2, y2))
+                    lines.append((x2, y2, x3, y3))
+                    lines.append((x3, y3, x4, y4))
+                    lines.append((x4, y4, x1, y1))
+
+                    boundary = boundary.GetNext()
+
+            if lines and not self.followangle:
+                self._boundary_lines = lines
+
+        if not lines:
+            return
+
+        surf = surface()
+        surf.DrawSetColor(0, 0, 255, 200)
+        draw_line = surf.DrawLine
+        for x1, y1, x2, y2 in lines:
+            draw_line(x1, y1, x2, y2)
         
     def GetMouseDataAt(self):
         """Convert the current mouse position to world coordinates.
