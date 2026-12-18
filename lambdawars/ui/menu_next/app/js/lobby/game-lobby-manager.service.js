@@ -50,7 +50,7 @@ import lobbyModule from './module';
             if( this.isoffline ) {
                 $location.path('/Singleplayer');
             } else {
-                $location.path('/Multiplayer');
+                $location.path('/OnlineGames');
             }
         } else if( state === 'joining' ) {
             $location.path('/Gamelobby');

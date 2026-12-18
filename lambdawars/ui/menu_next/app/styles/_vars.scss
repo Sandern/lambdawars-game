@@ -18,6 +18,7 @@ $black80: rgba($black, 0.8);
 $gray: #9e9e9e;
 $darkergray: #181818;
 $darkgray: #272727;
+$darkgray10: rgba($darkgray, 0.1);
 $darkgray20: rgba($darkgray, 0.2);
 $darkgray40: rgba($darkgray, 0.4);
 $darkgray60: rgba($darkgray, 0.6);
@@ -25,14 +26,16 @@ $darkgray80: rgba($darkgray, 0.8);
 $darkgray90: rgba($darkgray, 0.9);
 $darkgray95: rgba($darkgray, 0.95);
 
-$orange: #cf880d;
+// V6 accent: fills and borders (#e9952a), text (#f0a040), hover (#f3a944)
+$orange: #e9952a;
+$orange10: rgba($orange, 0.1);
 $orange20: rgba($orange, 0.2);
 $orange40: rgba($orange, 0.4);
 $orange60: rgba($orange, 0.6);
 $orange80: rgba($orange, 0.8);
 $orange90: rgba($orange, 0.9);
 $orange95: rgba($orange, 0.95);
-$lightorange: #deb062;
+$lightorange: #f3a944;
 
 $lightbrown: #cfc2ae;
 $lightbrown50: rgba($lightbrown, 0.5);
@@ -41,3 +44,70 @@ $darkbrown: #856e46;
 $darkbrown50: rgba($darkbrown, 0.5);
 
 $green: #61b329;
+
+$padding-base: 20px;
+$border-radius-small: 8px;
+$border-radius-base: 15px;
+$border-radius-large: 25px;
+
+// Header, pages and game lobby: the V6 design tokens
+$topbar-height: 8rem;
+$ui-black: #0b0c0d;          // page background
+$ui-panel-solid: #121416;    // panels, drawers, cards
+$ui-hatch: #15171a;          // hatched "no image" areas
+$ui-text: #ece9e2;           // primary text
+$ui-text-soft: #d9d6cf;      // values, body copy
+$ui-text-secondary: #a3a7a9; // secondary text, inactive nav
+$ui-text-muted: #8b9194;     // faint text, placeholders, units
+$ui-accent-text: #f0a040;    // links and accent text
+$ui-link-hover: #f6bb6a;
+$ui-on-orange: #15110b;      // text on the filled accent button
+$ui-green: #8fcf98;          // online, ready
+$ui-red: #e0645c;            // errors, leave
+$ui-blue: #8fb8d8;           // system chat lines
+$ui-purple: #b07fe0;
+$ui-line: rgba($white, 0.08);       // section rules, panel borders
+$ui-line-soft: rgba($white, 0.06);  // row separators
+$ui-ghost-border: rgba($white, 0.16);
+$ui-radius: 0.2rem;          // controls; panels are square
+
+// Body and display type. The design uses Barlow and Barlow Condensed; the menu bundles Roboto and
+// Roboto Condensed, which are the closest of its fonts (see research/menu-v6/plan.md).
+$font-body: 'Roboto';
+$font-display: 'Roboto Condensed';
+
+// Sentence-case headings of V6 (replace the uppercase section titles)
+@mixin v6-heading($size: 1.9rem) {
+	margin: 0;
+	font-family: $font-body;
+	font-weight: 500;
+	font-size: $size;
+	letter-spacing: 0;
+	text-transform: none;
+	color: $ui-text;
+}
+
+// Hatched area where an image is missing
+@mixin v6-hatch {
+	background-color: $ui-hatch;
+	background-image: repeating-linear-gradient(135deg, rgba($white, 0.04) 0, rgba($white, 0.04) 6px, transparent 6px, transparent 12px);
+}
+
+// Text link: accent colour, underline on hover
+@mixin v6-link {
+	color: $ui-accent-text;
+	cursor: pointer;
+	&:hover {
+		color: $ui-link-hover;
+		text-decoration: underline;
+	}
+}
+
+// Uppercase labels, buttons and headings of the header, lobby and pages
+@mixin lb-caps($size: 1.3rem, $spacing: 0.25rem) {
+	font-family: 'Roboto Condensed';
+	font-weight: bold;
+	font-size: $size;
+	letter-spacing: $spacing;
+	text-transform: uppercase;
+}

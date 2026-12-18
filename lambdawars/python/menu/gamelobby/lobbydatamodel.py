@@ -2,6 +2,7 @@ from steam import steamapicontext, CSteamID
 from ..lobbydatamodel import LobbyDataModel
 
 from core.factions import GetFactionInfo
+from .workshopmap import ParsePlayerMapStatus
 import random
 
 def _customfield(fieldname):
@@ -142,7 +143,29 @@ class LobbyGameDataModel(LobbyDataModel):
         if self.map == value:
             return
         self.SetLobbyData('map', value)
-        
+
+    # Published file id of the Steam Workshop item providing the map, empty if the map is part of the game
+    @property
+    def map_workshopid(self):
+        return self.GetLobbyData('map_workshopid', default='')
+
+    @map_workshopid.setter
+    def map_workshopid(self, value):
+        if self.map_workshopid == value:
+            return
+        self.SetLobbyData('map_workshopid', value)
+
+    # Revision of the host's copy of the map, so players can detect a different version
+    @property
+    def map_revision(self):
+        return self.GetLobbyData('map_revision', default='')
+
+    @map_revision.setter
+    def map_revision(self, value):
+        if self.map_revision == value:
+            return
+        self.SetLobbyData('map_revision', value)
+
     # The team setup
     @property
     def teamsetup(self):
@@ -232,6 +255,12 @@ class LobbyGameDataModel(LobbyDataModel):
                     'isLobbyLeader': playersteamid == str(self.lobby.GetLobbyOwner()),
                 }
                 
+                # Whether the player has the Steam Workshop map
+                if iscpu:
+                    playerdata['mapstate'], playerdata['mapprogress'] = '', 0
+                else:
+                    playerdata['mapstate'], playerdata['mapprogress'] = self.GetPlayerMapStatus(playersteamid)
+
                 # Do some enriching for the js code
                 if playerdata['faction'] == '__random__':
                     playerdata['factionname'] = 'Random'
@@ -285,6 +314,24 @@ class LobbyGameDataModel(LobbyDataModel):
         
         self.changecallbacks['slots']()
         
+    def GetPlayerMapStatus(self, steamid):
+        """ Returns (state, progress) of the Steam Workshop map for a player, see LobbyMapStatus.
+            State is empty if the map is not from the Workshop or the player didn't report it yet. """
+        value = self.GetLobbyData(_playerfield(steamid, 'mapstatus'), default='')
+        return ParsePlayerMapStatus(value, self.map_workshopid)
+
+    def BuildTeamCounts(self):
+        """ Returns the taken and total number of slots per team, in team order, without reading
+            all player data. Used for lobby lists. """
+        teams = {}
+        for i in range(0, self.numslots):
+            team = self.GetLobbyData(_slotfield(i, 'team'), converter=int, default=0)
+            counts = teams.setdefault(team, {'team': team, 'taken': 0, 'total': 0})
+            counts['total'] += 1
+            if self.GetLobbyData(_slotfield(i, 'type'), default='open') == 'player':
+                counts['taken'] += 1
+        return [teams[team] for team in sorted(teams.keys())]
+
     def FindPlayerSlot(self, playersteamid, slots=None):
         """ Finds existing slot of player. None if not found. """
 

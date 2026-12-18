@@ -12,6 +12,8 @@ import readmap
 import kvdict
 import traceback
 
+from .workshopmap import FindMapWorkshopItem, GetMapRevision
+
 from core.gamerules.info import dbgamerules
 from core.factions import dbfactions
 
@@ -182,6 +184,12 @@ class SettingsInfo(object):
                     continue
                 maplist.append(base)
 
+        # Maps from subscribed Steam Workshop items, mounted by the client under the WORKSHOP search path
+        for f in filesystem.ListDir(path='maps/', pathid='WORKSHOP', wildcard='*.bsp'):
+            base, ext = os.path.splitext(f)
+            if base not in maplist:
+                maplist.append(base)
+
         # Read map info cache, or create one if empty
         mapinfocache_path = 'lobbymapinfo.cache'
         mapinfocache_path_default = 'lobbymapinfo_default.cache'
@@ -218,7 +226,12 @@ class SettingsInfo(object):
 
             # Get from cache, fill if needed
             if mapname not in mapinfocache_maps or mapinfocache_maps[mapname].get('maprevision', 'invalid') != header.maprevision:
-                mapinfocache_maps[mapname] = self.BuildMapInfoCacheEntry(header, maplocation)
+                # Maps can come from the Steam Workshop, so a broken map should not break the lobby
+                try:
+                    mapinfocache_maps[mapname] = self.BuildMapInfoCacheEntry(header, maplocation)
+                except (OSError, ValueError, AssertionError) as e:
+                    PrintWarning('Skipping map %s: failed to read map info (%s)\n' % (mapname, e))
+                    continue
                 mapinfocache_changed = True
             mapinfocache_entry = mapinfocache_maps[mapname]
 
@@ -241,7 +254,12 @@ class SettingsInfo(object):
             if filesystem.FileExists(maprespath):
                 kvres = kvdict.LoadFileIntoDictionaries(maprespath)
                 overviewpath = kvres.get('material', '')
-                entry['overviewsrc'] = 'vtf://%s' % (overviewpath)
+                # Maps from the Steam Workshop may not include their overview, the lobby shows the
+                # Workshop preview image instead
+                if overviewpath and filesystem.FileExists('materials/%s.vtf' % overviewpath):
+                    entry['overviewsrc'] = 'vtf://%s' % (overviewpath)
+                else:
+                    entry['overviewsrc'] = ''
                 
                 # Normalize positions in a range from 0 to 1
                 try:
@@ -266,6 +284,7 @@ class SettingsInfo(object):
             showname = readmap.GetMapDisplayName(mapname, kvres=kvres)
             entry['title'] = showname
             entry['displayname'] = '%s (%d)' % (showname, numplayers)
+            entry['numplayers'] = numplayers
             self.allmaps[mapname] = entry
 
         if mapinfocache_changed:
@@ -611,6 +630,10 @@ class SettingsInfo(object):
             if entry:
                 if datamodel.teamsetup not in entry['supportedmodes'] or datamodel.teamsetup == 'FFA':
                     datamodel.teamsetup = self.FindHighestSupportedTeamMode() or 'FFA'
+
+            # Lets other players download the map if it comes from the Steam Workshop
+            datamodel.map_workshopid = FindMapWorkshopItem(datamodel.map)
+            datamodel.map_revision = GetMapRevision(datamodel.map) or ''
                     
         self.RebuildSlots()
         self.RebuildAvailableFactions()

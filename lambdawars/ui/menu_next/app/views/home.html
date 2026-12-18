@@ -1,7 +1,131 @@
-<section class="content" id="content-news" ng-bind-html="news">
-    <main>
-        
-    </main>
-</section>
+<div class="pg-page pg-home">
+	<!-- V6 home: one question first, "can I play right now?" -->
+	<div class="hm-grid">
 
-<span global-chat/>
+		<!-- Quick join: the fullest open lobby, the one thing that stands out on the page -->
+		<section class="hm-join" aria-labelledby="hm-join-title">
+			<figure class="hm-join-map">
+				<img ng-if="heroMap()" ng-src="{{ heroMap() }}.vtf" alt="" />
+				<span class="hm-nomap" ng-if="!heroMap()"><img src="../images/logo-icon.png" alt="" /></span>
+				<span class="hm-bracket hm-bracket-tl"></span>
+				<span class="hm-bracket hm-bracket-tr"></span>
+				<span class="hm-bracket hm-bracket-bl"></span>
+				<span class="hm-bracket hm-bracket-br"></span>
+			</figure>
+
+			<div class="hm-join-body" ng-if="best">
+				<h1 id="hm-join-title" class="hm-join-title">{{ 'HM_JoinNow' | translate }}</h1>
+				<p class="hm-join-need">{{ best.open === 1 ? ('HM_NeedOne' | translate) : ('HM_NeedMore' | translate:{count: best.open}) }}</p>
+
+				<div class="hm-join-lobby">
+					<span class="hm-join-name">{{ best.name }}</span>
+					<span class="hm-join-mode">{{ 'HM_ModeOnMap' | translate:{mode: best.modeTitle, map: best.map} }}</span>
+				</div>
+				<div class="hm-join-players">
+					<span class="hm-pips"><span class="hm-pip" ng-repeat="slot in best.slots track by $index" ng-class="{taken: slot}"></span></span>
+					<span class="hm-join-count">{{ 'HM_PlayersOf' | translate:{taken: best.taken, total: best.total} }}</span>
+				</div>
+
+				<div class="hm-join-actions">
+					<button type="button" class="lb-btn hm-btn-primary" ng-click="joinlobby(best.steamid)">{{ 'HM_JoinLobby' | translate }}<wars-icon name="arrow-right"></wars-icon></button>
+					<a href="#!/OnlineGames" class="hm-link">{{ 'HM_FindAnother' | translate }}</a>
+					<a href="#!/Gamelobby" class="hm-link">{{ 'HM_CreateLobby' | translate }}</a>
+				</div>
+			</div>
+
+			<!-- Nobody is waiting: hosting is the quickest way to a game, the last game first when there is one -->
+			<div class="hm-join-body" ng-if="!best">
+				<h1 id="hm-join-title" class="hm-join-title">{{ 'HM_StartGame' | translate }}</h1>
+				<p class="hm-join-need">{{ (loaded ? 'OL_NoWaiting' : 'OL_Loading') | translate }}</p>
+
+				<div class="hm-join-lobby" ng-if="lastGame">
+					<span class="hm-join-label">{{ 'HM_YourLastGame' | translate }}</span>
+					<span class="hm-join-name">{{ 'HM_ModeOnMap' | translate:{mode: lastGameTitle, map: lastGame.map} }}</span>
+					<span class="hm-join-mode">
+						{{ lastGameType | translate }},
+						<span ng-if="!lastGame.nummodifiers">{{ 'HM_NoModifiers' | translate }}</span>
+						<span ng-if="lastGame.nummodifiers">{{ lastGame.nummodifiers }} {{ 'HM_Modifiers' | translate }}</span>
+					</span>
+				</div>
+				<div class="hm-grow"></div>
+
+				<div class="hm-join-actions" ng-if="lastGame">
+					<a ng-href="{{ hostAgainUrl }}" class="lb-btn hm-btn-primary">{{ 'HM_HostAgain' | translate }}<wars-icon name="arrow-right"></wars-icon></a>
+					<a href="#!/Gamelobby" class="hm-link">{{ 'HM_NewLobby' | translate }}</a>
+					<a href="#!/OnlineGames" class="hm-link">{{ 'HM_BrowseLobbies' | translate }}</a>
+				</div>
+				<div class="hm-join-actions" ng-if="!lastGame">
+					<a href="#!/Gamelobby" class="lb-btn hm-btn-primary">{{ 'HM_CreateLobby' | translate }}<wars-icon name="arrow-right"></wars-icon></a>
+					<a href="#!/OnlineGames" class="hm-link">{{ 'HM_BrowseLobbies' | translate }}</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- Single player: continue the last mission, and the tutorial -->
+		<section class="hm-single" aria-labelledby="hm-sp-title">
+			<h2 id="hm-sp-title" class="hm-heading">{{ 'HM_SinglePlayer' | translate }}</h2>
+			<a href class="hm-mission" ng-click="openMission()">
+				<span class="hm-mission-shot" ng-if="mission.image" ng-style="{'background-image': 'url(' + mission.image + ')'}"></span>
+				<span class="hm-mission-shot hm-nomap" ng-if="!mission.image"><img src="../images/logo-icon.png" alt="" /></span>
+				<span class="hm-mission-text">
+					<span class="hm-mission-titles">
+						<span class="hm-mission-title" ng-if="lastMission && mission.title">{{ 'HM_Continue' | translate:{title: mission.title} }}</span>
+						<span class="hm-mission-title" ng-if="!lastMission || !mission.title">{{ 'HM_PlayMission' | translate }}</span>
+						<span class="hm-meta" ng-if="lastMission">{{ 'HM_LastPlayedOn' | translate:{difficulty: (lastMissionDifficulty | translate)} }}</span>
+						<span class="hm-meta" ng-if="!lastMission">{{ 'HM_PlayMission_Desc' | translate }}</span>
+					</span>
+					<wars-icon name="arrow-right"></wars-icon>
+				</span>
+			</a>
+			<div class="hm-grow"></div>
+			<button type="button" class="hm-tutorial" ng-click="playtutorial()" ng-disabled="tutorialLoading">
+				<wars-icon name="tutorial" class="hm-tutorial-icon"></wars-icon>
+				<span class="hm-tutorial-text">
+					<span class="hm-tutorial-title">{{ 'HM_Tutorial' | translate }}</span>
+					<span class="hm-meta" ng-if="!tutorialLoading">{{ 'HM_Tutorial_Desc' | translate }}</span>
+					<span class="hm-meta hm-loading" ng-if="tutorialLoading" role="status">{{ 'HM_TutorialLoading' | translate }}</span>
+				</span>
+				<wars-icon name="chevron-right"></wars-icon>
+			</button>
+		</section>
+
+		<!-- The other lobbies that need players -->
+		<section class="hm-waiting" aria-labelledby="hm-wait-title">
+			<div class="pg-section-header">
+				<h2 id="hm-wait-title">{{ 'OL_WaitingForPlayersTitle' | translate }}</h2>
+				<a href="#!/OnlineGames" class="pg-link" ng-if="lobbies.length">{{ 'HM_AllLobbiesCount' | translate:{count: lobbies.length} }}</a>
+				<a href="#!/OnlineGames" class="pg-link" ng-if="!lobbies.length">{{ 'HM_BrowseLobbies' | translate }}</a>
+			</div>
+			<ul class="pg-rows">
+				<li class="pg-row hm-row" ng-repeat="lobby in others track by lobby.steamid">
+					<span class="pg-thumb"><img ng-if="lobby.overviewsrc" ng-src="{{ lobby.overviewsrc }}.vtf" /></span>
+					<span class="hm-row-name">{{ lobby.name }}</span>
+					<span class="hm-row-mode">{{ 'HM_ModeOnMap' | translate:{mode: lobby.modeTitle, map: lobby.map} }}</span>
+					<span class="hm-row-count">{{ lobby.taken }} / {{ lobby.total }}</span>
+					<button type="button" class="lb-btn lb-btn-small lb-btn-outline" ng-click="joinlobby(lobby.steamid)" aria-label="{{ 'GL_Join' | translate }} {{ lobby.name }}">{{ 'GL_Join' | translate }}</button>
+				</li>
+			</ul>
+			<p class="pg-empty" ng-if="loaded && best && !others.length">{{ 'HM_NoOtherLobbies' | translate }}</p>
+			<p class="pg-empty" ng-if="loaded && !best">{{ 'HM_WaitingEmpty' | translate }}</p>
+		</section>
+
+		<!-- Host again with the settings of the last hosted game (in the large card when nobody is waiting) -->
+		<section class="hm-host" aria-labelledby="hm-host-title" ng-if="lastGame && best">
+			<div class="pg-section-header">
+				<h2 id="hm-host-title">{{ 'HM_HostAgain' | translate }}</h2>
+			</div>
+			<div class="hm-host-game">
+				<span class="pg-thumb hm-host-thumb"><img ng-if="lastGame.overviewsrc" ng-src="{{ lastGame.overviewsrc }}.vtf" /></span>
+				<span class="hm-host-text">
+					<span class="hm-host-title">{{ 'HM_ModeOnMap' | translate:{mode: lastGameTitle, map: lastGame.map} }}</span>
+					<span class="hm-meta">
+						{{ lastGameType | translate }},
+						<span ng-if="!lastGame.nummodifiers">{{ 'HM_NoModifiers' | translate }}</span>
+						<span ng-if="lastGame.nummodifiers">{{ lastGame.nummodifiers }} {{ 'HM_Modifiers' | translate }}</span>
+					</span>
+				</span>
+			</div>
+			<a ng-href="{{ hostAgainUrl }}" class="lb-btn hm-host-btn"><wars-icon name="refresh"></wars-icon>{{ 'HM_CreateWithTheseSettings' | translate }}</a>
+		</section>
+	</div>
+</div>

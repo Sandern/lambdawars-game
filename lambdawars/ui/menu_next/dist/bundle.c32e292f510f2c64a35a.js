@@ -60,19 +60,25 @@
 /******/ 	__webpack_require__.p = "";
 /******/
 /******/ 	// Load entry module and return exports
-/******/ 	return __webpack_require__(__webpack_require__.s = 4);
+/******/ 	return __webpack_require__(__webpack_require__.s = 5);
 /******/ })
 /************************************************************************/
 /******/ ([
 /* 0 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(8);
+__webpack_require__(9);
 module.exports = angular;
 
 
 /***/ }),
 /* 1 */
+/***/ (function(module, exports) {
+
+module.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA1CAYAAAAd84i6AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyBpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBXaW5kb3dzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkJGNEMwQ0YxMjlCRjExRTRCQkM1RDFEMzAzMkU3MUIwIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkJGNEMwQ0YyMjlCRjExRTRCQkM1RDFEMzAzMkU3MUIwIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6QkY0QzBDRUYyOUJGMTFFNEJCQzVEMUQzMDMyRTcxQjAiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6QkY0QzBDRjAyOUJGMTFFNEJCQzVEMUQzMDMyRTcxQjAiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6tQIHqAAAZcklEQVR42sxaZ5Rd1XXe59zy2vSmaeqoUSQhBAgDAoluxwZMXHGybAdcYi/shdsKyY84zkpWYpPYsWMgxnYWDqJGgCEYJJqQQEJ9hCSkmZE0o5k35b2Z19tt5+Q7974xkhCIItbyhas38+aWXb/97X0Oa2lpofd9SEklF2dZErkaUThM7XWR5q4Gc05bTMyq1UvdtSG3s72WzxJCOomSdnSyosUnCzRc8ELjyZw7nCria8utkOcRMZzC8T91g1HI4GRwRhwnw+sYY/RBD/293qBe6UlBqRKUtDSKhPSmFV3a5RfMNVeeO9tcfkYHm9/RaLXWRmyKRSG45hHXXFKyelyQJQQVCxoVy4LSRS2XyBvjYykZH8/xkYm8MTSWEfHhCWdgMFGOJ/OV4YwrJmAF4b+Y452ahAGITJywB2n4/r0YhL0XDzOSlCwJIlunM+r1VTcu0b549TL20XOmi5bWepcqnk1FR5CDK0suI8F4oCjkFPjUNHVK0kgQ9wTVmkQhSKwJjdR/lbJGHgtRmRk0khE0nPQSI0lvLJ6U8bGMHBlNiaFEkYYnyzScsWmk4MoxvG4C9sAb8D+eqxmSakxGpsb9b96XwjAg2RAwk2fUYBjnfG2Z9qOvf5JfP2OmS7mCQ5miINvCNVCSQSkORbgBD+jkhyT8QwgKPwVkIBc5DqMKooThZyYDYxIPDBKKENXGuB/SHNdpOCUsVrQ4pXNEaciRLZFI5imZKPKxRB7GyNHwYFq+3p8UuwYzYhtJ16qplxSFADCHfNcKqyBRymZznC7rjtz2k0/Lny2/FIq6gsaOelTOw2MhRuEanFCUXOiFNCwXCfcQFUpB3mjS15dCuMaEUWJhomgU3+N3XE7ZMuxgB9d5tvSfw3ADXkO6zigKIwjkta4FoVwXwrXKdip6IKXnMXIMjcZLjPYPsDce2UqPPLrL/Q8K2ZNt9ZwLoUz7LhQWeGmqyOgzCyL/8tuvyu+H5zo0OARvxz3Sooxq6gEuSs8C0fgY0dCIpGyGKF8MlCg7VcNVQ1uZWuVgDDe14d6uRqJuiNBUi2sQFUVc71hBRPBqSkIP0hEGthukhsT9HFbUYSxPCwymIkoZRcnT2qzuMmntS8bAV35p3zpZsZ5ra2JcSCZOqXCq5NGsSHTFpju0zR0rStS3DR6vCIo0cQrj5bkE0dEjkuJxogQUTVuMMhAs7zKJy4qukkf6CutIVwPeCYcAPiqMK17wWQ/B5zUxWtpFNLcdwsPzeXjbw81IRT8qVLgrl0qcgvsB4GOCVzWmqGKM+oEhEiIw5Ox5nHZsCtPV/+h8LC2sp1trOT8lSgvk5bRasUgzTLITjBobXHJQgkrAzl29kgaOwLPIqeEKo1GLjoxZ1Juy6HDelXEAShoBUlaPgbd0nKEQp/qoztpqDJrRaLIFLSFaIHSp789K2pciWnCU0fkzofgMGBYeK9t+MfCxQYcXNUjseoH3XRnknB8JMtCc6UEqVOCIXQmXzrugQr/8cvjhz/7CO68UcQ/q76YOGVFiB/Y5FB40qKkFysUFvXFA0lCaUX+JFQ+V6LWBAm1J2/J1WHk4pFEeZaMMb9oscIaPVfiHVVClgK7aSAmZwFhLTGeLumJ85aIGWr2oQXRmkZRPHiBalmO07EyEKMKzZFexRNVRBXiiGua8miayqnAVYB3ks65CHjcc7vfo+ovd2BXP6d9+vt/9xikVVuByICU2vHyIyrWOHUkDKdULBkpc7kyz9b15uQ6gtrvWoInmEAGmWBa3lavyiTdFqSIg/jUDvIG/5LgjZN8baXr2QIYtONjIb7pmOt18VoeoGcihBO5gtAJKd8PjZZhNVQKfn7Cg/koWeFsprk51qL/7EaCMg9AupyWFmxxafbZ+2fMHtFlaVEHlOxwhIGS6LNK9WXZESL48XpTGvjzfuzFJvx4qigdqDbmn1mCDGmfDEGWiqqx7nKInyZTgGlbRGCsixC2TyySU3LgtybbqmtZ5USfNFHjEwWHkIy7umAaFcZfwgrxmf/RmoLxvALzRcYOf/Zf45Y8oEpY0luHm4z30/CkVVlJHdQpPVryDvQX2arzCXjlSEE8CNXfUm2yIMzaESzJVJd/v4YIlVWoM5qIqHO0Zlc/35TW5cjpb0VUnaD8AEVlFzS3VvJWBon5JEm8qq7xrVD2tvCyquV4Pi41OcP2xHnpW080Q4B7M5wRadixNQ+q5YETADQkPyiMRjY0DgVCEaPIDKnqicT2TMztiysrApNiwNaGNXTydXXtGs2T9eFsMMqmiMuVVpeBU3qqbpzyr/k5Vw3ioY40ogb2D3Fm7jx7XJRKhUiGtaFe8YxPNT5SwRq0xzf8F99oIW5WXBfoQjwBsWamtXoZGc+49t7+oZ/59tXbv/GmucQAIjmJBzR1Qyg5EtaueZlXUrgK3X+6oWs2oQrTtiDzquHJUv+WqxX9/00Xtn9s7MjlWLFYKhbKTTqbLiXSymOtLWof2TZTWhDWYhTH5TuTEUTGETx0Jxjn/wJ0NSILVViuNRNb53R0vm9F7rjXu6gb4vDHAaRlC1IhBQVd5kHz2pbyrQjhmBt+VnMB6pgnwm2S0ZYj2g7Qn9SXTG664+ILI/I+k6+ZTxfT5HZOAZlZLmzYW6fo18fGsZa9rCOtv6xNF/yxWAwZkkoNwoTLgVDE5PYDklgibihL5HpV2WuuJjaacu3+02Zz741Xad8OmR0PDnBYvUN1XAErKs4q3mwq8qkBFVfCqxzWvjzNCJdhnmlTSrUQiInbmaCCZI9eyQetc0kGGmzs1WtwVoRWdkVuf7rU2sLD/XO9EoTLonpZ2hK/6ygXmP4HbFdJWKDdRKI+NTNgTuSzlB3LsjUPZyhNRXRURJt9N+ykRKROq/fQUq4CRDEHb+qzv3dVgnPXN88R1feNErTibkM8lL6hxqj6req1opw9kMuDw9fi5J84KqbLc1xglS6/R2LzRURfK6gSGjeLo4oWcskMWNdR4dPms0NV/GNCX2kLsNDj3ju//4V1PpyVt/AufX5xdrjem0TSAO0bwFOR/RJf09EZOn39I/0iuYm2uC5+a53iQIVXmdMGM8MenR2jxaE6O5CxvcqLMJv+vT3v8iplyZWedGxsY51QXDgqcwYIaLb1q0uI7xe9teDqPZmJLnEBl5CFgUFl/dPdQZcteUZdBkTuzLUafXBAGfXN8LphHaC5rC9XNaQ5deXiivL05+laAIZ8zypocSC63NUpPumTZts9np3VwWj7bpdXz677++zf4diEqHueaeCfIShUYfXxJ9JYfLHd+NaMdl9ZoyBANnufIXzczOi65C+TNVJCbKaB2EzDJDhBbzQdUeqmhiYKUEJ7Xhy5vb1ru47oEcWVlvile/M5TQ4WnHjuS2/Rgfy4+DkuZELYCZ4iIpDnNHi2fZlyDKG9kJ5uQqPwxiKUnPZpEF2WVmR8halqTGES5q1i06gz+0Zr6hsWuJ7mUbx/VBbSFdTVm7IvneL8yZZl4SNUaD8XCoVa9TJ9YYDfE8zyzZVjL1MK7E3nIiPbTBdXh6kSHJlFDLJxlfF+HZ/aC+x0t0esxQ2E12RwdzUOjjva1ihb6656U+/1dabeiRWBRoJuD5AiFbFo5nV8Uiernl5RpTzhMvLhoaXUPvsLop08T/XYjXjAOOgfPuxQ07WfFcs3TzPKlJU+T75S7FQh6+Vx2U1edR4UKJy2Dz0MuTR4WNH4UF4BfJ0oivXWMDqHpoDiUmUxCBtVzQ2HTCXpxFdIgS36jsSvNhlyH9oPbW8o9HIRC1uhsssGkw2R5a3eM2y+jBlEYQKEqiyXRcXRKfVGrcXWxLI8p1MEPNbqnvXjU+/n9R4x7/ucQf/RAThut4KUpCBNS96NhXdDo0Fl1pdWuzWJc8ZeT5a7yvNBo9ULtLyOmoFoYzEGnpkZAY3jWQz1E/7WF0VCeOQM5ei2N0LccgBuMZLgBUKl6rJqGEIwRiUoq4Bl70rQXfxxWtX2qLrtBaWZFNVbaNWY9NZqHhwCoDtoSxcIawg6d36Ffi8u7EJL6sWxMdW7JQuX3wxX7jjK5tw1a7D8rEDyjxjde0N6FAF6rZ7LLwfvOsT15UoVzyMkZndrsZZ3yinTaI4QguZAqhDB/bYSL3+zXxv5hO9+xfkjcPVmRL48UeHGaUkr1vzwYAEiUQAM1WkLhGPDmUIFTb4b2GIYKdD+kiR/70powp75Ja932Ebes+QNCD2CgLG/Rii5a2FavX4o8k8enMHMjgO86g+Uboix5OC3X7JlgAyUIWigH5dh2GJ3XLmvnNPIrc5YUJwtnF/l33SL+uTbU2QwIq2cBC5CjJfTaL4ywnsGC/Ju0ED8Ic7E+Z7PNIxXW217L/J6rCBOakUBh5Q41agrDyDsSrDBRpD3g6NYUBT5O4TA6o0rZPfha3NkgVE8J2RyETQhSL2l1aFGLdo1l+VWAnxiRisIi/Fy76B3ZPs6ea41wAKykGlxZgvDtIY/Ob6erpcebArHePGwVi2iiL5nObh4fdylUCcCIw+uvJRn1ZOSGUEjsjnDZg+5tUNriaNKm/bEaaIEnlaojHlMPemU8CqnEafMo7UOd60c5Kv1xIPkWW+ObXePOMwNZWBjYDrINIzJqMhy6oJNdxXRtPloa/WReypQ9MmvN+k/M5VfMigmfOKghXq6kwFbSZZ3iQjPCz6+4dBz45YANizv4xZ26PHMkLqndCNiSGuW8kmITuH9jjUEJpBCaF6aIAmVtGtVD3GcYJTeYnSk6WcCpcnvfBPJ3Qu7W/HLkt6wnU1g1/Iz6J531PQlZMdTIRAR5WIK1z20TbbOb+GqEpXcywmA5On36LOOeG2dasy14lYtgLiX95p3R8iapLWxiVxesN7sUNYeSLqfV09kXwiimYTegiTFUiSw4+ZZJ2gLQ6Yey+eOjgucV/Kn8styAZPiTkSrp2DHO3Hhe7qox/dy13lbhCMK6VPL2bx8TG31ABaGs2MznqLNqXDqnjV3rOVxlj3bs3DpVlHRGZ+jaL8+zP0OodS7yNoR7GvC3qFIc9bkFALi8WV4DlOmeAr8inh+N8shF3fxTZbQ+LWjWXSRNHcJ1TxEcOEWbYiG/QyudUP4rps78Cag/4RSBsrw68didpIOeLfcb2pvePanCQVgL2jnuPXu0oJEaGPqNNEpwFKm6ZBqtjET4uZYn+ZSb8ugsjUjY+NrZ8r4zTMtnRhLWNhSJKQf1tYBTw8+XNNGCWJRdUnJVYwotoMaKLn79jEbRnLUCdAVbpTLM+Vyc+qyS2B7RqUgn8HhVIHh1gKfYlWJaKu7CMMVRsKtdE7SD6TKBK0unUFjNjBkdSnnrdiVJjcQRlggvCOMiLJc0eeF5zewqlBE51RqWQSmvm83u+sQMp7UAipZIS5/tHMpJeiUTpITqPMA66Zw6QWc3smvKNtPVCEfh1+VztL+wwQ4M1S+g7jJwxKESwnmMXoXQIxA6fyK7C3GhHOw3+GpKqUIajJZ0KL0rycThrNxWa/rerZxS4YihwMZ7fWeCNjmqXfECUJAgAs0Qc1k7XYdw71ZT4kkATmeTcekXF4i/MhHGyQnpvzQD4NgCv2yAqOnqbDkHdzSCrq7upCsRi/OyALnuNr1zfqu8JpEVpNhT3lXvJ9qaZHZ/Sm6qD/mhXD5hRKBWHuoVoPqDALe6auEEnemr43TQdeReMwhneUqFg0AV9HpSPjNe0QJiXs0TAz5f1iKXttTwCzNlBDvqwefm0ZqlDeDOULYMV6pp9wSEfiGhpRI5KueApIqbq1BV6HFJh5zWUcdXucjRS2eym5tCrmZb3J9HTS2dvDJKuxAWew3OCscK7ccVDNccZt0lkBtLpY3rT22gsKRhdGs9adqucTkGPd4yneFvO56FtftSYt2eFFO+9UFLWVF5efsoJXMVL+U6nC6brt35pTOp2wJoTaI+hNDsS+Th9jx3nz1Id5Zd3qeG06DGFIUREkiLzoigc1vlKogaWjpNfNZFnaqDEgplG0AYDmTQ0o3TK6YpJ6Ff/ngKGizWTY/I+el8sCwDJupPP9RKyJ4ciaGC3FpzknB+R4UVWufLomfbONusVgXtgkJDSS9Ocnq4j+61yt7LbQ3mym8vZ7eH4JPRnEtmlPkdzjAe+3AvfwS89IlEha8rouykHenPli1/3VvQvFp59tzZ2nfPa3OWCUtSM0JdjWPaYhLhzEuJrNyIHCxV59t/PNQCfEuEzVlYR2epNeoQLKBy35CBNtvTbL9ryz2IjOLJRsVv35H7MymP9qb0Z9Ld2spuMPRh1IA1h/nLlZL9COmGeesyfu/SVo8OHvH84URYrfkgMh7Yx/sPJ7z7Y/WU6c/K+wbz2tebTS9W8QK+kYeXz22mGUlBn39wN4+nCzwKvm2qBf+wyQobRuVDIUMcOrH2+vUXHl3UyS/rikj9JcCZocZLqvYC6I4gjHqytFnX5PjJwvmUOwAUgR/MynUDFv/h/HZprN2npd8Y835Fku26Yq7x4y+cLeeNJTyqoC5E0H8Z8O66Mc37fa+4OxaWR6I6SyVLXrw3baw/r43doGifCr8CYvzsOmE+G/fYvTu021GwI/AF+nVAtiaL0ZDobwhTFs4rvnXkoNGl7XSTC/hQq5pzVbrgmXXQpCfDrMG83NxonDycT6mw4taTBbFzpML795SMRY/2sl+gZ3uyrTl60bdWsO9KQPdYWqDv5GQCmOLI6fv200PSE5tiEZZEBpQ1IF1vmh6ftPQbdMBoGHwR4OwvbF/Y7C2kC+Q/6GgTEOVuDO97bYzddzAldnrSX889rvaqKce0Bj7n2m66dn8GHZ1QjIz5/LmEiHwtDaBz5H7NYIX3tcdDtX+cOXJHIvbEtgRa0XzhN6gvzq3naXfPj1k0MCx8iQxAp1qsvm8vP3A06a1pqaMElFVDen9bw0BePH0gxccamqhdrf8q1J9A/ZzGJLuh2VugkDeCdjTLdNowQg+hNy4TsbdOR8HWPnUO+9vOmKe9NEzUAfnUDoxaAF0/wnlnmjaGDX+U8/4UVkdTlBlb4va/QQi12jd82RzzR1d1WIuH4x66IIUTjCIqlEe584d+cVdNVA7ghePV9SOUGg7PuMm9E+YTC+v4V8sAqDpwLEsNz/GpVviUwhrSpydPJRgnjnauFbcmj6WuCfToM9uMs25ZRF/eNC78+hYFXqiZRDPuRSuYmCjKV5tDbwW6d4XSb1Zk7qESJ0uWM3xmd/SSby52/45ytv/IKFfWFTRY8UP5fsD45qjBEsfyXklBbwrwemwYjWsFdlDDtRhOUzUOaniPTwHTHyzJYduRSZ2/Oc5VyirqquZN/7xSf8DjLh2AKToQ/korBVaTYLlb0+wVvF8BXe4DbVsK1tQB/UaILurUv5cp2HS4aPrrs2q3SB2K3/2H2PbRjPtAaw0lp0L5ePBjlCh6L/Zljd0tzfrSPueP09RgS4O/IMRoqEi7OIn4FP/151wAxHKe0x0fi/78srn2Ob9+VSAVgr0ejv9sST0I9b6MfLnO9JuM4gfetiSDJRRdY2xxyZGzuM7mKbKjBbgmspZ81WCiB2x+6MSuZupw0GxEDO1iIPdVZSEb/OmQWiFX1Bk/o5XIlx2pvLQdXhrB954aL2XTRF9aVf+tn/+Z99Nfv1CgUgrEBUZWoawiJFbD6N4Bbdf6w95trVF5EE9MfuCNaQq8PE9ICNojJDuMTmibPxcInOyim3ERhsiy41ux46abGtOLjrslXaF9nLNGRd6miHE1fu2IRjaek1OvUzzbKnC6ZVXt7T/7c3HnwxuKlIUq3SA3VnWPWixC9EYZTcao/F94Ogllc6dvJx5jHoRWUaYemj9uTX+KAr9zatghhEBIoyydQBenLvHXw6QQqZT09zP98Mbwz75xmbjtwY0lOnxI0pxaHqCR8i40ziNVHutl6/Nld0NrlGXlMY3+6dp6KOk9Loid5H7vLb2tP7UQlMsH7eLFC83V31ml37m4w1n6u/UWZcYkddcEyirLmoiJUC2jBwa1wz0gQk0RGpf0Vuw4LXstT9fB/LwWPpkgm1MIbP+qJfqV15xB37h4urghkyvSmmfA4ABmXcqzMhhEKGUjtURPjmhjT/WLf60x5QEE3pgMMOxPU2G1jJkuC7KFQUs6tbOXdbGPXzhLu2lhk3teCSXv5Z2CrKLa5ghEA5OqVLshFcY6QGptXBtc2yd+EtXFVpTBOLye/9B2054OzypACofC4Z9cGVo7u6ZyXQm/F7IevdivZpJo7kFV1aYzu7plUaBDAremPL7/7yNsx6Yh7y6A1E6UuyEom/pQtw9/0ANgj9qq0/dXG/dePbNw3dptHlrPYF90lAWbU6e2AKlRrZptN8eI9luaWNtPj/VPijX1IdkHAB3Go9If+n7pD3qgjlNXk951frtz84Y+paxGtUrJ6l5MtSFFCRVB+Nai7CgWtX6c7XthWD5atsVLLVFSM664PAXB+NMJ6WCLUXRkUoUvcpKRP0iX/twXREILOHIKXdUrGXZkc0KuH8mK9TFTHmqLsATSWVFX533jx6n2aZ3uQ82t8rbMDWe1GV0xtnRaRJCEa9XgzggxGvW42Jjmrz89yta+NiZ+a7ny+cYwHUbID8GrE3SKen9ad8SfrkNIoacrvKm9Rv/KinZx46wYzU9blN+dljuO5Ghrtix3hzQ5gtYyAxEnq2RHnI53/78AAwCgXP7HixR1OgAAAABJRU5ErkJggg=="
+
+/***/ }),
+/* 2 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(global, module) {var __WEBPACK_AMD_DEFINE_RESULT__;/**
@@ -17238,33 +17244,33 @@ module.exports = angular;
   }
 }.call(this));
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(6), __webpack_require__(7)(module)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(7), __webpack_require__(8)(module)))
 
 /***/ }),
-/* 2 */
+/* 3 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "412facfa3593aba07db22899faf6c876.jpg";
 
 /***/ }),
-/* 3 */
+/* 4 */
 /***/ (function(module, exports) {
 
 module.exports = "<div>{{ ngDialogData.dialog_message }}</div>\r\n<div class=\"ngdialog-buttons\">\r\n\t<a href class=\"btn ngdialog-button\" ng-click=\"closeThisDialog()\">{{ 'Dialog_Confirm' | translate }}</a>\r\n</div>";
 
 /***/ }),
-/* 4 */
+/* 5 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
 // EXTERNAL MODULE: ./node_modules/jQuery/dist/jquery.js
-var jquery = __webpack_require__(5);
+var jquery = __webpack_require__(6);
 var jquery_default = /*#__PURE__*/__webpack_require__.n(jquery);
 
 // EXTERNAL MODULE: ./node_modules/lodash/lodash.js
-var lodash = __webpack_require__(1);
+var lodash = __webpack_require__(2);
 var lodash_default = /*#__PURE__*/__webpack_require__.n(lodash);
 
 // CONCATENATED MODULE: ./app/js/app-pre-angular-logic.js
@@ -17281,35 +17287,35 @@ window.jQuery = jquery_default.a;
 window.ngJq = 'jQuery';
 window._ = lodash_default.a;
 // EXTERNAL MODULE: ./node_modules/angular/index.js
-var angular = __webpack_require__(0);
-var angular_default = /*#__PURE__*/__webpack_require__.n(angular);
+var node_modules_angular = __webpack_require__(0);
+var angular_default = /*#__PURE__*/__webpack_require__.n(node_modules_angular);
 
 // EXTERNAL MODULE: ./node_modules/angular-sanitize/index.js
-var angular_sanitize = __webpack_require__(9);
+var angular_sanitize = __webpack_require__(10);
 var angular_sanitize_default = /*#__PURE__*/__webpack_require__.n(angular_sanitize);
 
 // EXTERNAL MODULE: ./node_modules/angular-animate/index.js
-var angular_animate = __webpack_require__(11);
+var angular_animate = __webpack_require__(12);
 var angular_animate_default = /*#__PURE__*/__webpack_require__.n(angular_animate);
 
 // EXTERNAL MODULE: ./node_modules/angular-route/index.js
-var angular_route = __webpack_require__(13);
+var angular_route = __webpack_require__(14);
 var angular_route_default = /*#__PURE__*/__webpack_require__.n(angular_route);
 
 // EXTERNAL MODULE: ./node_modules/angular-translate/dist/angular-translate.js
-var angular_translate = __webpack_require__(15);
+var angular_translate = __webpack_require__(16);
 var angular_translate_default = /*#__PURE__*/__webpack_require__.n(angular_translate);
 
 // EXTERNAL MODULE: ./node_modules/ng-dialog/js/ngDialog.js
-var ngDialog = __webpack_require__(16);
+var ngDialog = __webpack_require__(17);
 var ngDialog_default = /*#__PURE__*/__webpack_require__.n(ngDialog);
 
 // EXTERNAL MODULE: ./node_modules/restangular/dist/restangular.js
-var restangular = __webpack_require__(17);
+var restangular = __webpack_require__(18);
 var restangular_default = /*#__PURE__*/__webpack_require__.n(restangular);
 
 // EXTERNAL MODULE: ./node_modules/angular-chart.js/dist/angular-chart.js
-var angular_chart = __webpack_require__(18);
+var angular_chart = __webpack_require__(19);
 var angular_chart_default = /*#__PURE__*/__webpack_require__.n(angular_chart);
 
 // CONCATENATED MODULE: ./app/js/chat/module.js
@@ -17327,7 +17333,7 @@ var angular_chart_default = /*#__PURE__*/__webpack_require__.n(angular_chart);
 function chatLines(){
     return {
         restrict: 'E',
-        template: __webpack_require__(21)
+        template: __webpack_require__(22)
     };
 }
 chat_module.directive('chatLines', chatLines);
@@ -17596,8 +17602,136 @@ function gameService() {
 }
 
 core_module.factory('gameservice', gameService);
+// CONCATENATED MODULE: ./app/js/core/icon.directive.js
+
+
+
+
+// Line icons drawn on a 24x24 grid, coloured with the text color (currentColor).
+// Usage: <wars-icon name="globe"></wars-icon>
+var ICONS = {
+    'globe': '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/>',
+    'lock': '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+    'leave': '<path d="M10 4H5v16h5"/><path d="M14 8l4 4-4 4"/><path d="M18 12H9"/>',
+    'invite': '<circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M19 8v6M16 11h6"/>',
+    'eye': '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    'check': '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    'arrow-right': '<path d="M5 12h14"/><path d="M13 6l6 6-6 6"/>',
+    'external': '<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v6H4V6h6"/>',
+    'chevron-down': '<path d="M6 9l6 6 6-6"/>',
+    'chevron-left': '<path d="M15 6l-6 6 6 6"/>',
+    'close': '<path d="M6 6l12 12M18 6L6 18"/>',
+    'power': '<path d="M12 3v9"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/>',
+    'chat': '<path d="M4 5h16v11H9l-5 4z"/>',
+    'discord': '<path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h.01M15 10h.01"/>',
+    'users': '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.3c1.9.8 3 2.9 3 5.7"/>',
+    'search': '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+    'plus': '<path d="M12 5v14M5 12h14"/>',
+    'refresh': '<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/>',
+    'arrow-left': '<path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/>',
+    'chevron-right': '<path d="M9 6l6 6-6 6"/>',
+    'image': '<rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 16l-5-5-8 8"/>',
+    'tutorial': '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/>',
+    'monitor': '<rect x="3" y="5" width="18" height="12"/><path d="M8 21h8M12 17v4"/>',
+    'brightness': '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/>',
+    'sound': '<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/>',
+    'mouse': '<rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 7v4"/>',
+    'keyboard': '<rect x="3" y="6" width="18" height="12" rx="1"/><path d="M7 10h.01M11 10h.01M15 10h.01M8 14h8"/>',
+    'play': '<path d="M7 4.5v15l12-7.5z" fill="currentColor"/>',
+    'save': '<path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4"/><path d="M8 20v-6h8v6"/>',
+    'folder': '<path d="M3 7h7l2 2h9v10H3z"/><path d="M12 12v5"/><path d="M9.5 14.5L12 17l2.5-2.5"/>',
+    'settings': '<circle cx="12" cy="12" r="3"/><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-1.7-1L15 3.5h-4l-.3 2.5a7.5 7.5 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.5 7.5 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 1.7 1l.3 2.5h4l.3-2.5a7.5 7.5 0 0 0 1.7-1l2.4 1 2-3.4z"/>',
+    'flag': '<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>',
+    'info': '<circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.5v.01"/>',
+    'wrench': '<path d="M15 4a5 5 0 0 0-4.6 6.9L4 17.3V20h2.7l6.4-6.4A5 5 0 0 0 20 9l-3 1-2-2 1-3z"/>',
+    'warning': '<path d="M12 3L2 21h20z"/><path d="M12 10v5M12 18v.01"/>',
+    'error': '<circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.01"/>',
+    'upload': '<path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 16v4h16v-4"/>',
+    'download': '<path d="M12 4v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/>',
+    'clock': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2.5"/>',
+    'block': '<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>',
+    'spinner': '<path d="M21 12a9 9 0 1 1-9-9"/>',
+    'edit': '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',
+    'map': '<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/>',
+};
+
+/*@ngInject*/
+function warsIcon() {
+    return {
+        restrict: 'E',
+        template: function(element, attrs) {
+            return iconSvg(attrs.name);
+        },
+        link: function(scope, element, attrs) {
+            // Names from an expression, like name="{{ category.icon }}"
+            attrs.$observe('name', function(name) {
+                if( name && element.children().attr('class') !== 'icon icon-' + name ) {
+                    element.html(iconSvg(name));
+                }
+            });
+        },
+    };
+}
+
+function iconSvg(name) {
+    return '<svg class="icon icon-' + name + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+        'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        (ICONS[name] || '') + '</svg>';
+}
+core_module.directive('warsIcon', warsIcon);
+
+// CONCATENATED MODULE: ./app/js/core/recent.service.js
+
+
+
+
+// The last mission and the last hosted game, shown on the home page. Kept in the browser
+// storage of the menu, which persists between sessions (CEF cache folder).
+var STORAGE_KEY = 'lambdawars.recent';
+
+/*@ngInject*/
+function recentService() {
+    function load() {
+        try {
+            return JSON.parse(window.localStorage.getItem(STORAGE_KEY)) || {};
+        } catch( e ) {
+            return {};
+        }
+    }
+
+    function save(data) {
+        try {
+            window.localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+        } catch( e ) {
+            // Not remembered, the home page just doesn't show it
+        }
+    }
+
+    return {
+        lastMission: function() {
+            return load().mission || null;
+        },
+        setLastMission: function(mapname, difficulty) {
+            var data = load();
+            data.mission = {mapname: mapname, difficulty: difficulty, time: Date.now()};
+            save(data);
+        },
+        lastGame: function() {
+            return load().game || null;
+        },
+        setLastGame: function(game) {
+            var data = load();
+            data.game = game;
+            data.game.time = Date.now();
+            save(data);
+        },
+    };
+}
+
+core_module.factory('recent', recentService);
+
 // EXTERNAL MODULE: ./node_modules/tether/dist/js/tether.js
-var js_tether = __webpack_require__(23);
+var js_tether = __webpack_require__(24);
 var tether_default = /*#__PURE__*/__webpack_require__.n(js_tether);
 
 // CONCATENATED MODULE: ./app/js/core/tooltip.directive.js
@@ -17668,13 +17802,21 @@ function tooltip() {
         function detachTether() {
           if (tether) {
             tether.destroy();
+            tether = null;
           }
         }
+
+        // Opening twice (mouseenter without mouseleave, like after closing a select) would leave a tooltip behind
+        var isOpen = false;
 
         /**
          * Open the tooltip
          */
         function open() {
+          if (isOpen) {
+            return;
+          }
+          isOpen = true;
           $animate.enter(elem, null, target);
           attachTether();
         }
@@ -17683,6 +17825,10 @@ function tooltip() {
          * Close the tooltip
          */
         function close() {
+          if (!isOpen) {
+            return;
+          }
+          isOpen = false;
           $animate.leave(elem);
           detachTether();
         }
@@ -17724,13 +17870,14 @@ function tooltipDirective() {
             }, options, { tether: scope.tether }));
 
             /**
-             * Toggle the tooltip.
+             * Toggle the tooltip. $animate only adds and removes the element in a digest, so the
+             * mouse events start one.
              */
             elem.bind("mouseenter", function(){
-                tooltip.open();
+                scope.$evalAsync(tooltip.open);
             });
             elem.bind("mouseleave", function(){
-                tooltip.close();
+                scope.$evalAsync(tooltip.close);
             });
           }
         };
@@ -17758,45 +17905,129 @@ core_module.run(runTooltip);
 
 
 
+
+
 // CONCATENATED MODULE: ./app/js/menu/module.js
 
 
 /* harmony default export */ var menu_module = (angular_default.a.module('app.menu', []));
+// CONCATENATED MODULE: ./app/js/menu/chat-drawer.service.js
+
+
+
+
+
+// Pages without a chat of their own open the global chat in a drawer, from the top bar
+var DRAWER_PAGES = ['/', '/OnlineGames', '/Singleplayer', '/Missions', '/Settings'];
+
+/*@ngInject*/
+function chatDrawerService($rootScope, $location, $window) {
+    var drawer = {
+        open: false,
+    };
+
+    drawer.available = function() {
+        return DRAWER_PAGES.indexOf($location.path()) !== -1;
+    };
+
+    drawer.toggle = function() {
+        drawer.open = !drawer.open;
+    };
+
+    drawer.close = function() {
+        drawer.open = false;
+    };
+
+    function closeIfUnavailable() {
+        if( !drawer.available() ) {
+            drawer.close();
+        }
+    }
+    $rootScope.$on('$routeChangeSuccess', closeIfUnavailable);
+    angular_default.a.element($window).on('resize', function() {
+        $rootScope.$applyAsync(closeIfUnavailable);
+    });
+
+    return drawer;
+}
+menu_module.factory('chatdrawer', chatDrawerService);
+
+class ChatDrawerController {
+    /*@ngInject*/
+    constructor($scope, chatdrawer) {
+        $scope.drawer = chatdrawer;
+    }
+}
+menu_module.controller('ChatDrawerController', ChatDrawerController);
+
+// CONCATENATED MODULE: ./app/js/core/format.js
+
+
+// "2vs2" is shown as "2v2", free for all stays "FFA"
+function teamSetupLabel(teamsetup) {
+    if( !teamsetup ) {
+        return '';
+    }
+    return teamsetup === 'FFA' ? teamsetup : teamsetup.replace(/vs/g, 'v');
+}
+
 // CONCATENATED MODULE: ./app/js/menu/gamelobby-list.service.js
+
 
 
 
 
 /*@ngInject*/
 function gamelobbylistService($rootScope, $timeout) {
-    var updateInterval = 1000;
+    var defaultUpdateInterval = 1000;
     var gamelobbyListService = {};
     gamelobbyListService.lobbies = [];
     gamelobbyListService.isUpdating = false;
-    
-    gamelobbyListService.startUpdating = function(fncallback) {
+    gamelobbyListService.lastUpdate = null;
+
+    gamelobbyListService.startUpdating = function(fncallback, updateInterval) {
         console.log('Start updating online games list...');
         gamelobbyListService.isUpdating = true;
         gamelobbyListService.fncallback = fncallback;
-        gamelobbyListService.update_lobbies_promise = $timeout(gamelobbyListService.doUpdate, updateInterval);
+        gamelobbyListService.updateInterval = updateInterval || defaultUpdateInterval;
+        gamelobbyListService.update_lobbies_promise = $timeout(gamelobbyListService.doUpdate, 0);
     };
-    
+
     gamelobbyListService.doUpdate = function() {
+        gamelobbyListService.update_lobbies_promise = undefined;
         if( 'gamelobby' in window ) {
             gamelobby.listlobbies(function(lobbies) {
                 if( gamelobbyListService.isUpdating ) {
                     gamelobbyListService.lobbies = lobbies;
+                    gamelobbyListService.lastUpdate = Date.now();
                     gamelobbyListService.fncallback();
-                    gamelobbyListService.update_lobbies_promise = $timeout(gamelobbyListService.doUpdate, updateInterval);
+                    if( !gamelobbyListService.update_lobbies_promise ) {
+                        gamelobbyListService.update_lobbies_promise = $timeout(gamelobbyListService.doUpdate, gamelobbyListService.updateInterval);
+                    }
                 }
             });
         } else {
             // try again later
-            gamelobbyListService.update_lobbies_promise = $timeout(gamelobbyListService.doUpdate, updateInterval);
+            gamelobbyListService.update_lobbies_promise = $timeout(gamelobbyListService.doUpdate, gamelobbyListService.updateInterval);
         }
     };
-    
-    gamelobbyListService.stopUpdating = function() {
+
+    // Updates the list right away, instead of at the next interval
+    gamelobbyListService.refresh = function() {
+        if( !gamelobbyListService.isUpdating ) {
+            return;
+        }
+        if( gamelobbyListService.update_lobbies_promise ) {
+            $timeout.cancel(gamelobbyListService.update_lobbies_promise);
+        }
+        gamelobbyListService.doUpdate();
+    };
+
+    // Pages pass their callback, so a page that is left doesn't stop the updates of the next page
+    gamelobbyListService.stopUpdating = function(fncallback) {
+        if( fncallback && fncallback !== gamelobbyListService.fncallback ) {
+            return;
+        }
         if( gamelobbyListService.isUpdating ) {
             console.log('Stop updating online games list.');
             gamelobbyListService.isUpdating = false;
@@ -17807,20 +18038,157 @@ function gamelobbylistService($rootScope, $timeout) {
             gamelobbyListService.fncallback = undefined;
         }
     };
-    
+
+    // What the lobby lists of the menu show of a lobby
+    gamelobbyListService.describe = function(lobby) {
+        var taken = parseInt(lobby.numtakenslots, 10) || 0;
+        var total = parseInt(lobby.numslots, 10) || 0;
+        var modename = lobby.modename || lobby.mode || '';
+        var isOverrun = lobby.mode === 'overrun';
+        return {
+            steamid: lobby.steamid,
+            name: lobby.name,
+            map: lobby.map,
+            mode: lobby.mode,
+            modename: modename,
+            modeLabel: isOverrun || !lobby.teamsetup ? modename : modename + ' · ' + teamSetupLabel(lobby.teamsetup),
+            isOverrun: isOverrun,
+            taken: taken,
+            total: total,
+            open: Math.max(0, total - taken),
+            isFull: total > 0 && taken >= total,
+            fill: total ? Math.round(100 * taken / total) : 0,
+            overviewsrc: lobby.overviewsrc || '',
+            mapinstalled: lobby.mapinstalled !== false,
+            teams: lobby.teams || [],
+        };
+    };
+
+    // Lobbies that still have room, the fullest first: those start soonest
+    gamelobbyListService.waitingForPlayers = function(lobbies) {
+        return lobbies.filter(function(lobby) { return !lobby.isFull; }).sort(function(a, b) {
+            return (b.fill - a.fill) || (b.taken - a.taken);
+        });
+    };
+
     return gamelobbyListService;
 }
 
 menu_module.factory('gamelobbylist', gamelobbylistService);
+
 // CONCATENATED MODULE: ./app/js/menu/home.controller.js
 
 
 
 
+
+var LOBBY_LIST_INTERVAL = 10000;
+// Lobbies listed under the quick join
+var OTHER_LOBBIES = 4;
+// The tutorial message stays until the game loads it, or this long if it doesn't
+var TUTORIAL_LOADING_MS = 8000;
+var LOBBY_TYPE_LABELS = {
+    'public': 'GL_Public',
+    'friendsonly': 'GL_FriendsOnly',
+    'private': 'GL_Private',
+    'offline': 'GL_OfflineGame',
+};
+
+// "Annihilation 2v2", "Overrun": the mode with the team setup, without a separator
+function modeTitle(modename, mode, teamsetup) {
+    return modename + (teamsetup && mode !== 'overrun' ? ' ' + teamSetupLabel(teamsetup) : '');
+}
+
 class HomeController {
 	/*@ngInject*/
-    constructor($scope) {
-		$scope.pageID = 'content';
+    constructor($scope, $location, $timeout, gamelobbylist, gamelobbymanager, missions, recent) {
+		$scope.pageID = 'page';
+
+        // Lobbies: the fullest open one is the quick join, the next ones are listed below it
+        $scope.loaded = false;
+        $scope.lobbies = [];
+        $scope.best = null;
+        $scope.others = [];
+
+        function describe(lobby) {
+            var item = gamelobbylist.describe(lobby);
+            item.modeTitle = modeTitle(item.modename, item.mode, lobby.teamsetup);
+            item.slots = [];
+            for( var i = 0; i < item.total; i++ ) {
+                item.slots.push(i < item.taken);
+            }
+            return item;
+        }
+
+        function onLobbiesUpdated() {
+            $scope.$applyAsync(function() {
+                $scope.loaded = true;
+                $scope.lobbies = gamelobbylist.lobbies.map(describe);
+                var waiting = gamelobbylist.waitingForPlayers($scope.lobbies);
+                $scope.best = waiting[0] || null;
+                $scope.others = waiting.slice(1, 1 + OTHER_LOBBIES);
+            });
+        }
+        gamelobbylist.startUpdating(onLobbiesUpdated, LOBBY_LIST_INTERVAL);
+        $scope.$on('$destroy', function() {
+            gamelobbylist.stopUpdating(onLobbiesUpdated);
+        });
+
+        $scope.joinlobby = function(steamid) {
+            gamelobbymanager.joinLobby(steamid);
+        };
+
+        // Single player: continue the last played mission, or the first mission with an image
+        var lastMission = recent.lastMission();
+        $scope.lastMission = lastMission;
+        $scope.mission = {};
+        if( lastMission ) {
+            $scope.lastMissionDifficulty = missions.difficultyLabel(lastMission.difficulty);
+        }
+
+        missions.update(function() {
+            $scope.$applyAsync(function() {
+                var list = (missions.missions || []).map(missions.describe);
+                var mission = list.filter(function(m) { return lastMission && m.mapname === lastMission.mapname; })[0] ||
+                    list.filter(function(m) { return m.image; })[0] || list[0];
+                $scope.missionList = list;
+                $scope.mission = mission || {};
+            });
+        });
+
+        // Opens the mission select with this mission selected
+        $scope.openMission = function() {
+            var index = ($scope.missionList || []).indexOf($scope.mission);
+            missions.missions_index = index >= 0 ? index : 0;
+            $location.path('/Missions');
+        };
+
+        $scope.tutorialLoading = false;
+        $scope.playtutorial = function() {
+            if( $scope.tutorialLoading ) {
+                return;
+            }
+            $scope.tutorialLoading = true;
+            gameui.creategametutorial();
+            $timeout(function() { $scope.tutorialLoading = false; }, TUTORIAL_LOADING_MS);
+        };
+
+        // Host again with the settings of the last hosted game
+        var lastGame = recent.lastGame();
+        $scope.lastGame = lastGame;
+        if( lastGame ) {
+            $scope.lastGameTitle = modeTitle(lastGame.modename, lastGame.mode, lastGame.teamsetup);
+            $scope.lastGameType = LOBBY_TYPE_LABELS[lastGame.lobbytype] || 'GL_Public';
+            $scope.hostAgainUrl = '#!/Gamelobby?preset=last' + (lastGame.lobbytype ? '&lobbytype=' + encodeURIComponent(lastGame.lobbytype) : '');
+        }
+
+        // The large map: the lobby to join, or the last game when nobody is waiting
+        $scope.heroMap = function() {
+            if( $scope.best ) {
+                return $scope.best.overviewsrc;
+            }
+            return lastGame ? lastGame.overviewsrc : '';
+        };
     }
 
 }
@@ -17832,11 +18200,17 @@ menu_module.controller('HomeController', HomeController);
 
 
 
+// The menu while playing (Escape). Whether the game is offline or hosted comes from user:ingame, the number of
+// players of a hosted game from menu:host_numplayers (app.controller.js).
 class InGameController {
     /*@ngInject*/
-    constructor($scope, ngDialog) {
-		$scope.pageID = 'content';
-		
+    constructor($scope) {
+        $scope.pageID = 'page';
+        // Lighter background, the game stays visible behind the menu
+        $scope.pageClass = 'page-ingame';
+
+        $scope.confirming = false;
+
         $scope.returntogame = function() {
             gameui.clientcommand('gameui_hide');
         };
@@ -17844,30 +18218,27 @@ class InGameController {
             gameui.servercommand('player_forfeit');
             gameui.clientcommand('gameui_hide'); // go back ingame
         };
-        $scope.disconnect = function() {
-            if ($scope.ishosting && !$scope.isoffline && $scope.host_numplayers > 1) {
-                // confirm leaving
-                ngDialog.open({ 
-                    template: 'confirmDisconnect', 
-                    className: 'ngdialog-theme-wars',
-                    showClose: true 
-                }).closePromise.then(function (data) {
-                    if (data.value) {
-                        gameui.clientcommand('disconnect');
-                    } else {
-                        gameui.clientcommand('gameui_hide'); // go back ingame
-                    }
-                });
-            } else {
-                gameui.servercommand('player_forfeit');
-                gameui.clientcommand('disconnect');
+        // Hosting with other players connected ends the game for them too: confirm first
+        $scope.leave = function() {
+            if( $scope.ishosting && !$scope.isoffline && $scope.host_numplayers > 1 ) {
+                $scope.confirming = true;
+                return;
             }
+            gameui.servercommand('player_forfeit');
+            gameui.clientcommand('disconnect');
+        };
+        $scope.endGame = function() {
+            gameui.clientcommand('disconnect');
+        };
+        $scope.cancelLeave = function() {
+            $scope.confirming = false;
         };
     }
 
 }
 
 menu_module.controller('InGameController', InGameController);
+
 // CONCATENATED MODULE: ./app/js/menu/load-game.controller.js
 
 
@@ -17910,11 +18281,38 @@ menu_module.controller('LoadGameController', LoadGameController);
 
 
 
+var DISCORD_URL = 'https://discord.gg/SdAtwCJhrH';
+
+// Pages belonging to each main menu section, used to highlight the active section
+var SECTION_PAGES = {
+    online: ['/OnlineGames'],
+    offline: ['/Singleplayer', '/Missions', '/LoadGame'],
+    ingame: ['/InGame'],
+    settings: ['/Settings'],
+    workshop: ['/Workshop', '/WorkshopPublish'],
+};
+
 class MainButtonsController {
     /*@ngInject*/
-    constructor($scope) {
+    constructor($scope, $location, gamelobbymanager, chatdrawer) {
+        $scope.chatdrawer = chatdrawer;
+
         $scope.quit = function() {
             gameui.clientcommand('quit');
+        };
+
+        // Opens in the player's own browser
+        $scope.openDiscord = function() {
+            gameui.openurl(DISCORD_URL);
+        };
+
+        $scope.isSection = function(section) {
+            var path = $location.path();
+            // The game lobby belongs to the section it was created from
+            if( path === '/Gamelobby' ) {
+                return section === (gamelobbymanager.isoffline ? 'offline' : 'online');
+            }
+            return SECTION_PAGES[section].indexOf(path) !== -1;
         };
     }
 
@@ -17927,83 +18325,108 @@ menu_module.controller('MainButtonsController', MainButtonsController);
 
 
 
-const unknownMissionImg = __webpack_require__(24);
-const nullMissionImg = __webpack_require__(25);
+var DIFFICULTIES = ['easy', 'normal', 'hard'];
 
 class MissionsController {
     /*@ngInject*/
-    constructor($scope, missions) {
-        $scope.pageID = 'content';
-        
-        $scope.mapname = missions.mapname;
-        $scope.description = missions.description;
-        $scope.selectedDifficulty = "normal";
-        
-        $scope.leftmissionpic = unknownMissionImg;
-        $scope.middlemissionpic = unknownMissionImg;
-        $scope.rightmissionpic = unknownMissionImg;
-        
-        $scope.updateInfo = function() {
-            var preventry = missions.missions[missions.missions_index-1];
-            var nextentry = missions.missions[missions.missions_index+1];
-            var entry = missions.missions[missions.missions_index];
-            if( entry !== undefined ) {
-                $scope.mapname = entry.mapname;
-                $scope.description = entry.description;
-                $scope.middlemissionpic = entry.image || unknownMissionImg;
-            } else {
-                $scope.mapname = 'Unknown';
-                $scope.description = '';
-                $scope.middlemissionpic = unknownMissionImg;
-            }
-            
-            if( preventry !== undefined ) {
-                $scope.leftmissionpic = preventry.image || unknownMissionImg;
-            } else {
-                $scope.leftmissionpic = nullMissionImg;
-            }
-            if( nextentry !== undefined ) {
-                $scope.rightmissionpic = nextentry.image || unknownMissionImg;
-            } else {
-                $scope.rightmissionpic = nullMissionImg;
+    constructor($scope, missions, recent) {
+        $scope.pageID = 'page';
+
+        $scope.loaded = false;
+        $scope.missions = [];
+        $scope.visible = [];
+        $scope.selected = null;
+        $scope.launching = false;
+
+        // Workshop missions come with the Workshop integration, until then all missions are official
+        $scope.filter = 'all';
+        $scope.filters = [
+            {id: 'all', label: 'BR_All'},
+            {id: 'official', label: 'MS_Official'},
+            {id: 'workshop', label: 'MS_Workshop'},
+        ];
+
+        var lastMission = recent.lastMission();
+        $scope.difficulties = DIFFICULTIES.map(function(id) {
+            return {id: id, label: missions.difficultyLabel(id)};
+        });
+        $scope.difficulty = lastMission && DIFFICULTIES.indexOf(lastMission.difficulty) !== -1 ? lastMission.difficulty : 'normal';
+
+        function updateVisible() {
+            $scope.visible = $scope.missions.filter(function(mission) {
+                return $scope.filter === 'all' || (mission.workshop ? 'workshop' : 'official') === $scope.filter;
+            });
+        }
+
+        $scope.setFilter = function(filter) {
+            $scope.filter = filter;
+            updateVisible();
+        };
+
+        $scope.select = function(mission) {
+            $scope.selected = mission;
+            $scope.launching = false;
+            missions.missions_index = $scope.missions.indexOf(mission);
+        };
+
+        // Previous and next go through all missions, also those filtered out
+        $scope.go = function(step) {
+            var count = $scope.missions.length;
+            if( count ) {
+                $scope.select($scope.missions[($scope.missions.indexOf($scope.selected) + step + count) % count]);
             }
         };
-        
-        $scope.next_mission = function() {
-            if( missions.missions_index < missions.missions.length-1 ) {
-                missions.missions_index++;
-                $scope.updateInfo();
-            }
+
+        $scope.position = function() {
+            return ($scope.missions.indexOf($scope.selected) + 1) + ' / ' + $scope.missions.length;
         };
-        $scope.previous_mission = function() {
-            if( missions.missions_index > 0 ) {
-                missions.missions_index--;
-                $scope.updateInfo();
-            }
+
+        $scope.setDifficulty = function(difficulty) {
+            $scope.difficulty = difficulty;
         };
-        
-        $scope.launch_mission = function() {
-            var entry = missions.missions[missions.missions_index];
-            if( entry !== undefined ) {
-                gameui.launchmission(entry.mapname, $scope.selectedDifficulty);
-            } else {
-                console.error('Invalid mission selected!');
-            }
+
+        $scope.difficultyLabel = function() {
+            return missions.difficultyLabel($scope.difficulty);
         };
-        
+
+        $scope.launch = function() {
+            if( !$scope.selected || $scope.launching ) {
+                return;
+            }
+            $scope.launching = true;
+            recent.setLastMission($scope.selected.mapname, $scope.difficulty);
+            gameui.launchmission($scope.selected.mapname, $scope.difficulty);
+        };
+
+        // The mission selected before, else the last played one
         missions.update(function() {
-            $scope.updateInfo();
-            $scope.$digest();
+            $scope.$applyAsync(function() {
+                $scope.loaded = true;
+                $scope.missions = (missions.missions || []).map(missions.describe);
+                updateVisible();
+                var selected = $scope.missions[missions.missions_index];
+                if( !selected && lastMission ) {
+                    selected = $scope.missions.filter(function(mission) { return mission.mapname === lastMission.mapname; })[0];
+                }
+                if( selected || $scope.missions.length ) {
+                    $scope.select(selected || $scope.missions[0]);
+                }
+            });
         });
     }
 
 }
 
 menu_module.controller('MissionsController', MissionsController);
+
 // CONCATENATED MODULE: ./app/js/menu/missions.service.js
 
 
 
+
+// Defaults of GetMissions in mainmenu.py when the map resource doesn't have them
+var DEFAULT_NAME = 'Unknown map';
+var DEFAULT_DESCRIPTION = 'No description';
 
 /*@ngInject*/
 function missionsService() {
@@ -18023,70 +18446,184 @@ function missionsService() {
         });
     };
     
+    // What the menu shows of a mission
+    missionsServiceInstance.describe = function(mission) {
+        return {
+            mapname: mission.mapname,
+            title: mission.name && mission.name !== DEFAULT_NAME ? mission.name : mission.mapname,
+            description: mission.description && mission.description !== DEFAULT_DESCRIPTION ? mission.description : '',
+            image: mission.image || '',
+            workshop: !!mission.workshop,
+        };
+    };
+
+    missionsServiceInstance.difficultyLabel = function(difficulty) {
+        difficulty = difficulty || 'normal';
+        return 'Mission_' + difficulty.charAt(0).toUpperCase() + difficulty.slice(1);
+    };
+    
     return missionsServiceInstance;
 }
 
 menu_module.factory('missions', missionsService);
-// CONCATENATED MODULE: ./app/js/menu/multiplayer.controller.js
-
-
-
-
-class MultiplayerController {
-    /*@ngInject*/
-    constructor($scope) {
-		$scope.pageID = 'content';
-		
-        // TEMPORARY (old gamelobby system)
-        $scope.creategamelobby = function() {
-            gameui.creategamelobby();
-        };
-        $scope.findpublicgame = function() {
-            gameui.findpublicgame();
-        };
-        $scope.openserverbrowser = function() {
-            gameui.clientcommand('openserverbrowser');
-        };
-    }
-
-}
-
-menu_module.controller('MultiplayerController', MultiplayerController);
 // CONCATENATED MODULE: ./app/js/menu/online-games.controller.js
 
 
 
 
+var online_games_controller_LOBBY_LIST_INTERVAL = 15000;
 
-class online_games_controller_OnlineGamesController {
+// Lobbies with room first, the fullest of those first: they start soonest
+var SORTS = {
+    best: function(a, b) {
+        return (a.isFull - b.isFull) || (b.fill - a.fill) || (b.taken - a.taken);
+    },
+    players: function(a, b) {
+        return b.taken - a.taken;
+    },
+    name: function(a, b) {
+        return a.name.localeCompare(b.name) || a.map.localeCompare(b.map);
+    },
+};
+
+class OnlineGamesController {
     /*@ngInject*/
-    constructor($scope, gamelobbylist, gamelobbymanager) {
-		$scope.pageID = 'content';
-		
-        $scope.lobbies = [];
-        
-        gamelobbylist.startUpdating(function() {
-            if( !angular_default.a.equals($scope.lobbies, gamelobbylist.lobbies) ) {
-                $scope.lobbies = gamelobbylist.lobbies;
-                $scope.$digest();
-            }
-        });
-        
-        $scope.$on('$destroy', function iVeBeenDismissed() {
-            gamelobbylist.stopUpdating();
-        });
-        
-        $scope.joinlobby = function(steamid) {
-            gamelobbymanager.joinLobby(steamid);
+    constructor($scope, $interval, gamelobbylist, gamelobbymanager) {
+		$scope.pageID = 'page';
+        // Development builds: the old dedicated server browser (was on the online page)
+        $scope.openserverbrowser = function() {
+            gameui.clientcommand('openserverbrowser');
         };
-        
+
+        $scope.loaded = false;
+        $scope.lobbies = [];
+        $scope.visibleLobbies = [];
+        $scope.modes = [];
+        $scope.selected = null;
+        $scope.filter = {
+            search: '',
+            mode: '',
+            hideFull: false,
+            sort: 'best',
+        };
+        $scope.sorts = [
+            {id: 'best', label: 'BR_SortRecommended'},
+            {id: 'players', label: 'BR_SortPlayers'},
+            {id: 'name', label: 'BR_SortName'},
+        ];
+
+        // Filtering and sorting
+        $scope.updateVisibleLobbies = function() {
+            var search = $scope.filter.search.trim().toLowerCase();
+            $scope.visibleLobbies = $scope.lobbies.filter(function(lobby) {
+                if( $scope.filter.mode && lobby.mode !== $scope.filter.mode ) {
+                    return false;
+                }
+                if( $scope.filter.hideFull && lobby.isFull ) {
+                    return false;
+                }
+                return !search || lobby.name.toLowerCase().indexOf(search) !== -1 || lobby.map.toLowerCase().indexOf(search) !== -1;
+            }).sort(SORTS[$scope.filter.sort]);
+
+            // Keep the selected lobby, also when the list is updated
+            var selectedId = $scope.selected ? $scope.selected.steamid : null;
+            $scope.selected = $scope.visibleLobbies.filter(function(lobby) { return lobby.steamid === selectedId; })[0] ||
+                $scope.visibleLobbies[0] || null;
+        };
+        $scope.$watch('filter', $scope.updateVisibleLobbies, true);
+
+        $scope.setMode = function(mode) {
+            $scope.filter.mode = mode;
+        };
+
+        $scope.toggleHideFull = function() {
+            $scope.filter.hideFull = !$scope.filter.hideFull;
+        };
+
+        $scope.setSort = function(sort) {
+            $scope.filter.sort = sort;
+        };
+
+        $scope.clearFilters = function() {
+            $scope.filter.search = '';
+            $scope.filter.mode = '';
+            $scope.filter.hideFull = false;
+        };
+
+        // Selection, also with the arrow keys
+        $scope.select = function(lobby) {
+            $scope.selected = lobby;
+        };
+
+        $scope.onListKey = function(event) {
+            var list = $scope.visibleLobbies;
+            if( !list.length || (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') ) {
+                return;
+            }
+            event.preventDefault();
+            var index = list.indexOf($scope.selected) + (event.key === 'ArrowDown' ? 1 : -1);
+            $scope.selected = list[Math.max(0, Math.min(list.length - 1, index))];
+        };
+
+        // Updating the list
+        $scope.secondsSinceUpdate = 0;
+        $scope.refreshing = false;
+
+        function onLobbiesUpdated() {
+            $scope.$applyAsync(function() {
+                $scope.loaded = true;
+                $scope.refreshing = false;
+                $scope.secondsSinceUpdate = 0;
+                $scope.lobbies = gamelobbylist.lobbies.map(gamelobbylist.describe);
+                // One dot per slot, filled when taken
+                $scope.lobbies.forEach(function(lobby) {
+                    lobby.teams.forEach(function(team) {
+                        team.dots = [];
+                        for( var i = 0; i < team.total; i++ ) {
+                            team.dots.push(i < team.taken);
+                        }
+                    });
+                });
+
+                var modes = {};
+                $scope.lobbies.forEach(function(lobby) {
+                    modes[lobby.mode] = lobby.modename;
+                });
+                $scope.modes = Object.keys(modes).sort().map(function(mode) {
+                    return {id: mode, name: modes[mode]};
+                });
+                $scope.updateVisibleLobbies();
+            });
+        }
+        gamelobbylist.startUpdating(onLobbiesUpdated, online_games_controller_LOBBY_LIST_INTERVAL);
+
+        var ticker = $interval(function() {
+            $scope.secondsSinceUpdate++;
+        }, 1000);
+
+        $scope.$on('$destroy', function() {
+            gamelobbylist.stopUpdating(onLobbiesUpdated);
+            $interval.cancel(ticker);
+        });
+
+        $scope.refresh = function() {
+            $scope.refreshing = true;
+            gamelobbylist.refresh();
+        };
+
+        // Joining. Joining a full lobby makes you a spectator.
+        $scope.joinlobby = function(lobby) {
+            gamelobbymanager.joinLobby(lobby.steamid);
+        };
+
         // Get number of games. Results in a "menu:numgames" event.
         gamelobby.refreshnumgames();
     }
 
 }
 
-menu_module.controller('OnlineGamesController', online_games_controller_OnlineGamesController);
+menu_module.controller('OnlineGamesController', OnlineGamesController);
+
 // CONCATENATED MODULE: ./app/js/menu/player-info.controller.js
 
 
@@ -18136,39 +18673,820 @@ menu_module.controller('ProfileController', ProfileController);
 
 
 
-class SettingsController {
-    /*@ngInject*/
-    constructor($scope) {
-		$scope.pageID = 'content';
-		
-		$scope.video = function() { gameui.openvideo(); };
-		$scope.brightness = function() { gameui.openbrightness(); };
-		$scope.audio = function() { gameui.openaudio(); };
-		$scope.keyboardmouse = function() { gameui.openkeyboardmouse(); };
-		$scope.multiplayer = function() { gameui.openmultiplayersettings(); };
-    }
 
+// The settings of the game's option dialogs (video, brightness, sound, keyboard and mouse, key bindings
+// and multiplayer). Python (menu/settings.py) reads and applies them by id. Rows are headers, selects,
+// segmented buttons, switches, sliders, key bindings and actions. Options with a label are translated,
+// options with a text are shown as they are.
+
+var LEVELS = [
+    {value: 0, label: 'ST_Low'},
+    {value: 1, label: 'ST_Medium'},
+    {value: 2, label: 'ST_High'},
+];
+
+var ANTIALIAS_NAMES = {
+    '1:0': 'ST_None', '2:0': '2X MSAA', '4:0': '4X MSAA', '6:0': '6X MSAA', '4:2': '8X CSAA', '4:4': '16X CSAA',
+    '8:0': '8X MSAA', '8:2': '16XQ CSAA',
+};
+
+var CATEGORIES = [
+    {id: 'video', title: 'ST_Video', desc: 'Settings_Video_Desc', icon: 'monitor', rows: [
+        {type: 'header', label: 'ST_Display'},
+        {id: 'aspect', label: 'ST_AspectRatio', type: 'select', options: [
+            {value: 0, label: 'ST_Aspect_Normal'},
+            {value: 1, label: 'ST_Aspect_16_9'},
+            {value: 2, label: 'ST_Aspect_16_10'},
+        ]},
+        {id: 'resolution', label: 'ST_Resolution', hint: 'ST_Resolution_Hint', type: 'select'},
+        {id: 'displaymode', label: 'ST_DisplayMode', type: 'seg', options: [
+            {value: 'fullscreen', label: 'ST_Fullscreen'},
+            {value: 'windowed', label: 'ST_Windowed'},
+            {value: 'noborder', label: 'ST_NoBorder'},
+        ]},
+        {id: 'lockmouse', label: 'ST_LockMouse', hint: 'ST_LockMouse_Hint', type: 'switch',
+            disabled: function(values) { return values.displaymode === 'fullscreen'; }},
+        {id: 'filmgrain', label: 'ST_FilmGrain', type: 'slider', min: 0, max: 3, step: 0.2},
+        {type: 'header', label: 'ST_Advanced'},
+        {id: 'antialias', label: 'ST_Antialias', hint: 'ST_Antialias_Hint', type: 'select'},
+        {id: 'filtering', label: 'ST_Filtering', type: 'select', options: [
+            {value: 0, label: 'ST_Bilinear'},
+            {value: 1, label: 'ST_Trilinear'},
+            {value: 2, label: 'ST_Anisotropic', suffix: ' 2X'},
+            {value: 4, label: 'ST_Anisotropic', suffix: ' 4X'},
+            {value: 8, label: 'ST_Anisotropic', suffix: ' 8X'},
+            {value: 16, label: 'ST_Anisotropic', suffix: ' 16X'},
+        ]},
+        {id: 'vsync', label: 'ST_VSync', type: 'select', options: [
+            {value: 'disabled', label: 'ST_Disabled'},
+            {value: 'double', label: 'ST_DoubleBuffered'},
+            {value: 'triple', label: 'ST_TripleBuffered'},
+        ]},
+        {id: 'multicore', label: 'ST_Multicore', type: 'switch'},
+        {id: 'shader', label: 'ST_ShaderDetail', type: 'select', options: LEVELS.concat([{value: 3, label: 'ST_VeryHigh'}])},
+        {id: 'effect', label: 'ST_EffectDetail', type: 'select', options: LEVELS},
+        {id: 'model', label: 'ST_ModelDetail', type: 'select', options: LEVELS},
+        {id: 'pagedpool', label: 'ST_PagedPool', type: 'select', options: LEVELS},
+        {id: 'lighting', label: 'ST_Lighting', hint: 'ST_Lighting_Hint', type: 'seg', options: [
+            {value: false, label: 'ST_LightingSimple'},
+            {value: true, label: 'ST_LightingDeferred'},
+        ]},
+        {id: 'recommended', label: 'ST_Recommended', hint: 'ST_Recommended_Hint', type: 'action', action: 'ST_UseRecommended'},
+    ]},
+    {id: 'brightness', title: 'Settings_Brightness', desc: 'Settings_Brightness_Desc', icon: 'brightness', rows: [
+        {id: 'gamma', label: 'Settings_Brightness', hint: 'ST_Brightness_Hint', type: 'slider', min: 1.6, max: 2.6, step: 0.1},
+    ]},
+    {id: 'sound', title: 'ST_Sound', desc: 'Settings_Sound_Desc', icon: 'sound', rows: [
+        {id: 'volume', label: 'ST_GameVolume', type: 'slider', min: 0, max: 100, step: 5, unit: '%'},
+        {id: 'music', label: 'ST_MusicVolume', type: 'slider', min: 0, max: 100, step: 5, unit: '%'},
+        {id: 'speakers', label: 'ST_Speakers', type: 'select', options: [
+            {value: 0, label: 'ST_Headphones'},
+            {value: 2, label: 'ST_Speakers2'},
+            {value: 4, label: 'ST_Speakers4'},
+            {value: 5, label: 'ST_Speakers51'},
+        ]},
+        {id: 'soundquality', label: 'ST_SoundQuality', type: 'select', options: LEVELS},
+        {id: 'captions', label: 'ST_Captions', type: 'seg', options: [
+            {value: 'off', label: 'ST_Off'},
+            {value: 'subtitles', label: 'ST_Subtitles'},
+            {value: 'full', label: 'ST_FullCaptions'},
+        ]},
+        {id: 'ordersounds', label: 'ST_OrderSounds', hint: 'ST_OrderSounds_Hint', type: 'switch'},
+        {id: 'language', label: 'ST_Language', hint: 'ST_Language_Hint', type: 'select'},
+        {type: 'header', label: 'ST_VoiceChat', requires: 'voice'},
+        {id: 'voice', label: 'ST_Voice', type: 'switch'},
+        {id: 'voicestyle', label: 'ST_VoiceStyle', type: 'seg', disabled: voiceDisabled, options: [
+            {value: 'pushtotalk', label: 'ST_PushToTalk'},
+            {value: 'openmic', label: 'ST_OpenMic'},
+        ]},
+        {id: 'voicethreshold', label: 'ST_VoiceThreshold', hint: 'ST_VoiceThreshold_Hint', type: 'slider', min: 100, max: 2000, step: 100,
+            disabled: function(values) { return !values.voice || values.voicestyle !== 'openmic'; }},
+        {id: 'voicetransmit', label: 'ST_VoiceTransmit', type: 'slider', min: 0, max: 100, step: 10, unit: '%',
+            disabled: function(values, settings) { return !values.voice || !settings.micvolumefound; }},
+        {id: 'voicereceive', label: 'ST_VoiceReceive', type: 'slider', min: 0, max: 100, step: 5, unit: '%', disabled: voiceDisabled},
+        {id: 'micboost', label: 'ST_MicBoost', type: 'switch', disabled: voiceDisabled},
+        {id: 'testmicrophone', label: 'ST_TestMicrophone', hint: 'ST_TestMicrophone_Hint', type: 'action', action: 'ST_TestMicrophone',
+            disabled: voiceDisabled},
+    ]},
+    {id: 'input', title: 'ST_KeyboardMouse', desc: 'Settings_KeyboardMouse_Desc', icon: 'mouse', rows: [
+        {id: 'sensitivity', label: 'ST_MouseSensitivity', type: 'slider', min: 1, max: 20, step: 0.5},
+        {id: 'reversemouse', label: 'ST_ReverseMouse', type: 'switch'},
+        {id: 'mousefilter', label: 'ST_MouseFilter', type: 'switch'},
+        {id: 'console', label: 'ST_Console', type: 'switch'},
+    ]},
+    // Rows from the key list of the game, see buildKeyRows
+    {id: 'keys', title: 'ST_KeyBindings', desc: 'ST_KeyBindings_Desc', icon: 'keyboard', rows: []},
+    {id: 'multiplayer', title: 'ST_Multiplayer', desc: 'Settings_Multiplayer_Desc', icon: 'users', rows: [
+        {id: 'landiscovery', label: 'ST_LanDiscovery', type: 'switch'},
+        {id: 'customcontent', label: 'ST_CustomContent', hint: 'ST_CustomContent_Hint', type: 'select', options: [
+            {value: 'all', label: 'ST_AllowAll'},
+            {value: 'nosounds', label: 'ST_NoSounds'},
+            {value: 'none', label: 'ST_None'},
+        ]},
+        {id: 'colorblind', label: 'ST_ColorBlind', type: 'seg', options: [
+            {value: 2, label: 'ST_Enabled'},
+            {value: 1, label: 'ST_CrosshairOnly'},
+            {value: 0, label: 'ST_Disabled'},
+        ]},
+        {id: 'instructor', label: 'ST_Instructor', type: 'switch'},
+        {id: 'freelook', label: 'ST_FreeLook', type: 'switch'},
+        {id: 'gore', label: 'ST_Gore', type: 'seg', options: [
+            {value: 'high', label: 'ST_High'},
+            {value: 'low', label: 'ST_Low'},
+        ]},
+    ]},
+];
+
+// Key binding tabs, with the commands of the game's key list (scripts/kb_act.lst). Strategy holds what the
+// RTS uses: the movement keys pan the camera, +zoom and +lookspin rotate it, +speed (Shift) and +duck (Ctrl)
+// are the order and selection modifiers, +hotkey_<letter> is a place of the ability grid (q w e r / a s d f /
+// z x c v). First person holds the Half-Life 2 keys of the legacy first person mode. Each tab is its own key
+// layout of the game (config_rts, config_fps), so a key can do one thing on each tab. Actions without a
+// label use the label of the key list of the tab. Commands of that list without a place here go to "Other".
+var KEY_TABS = [
+    {id: 'rts', title: 'ST_KeysStrategy', sections: [
+        {title: 'ST_KeysCamera', actions: [
+            {command: '+forward', label: 'ST_Key_PanUp'},
+            {command: '+back', label: 'ST_Key_PanDown'},
+            {command: '+moveleft', label: 'ST_Key_PanLeft'},
+            {command: '+moveright', label: 'ST_Key_PanRight'},
+            {command: '+zoom', label: 'ST_Key_RotateLeft'},
+            {command: '+lookspin', label: 'ST_Key_RotateRight'},
+            'cam_reset',
+        ]},
+        {title: 'ST_KeysAbilities', actions: ['q', 'w', 'e', 'r', 'a', 's', 'd', 'f', 'z', 'x', 'c', 'v'].map(function(letter, i) {
+            return {command: '+hotkey_' + letter, label: 'ST_Key_Ability' + (i + 1)};
+        })},
+        {title: 'ST_KeysControlGroups', actions: ['slot1', 'slot2', 'slot3', 'slot4', 'slot5', 'slot6', 'slot7', 'slot8',
+            'slot9', 'slot0']},
+        {title: 'ST_KeysOrders', actions: [
+            {command: '+speed', label: 'ST_Key_QueueOrders', hint: 'ST_Key_QueueOrders_Hint'},
+            {command: '+duck', label: 'ST_Key_SelectionModifier', hint: 'ST_Key_SelectionModifier_Hint'},
+        ]},
+        {title: 'ST_KeysCommunication', actions: ['+voicerecord', 'say', 'say_team', '+status_players']},
+        {title: 'ST_KeysGame', actions: ['jpeg', 'save quick', 'load quick', 'pause', 'toggleconsole',
+            'incrementvar closecaption 0 1 1', 'quit']},
+    ]},
+    {id: 'fps', title: 'ST_KeysFirstPerson', badge: 'ST_KeysLegacy', sections: [
+        {title: 'ST_KeysMovement', actions: [
+            '+forward', '+back', '+moveleft', '+moveright', '+speed', '+duck', '+jump', '+walk', 'impulse 50',
+        ]},
+        {title: 'ST_KeysCombat', actions: ['+attack', '+attack2', '+reload', '+use', 'phys_swap', 'impulse 100']},
+        {title: 'ST_KeysWeapons', actions: ['slot1', 'slot2', 'slot3', 'slot4', 'slot5', 'slot6', 'invnext', 'invprev', 'lastinv']},
+        {title: 'ST_KeysKeyboardLook', actions: ['+left', '+right', '+lookup', '+lookdown', '+moveup', '+movedown', '+strafe', '+klook']},
+        {title: 'ST_KeysCommunication', actions: ['+voicerecord', 'say', 'say_team', '+status_players']},
+        {title: 'ST_KeysGame', actions: ['jpeg', 'save quick', 'load quick', 'pause', 'toggleconsole',
+            'incrementvar closecaption 0 1 1', 'quit']},
+    ]},
+];
+
+function voiceDisabled(values) {
+    return !values.voice;
 }
 
-menu_module.controller('SettingsController', SettingsController);
+// Names of the keys for the bind command, by KeyboardEvent.code and by keyCode
+var KEY_CODES = {
+    Space: 'SPACE', Enter: 'ENTER', Tab: 'TAB', Backspace: 'BACKSPACE', CapsLock: 'CAPSLOCK',
+    ShiftLeft: 'SHIFT', ShiftRight: 'RSHIFT', ControlLeft: 'CTRL', ControlRight: 'RCTRL', AltLeft: 'ALT', AltRight: 'RALT',
+    MetaLeft: 'LWIN', MetaRight: 'RWIN', ContextMenu: 'APP',
+    ArrowUp: 'UPARROW', ArrowDown: 'DOWNARROW', ArrowLeft: 'LEFTARROW', ArrowRight: 'RIGHTARROW',
+    Insert: 'INS', Delete: 'DEL', Home: 'HOME', End: 'END', PageUp: 'PGUP', PageDown: 'PGDN',
+    Pause: 'PAUSE', ScrollLock: 'SCROLLLOCK', NumLock: 'NUMLOCK',
+    Semicolon: 'SEMICOLON', Quote: '\'', Backquote: '`', Minus: '-', Equal: '=', BracketLeft: '[', BracketRight: ']',
+    Backslash: '\\', Comma: ',', Period: '.', Slash: '/',
+    Numpad0: 'KP_INS', Numpad1: 'KP_END', Numpad2: 'KP_DOWNARROW', Numpad3: 'KP_PGDN', Numpad4: 'KP_LEFTARROW',
+    Numpad5: 'KP_5', Numpad6: 'KP_RIGHTARROW', Numpad7: 'KP_HOME', Numpad8: 'KP_UPARROW', Numpad9: 'KP_PGUP',
+    NumpadDecimal: 'KP_DEL', NumpadDivide: 'KP_SLASH', NumpadMultiply: 'KP_MULTIPLY', NumpadSubtract: 'KP_MINUS',
+    NumpadAdd: 'KP_PLUS', NumpadEnter: 'KP_ENTER',
+};
+var KEY_CODES_NUMERIC = {
+    32: 'SPACE', 13: 'ENTER', 9: 'TAB', 8: 'BACKSPACE', 20: 'CAPSLOCK', 16: 'SHIFT', 17: 'CTRL', 18: 'ALT',
+    38: 'UPARROW', 40: 'DOWNARROW', 37: 'LEFTARROW', 39: 'RIGHTARROW', 45: 'INS', 46: 'DEL', 36: 'HOME', 35: 'END',
+    33: 'PGUP', 34: 'PGDN', 19: 'PAUSE', 145: 'SCROLLLOCK', 144: 'NUMLOCK', 186: 'SEMICOLON', 222: '\'', 192: '`',
+    189: '-', 187: '=', 219: '[', 221: ']', 220: '\\', 188: ',', 190: '.', 191: '/', 106: 'KP_MULTIPLY', 107: 'KP_PLUS',
+    109: 'KP_MINUS', 110: 'KP_DEL', 111: 'KP_SLASH',
+};
+var MOUSE_BUTTONS = ['MOUSE1', 'MOUSE3', 'MOUSE2', 'MOUSE4', 'MOUSE5'];
+
+function keyName(event) {
+    if( KEY_CODES[event.code] ) {
+        return KEY_CODES[event.code];
+    }
+    var match = /^(?:Key|Digit)([A-Z0-9])$/.exec(event.code || '') || /^(F[0-9]{1,2})$/.exec(event.code || '');
+    if( match ) {
+        return match[1];
+    }
+    var code = event.keyCode;
+    if( (code >= 65 && code <= 90) || (code >= 48 && code <= 57) ) {
+        return String.fromCharCode(code);
+    }
+    if( code >= 112 && code <= 123 ) {
+        return 'F' + (code - 111);
+    }
+    return KEY_CODES_NUMERIC[code] || '';
+}
+
+class settings_controller_SettingsController {
+    /*@ngInject*/
+    constructor($scope, $filter, $timeout, $interval, $document) {
+        $scope.pageID = 'page';
+
+        var translate = $filter('translate');
+        var savedTimer = null;
+        var micPoll = null;
+
+        $scope.categories = CATEGORIES;
+        $scope.category = CATEGORIES[0];
+        $scope.loaded = false;
+        $scope.settings = null;
+        $scope.values = {};
+        $scope.saved = {};
+        $scope.listening = null;
+        // Key bindings that lost their key to another action: {id: {key, action}}
+        $scope.moved = {};
+        $scope.keyTabs = [];
+        $scope.keyTab = null;
+        // Label of each key binding, on the strategy tab if it's on both
+        var keyLabels = {};
+        $scope.showSaved = false;
+        $scope.restartNeeded = false;
+        $scope.testingMicrophone = false;
+        $scope.micLevel = 0;
+
+        function translateOptions(options) {
+            return options.map(function(option) {
+                return {value: option.value, text: translate(option.label) + (option.suffix || '')};
+            });
+        }
+
+        // The resolutions of the display mode and aspect ratio
+        function updateResolutions() {
+            var settings = $scope.settings;
+            var modes = settings.resolutions[$scope.values.displaymode === 'fullscreen' ? 'fullscreen' : 'windowed'] || [];
+            var aspectModes = modes.filter(function(mode) { return mode[2] === $scope.values.aspect; });
+            $scope.options.resolution = (aspectModes.length ? aspectModes : modes).map(function(mode) {
+                return {value: mode[0] + 'x' + mode[1], text: mode[0] + ' \u00d7 ' + mode[1], width: mode[0]};
+            });
+        }
+
+        // Keeps a resolution of the list, the largest one not wider than the current resolution
+        function pickResolution() {
+            var options = $scope.options.resolution;
+            if( !options.length || options.some(function(option) { return option.value === $scope.values.resolution; }) ) {
+                return;
+            }
+            var width = parseInt($scope.values.resolution, 10) || 0;
+            var fitting = options.filter(function(option) { return option.width <= width; });
+            $scope.values.resolution = (fitting.length ? fitting[fitting.length - 1] : options[0]).value;
+        }
+
+        // The rows of the key binding tabs, from KEY_TABS and the actions of the game's key list
+        function buildKeyRows(settings) {
+            keyLabels = {};
+
+            // The rows of a tab: values 'key:<tab>:<command>', from the key list of the layout of the tab
+            $scope.keyTabs = KEY_TABS.map(function(tab) {
+                // Labels of the key list, the first one of a command listed twice
+                var listLabels = {};
+                var listed = settings.keys[tab.id] || [];
+                listed.forEach(function(section) {
+                    section.actions.forEach(function(action) {
+                        if( !listLabels[action.command] ) {
+                            listLabels[action.command] = action.label;
+                        }
+                    });
+                });
+                var placed = {};
+
+                function actionRow(entry) {
+                    var action = typeof entry === 'string' ? {command: entry} : entry;
+                    var id = 'key:' + tab.id + ':' + action.command;
+                    var text = action.label ? translate(action.label) : listLabels[action.command];
+                    if( !(id in settings.values) || placed[action.command] ) {
+                        return null;
+                    }
+                    placed[action.command] = true;
+                    keyLabels[id] = text;
+                    return {id: id, text: text, hint: action.hint || '', type: 'bind', command: action.command};
+                }
+
+                var sections = tab.sections.map(function(section) {
+                    return {title: section.title, rows: section.actions.map(actionRow).filter(Boolean)};
+                });
+                // Actions of the key list without a place on the tab
+                var other = [];
+                listed.forEach(function(section) {
+                    section.actions.forEach(function(action) {
+                        other.push(actionRow(action.command));
+                    });
+                });
+                sections.push({title: 'ST_KeysOther', rows: other.filter(Boolean)});
+                return {id: tab.id, title: tab.title, badge: tab.badge, sections: sections};
+            });
+
+            var allRows = [];
+            $scope.keyTabs.forEach(function(tab) {
+                tab.rows = [];
+                tab.sections.filter(function(section) { return section.rows.length; }).forEach(function(section, i) {
+                    tab.rows.push({type: 'header', label: section.title, hint: i === 0 ? 'ST_Keys_Hint' : ''});
+                    tab.rows = tab.rows.concat(section.rows);
+                });
+                tab.count = tab.rows.filter(function(row) { return row.type === 'bind'; }).length;
+                tab.rows.push({id: 'defaultkeys', tab: tab.id, label: 'ST_DefaultKeys', hint: 'ST_DefaultKeys_Hint', type: 'action', action: 'ST_UseDefaults'});
+                allRows = allRows.concat(tab.rows);
+            });
+            $scope.keyTab = $scope.keyTabs[0];
+            // Both tabs, for the unsaved changes of the category
+            CATEGORIES.filter(function(category) { return category.id === 'keys'; })[0].rows = allRows;
+        }
+
+        $scope.selectKeyTab = function(tab) {
+            stopListening();
+            $scope.keyTab = tab;
+            var rows = $document[0].querySelector('.st-rows');
+            if( rows ) {
+                rows.scrollTop = 0;
+            }
+        };
+
+        $scope.isTabDirty = function(tab) {
+            return tab.rows.some($scope.isDirty);
+        };
+
+        // The rows of the category, of the selected tab for the key bindings
+        $scope.categoryRows = function() {
+            return $scope.category.id === 'keys' ? $scope.keyTab.rows : $scope.category.rows;
+        };
+
+        // A hint, or where the key of a binding went
+        $scope.hintText = function(row) {
+            var moved = $scope.moved[row.id];
+            if( moved ) {
+                return translate('ST_KeyMoved', {key: moved.key, action: moved.action});
+            }
+            return row.hint ? translate(row.hint) : '';
+        };
+
+        function load() {
+            gamesettings.get(function(settings) {
+                $scope.$applyAsync(function() {
+                    $scope.settings = settings;
+                    var values = angular_default.a.copy(settings.values);
+                    Object.keys(values).forEach(function(id) {
+                        if( id.indexOf('key:') === 0 ) {
+                            values[id] = values[id].toUpperCase();
+                        }
+                    });
+                    $scope.values = values;
+                    $scope.saved = angular_default.a.copy(values);
+
+                    $scope.options = {};
+                    CATEGORIES.forEach(function(category) {
+                        category.rows.forEach(function(row) {
+                            if( row.options ) {
+                                $scope.options[row.id] = translateOptions(row.options);
+                            }
+                        });
+                    });
+                    $scope.options.antialias = settings.antialiasmodes.map(function(mode) {
+                        var name = ANTIALIAS_NAMES[mode] || mode;
+                        return {value: mode, text: name.indexOf('ST_') === 0 ? translate(name) : name};
+                    });
+                    $scope.options.language = settings.languages.map(function(language) {
+                        return {value: language, text: language.charAt(0).toUpperCase() + language.slice(1)};
+                    });
+                    updateResolutions();
+                    buildKeyRows(settings);
+                    $scope.loaded = true;
+                });
+            });
+        }
+        load();
+
+        // Rows
+        $scope.isShown = function(row) {
+            var available = $scope.settings.available;
+            if( row.id === 'recommended' ) {
+                return !!$scope.settings.recommended;
+            }
+            if( row.requires ) {
+                return available[row.requires] !== false;
+            }
+            return !row.id || available[row.id] !== false;
+        };
+
+        $scope.isDisabled = function(row) {
+            return !!row.disabled && row.disabled($scope.values, $scope.settings);
+        };
+
+        function isDirty(id) {
+            return $scope.values[id] !== $scope.saved[id];
+        }
+        $scope.isDirty = function(row) {
+            return !!row.id && row.type !== 'action' && isDirty(row.id);
+        };
+
+        $scope.isCategoryDirty = function(category) {
+            return category.rows.some($scope.isDirty);
+        };
+
+        $scope.dirtyCategories = function() {
+            if( !$scope.loaded ) {
+                return [];
+            }
+            return CATEGORIES.filter($scope.isCategoryDirty);
+        };
+
+        $scope.dirtySummary = function() {
+            return $scope.dirtyCategories().map(function(category) { return translate(category.title); }).join(', ');
+        };
+
+        $scope.selectCategory = function(category) {
+            stopListening();
+            $scope.category = category;
+        };
+
+        function changed() {
+            $scope.showSaved = false;
+        }
+
+        $scope.set = function(row, value) {
+            $scope.values[row.id] = value;
+            $scope.changed(row);
+        };
+
+        $scope.changed = function(row) {
+            if( row.id === 'aspect' || row.id === 'displaymode' ) {
+                updateResolutions();
+                pickResolution();
+            }
+            changed();
+        };
+
+        $scope.toggle = function(row) {
+            $scope.set(row, !$scope.values[row.id]);
+        };
+
+        $scope.slide = function(row, value) {
+            $scope.values[row.id] = Math.round(value * 100) / 100;
+            changed();
+        };
+
+        $scope.formatSlider = function(row) {
+            var value = Number($scope.values[row.id]);
+            return value.toFixed(row.step < 1 ? 1 : 0) + (row.unit || '');
+        };
+
+        // Actions
+        $scope.runAction = function(row) {
+            if( row.id === 'recommended' ) {
+                angular_default.a.extend($scope.values, $scope.settings.recommended);
+                updateResolutions();
+                changed();
+            } else if( row.id === 'defaultkeys' ) {
+                stopListening();
+                // The keys of the tab of the button only
+                var prefix = 'key:' + row.tab + ':';
+                var defaultkeys = $scope.settings.defaultkeys[row.tab] || {};
+                Object.keys($scope.values).forEach(function(id) {
+                    if( id.indexOf(prefix) === 0 ) {
+                        $scope.values[id] = (defaultkeys[id.slice(prefix.length)] || '').toUpperCase();
+                        delete $scope.moved[id];
+                    }
+                });
+                changed();
+            } else if( row.id === 'testmicrophone' ) {
+                toggleMicrophoneTest();
+            }
+        };
+
+        $scope.actionLabel = function(row) {
+            if( row.id === 'testmicrophone' && $scope.testingMicrophone ) {
+                return 'ST_StopTest';
+            }
+            return row.action;
+        };
+
+        // Microphone test, shows the input level
+        function stopMicrophoneTest() {
+            if( micPoll ) {
+                $interval.cancel(micPoll);
+                micPoll = null;
+            }
+            if( $scope.testingMicrophone ) {
+                gamesettings.stopmicrophonetest();
+            }
+            $scope.testingMicrophone = false;
+            $scope.micLevel = 0;
+        }
+
+        function toggleMicrophoneTest() {
+            if( $scope.testingMicrophone ) {
+                stopMicrophoneTest();
+                return;
+            }
+            gamesettings.startmicrophonetest($scope.values.voicetransmit, function(started) {
+                $scope.$applyAsync(function() {
+                    if( !started ) {
+                        return;
+                    }
+                    $scope.testingMicrophone = true;
+                    micPoll = $interval(function() {
+                        gamesettings.microphonelevel(function(level) {
+                            $scope.$applyAsync(function() {
+                                if( level < 0 ) {
+                                    stopMicrophoneTest();
+                                } else {
+                                    $scope.micLevel = level;
+                                }
+                            });
+                        });
+                    }, 100);
+                });
+            });
+        }
+
+        // Key bindings: click a key, then press a key or mouse button. Escape cancels.
+        function bindKey(key) {
+            var id = $scope.listening;
+            stopListening();
+            if( !key ) {
+                return;
+            }
+            // A key does one action of a tab, other actions of the tab lose it and say where it went
+            var prefix = id.slice(0, id.indexOf(':', 4) + 1);
+            Object.keys($scope.values).forEach(function(other) {
+                if( other !== id && other.indexOf(prefix) === 0 && $scope.values[other] === key ) {
+                    $scope.values[other] = '';
+                    $scope.moved[other] = {key: key, action: keyLabels[id]};
+                }
+            });
+            $scope.values[id] = key;
+            delete $scope.moved[id];
+            changed();
+        }
+
+        function onKeyDown(event) {
+            event.preventDefault();
+            event.stopPropagation();
+            $scope.$apply(function() {
+                if( event.keyCode === 27 ) {
+                    stopListening();
+                } else {
+                    bindKey(keyName(event));
+                }
+            });
+        }
+
+        function onMouseDown(event) {
+            event.preventDefault();
+            event.stopPropagation();
+            $scope.$apply(function() {
+                bindKey(MOUSE_BUTTONS[event.button] || '');
+            });
+        }
+
+        function onWheel(event) {
+            if( !event.deltaY ) {
+                return;
+            }
+            event.preventDefault();
+            $scope.$apply(function() {
+                bindKey(event.deltaY < 0 ? 'MWHEELUP' : 'MWHEELDOWN');
+            });
+        }
+
+        function onContextMenu(event) {
+            event.preventDefault();
+        }
+
+        var document = $document[0];
+        function stopListening() {
+            if( !$scope.listening ) {
+                return;
+            }
+            $scope.listening = null;
+            document.removeEventListener('keydown', onKeyDown, true);
+            document.removeEventListener('mousedown', onMouseDown, true);
+            document.removeEventListener('wheel', onWheel, true);
+            document.removeEventListener('contextmenu', onContextMenu, true);
+        }
+
+        $scope.listen = function(row) {
+            if( $scope.listening ) {
+                return;
+            }
+            $scope.listening = row.id;
+            // After the click that started listening
+            $timeout(function() {
+                if( $scope.listening !== row.id ) {
+                    return;
+                }
+                document.addEventListener('keydown', onKeyDown, true);
+                document.addEventListener('mousedown', onMouseDown, true);
+                document.addEventListener('wheel', onWheel, {capture: true, passive: false});
+                document.addEventListener('contextmenu', onContextMenu, true);
+            });
+        };
+
+        // Unsaved changes
+        $scope.revert = function() {
+            stopListening();
+            $scope.values = angular_default.a.copy($scope.saved);
+            $scope.moved = {};
+            updateResolutions();
+        };
+
+        $scope.applying = false;
+        $scope.apply = function() {
+            if( $scope.applying ) {
+                return;
+            }
+            stopListening();
+            // As [id, value] pairs, objects reach Python as JS object handles instead of dictionaries
+            var changes = [];
+            Object.keys($scope.values).forEach(function(id) {
+                if( isDirty(id) ) {
+                    changes.push([id, $scope.values[id]]);
+                }
+            });
+            $scope.applying = true;
+            gamesettings.apply(changes, function(result) {
+                $scope.$applyAsync(function() {
+                    $scope.applying = false;
+                    $scope.saved = angular_default.a.copy($scope.values);
+                    $scope.moved = {};
+                    $scope.restartNeeded = !!(result && result.restart);
+                    $scope.showSaved = true;
+                    if( savedTimer ) {
+                        $timeout.cancel(savedTimer);
+                    }
+                    savedTimer = $timeout(function() {
+                        $scope.showSaved = false;
+                    }, $scope.restartNeeded ? 6000 : 2500);
+                });
+            });
+        };
+
+        // Brightness: three symbols, the left one should be barely visible
+        $scope.calibration = function() {
+            var gamma = $scope.values.gamma || 2.2;
+            return [0.06, 0.18, 0.6].map(function(base) {
+                return Math.min(1, base * (0.4 + (gamma - 1.6) / 0.6));
+            });
+        };
+
+        $scope.$on('$destroy', function() {
+            stopListening();
+            stopMicrophoneTest();
+            if( savedTimer ) {
+                $timeout.cancel(savedTimer);
+            }
+        });
+    }
+}
+
+menu_module.controller('SettingsController', settings_controller_SettingsController);
+
+// Width of the slider thumb in pixels, see .st-slider in _pages.scss
+var SLIDER_THUMB_WIDTH = 16;
+
+// Range input that shows a value without writing back a value the browser adjusted to the step.
+// Dragging is done here with mouse events, the browser of the game only moves the thumb on a click.
+// Usage: <input type="range" settings-range="value" settings-change="slide($value)">
+/*@ngInject*/
+function settingsRange($document) {
+    return {
+        restrict: 'A',
+        link: function(scope, element, attrs) {
+            var input = element[0];
+            var document = $document[0];
+
+            function change(value) {
+                scope.$apply(function() {
+                    scope.$eval(attrs.settingsChange, {$value: value});
+                });
+            }
+
+            // The value under the mouse, rounded to the step
+            function setFromMouse(event) {
+                var rect = input.getBoundingClientRect();
+                var min = parseFloat(attrs.min), max = parseFloat(attrs.max), step = parseFloat(attrs.step) || 1;
+                var ratio = (event.clientX - rect.left - SLIDER_THUMB_WIDTH / 2) / (rect.width - SLIDER_THUMB_WIDTH);
+                ratio = Math.max(0, Math.min(1, ratio));
+                var value = parseFloat((min + Math.round(ratio * (max - min) / step) * step).toFixed(4));
+                if( value !== parseFloat(element.val()) ) {
+                    element.val(value);
+                    change(value);
+                }
+            }
+
+            function onMouseMove(event) {
+                event.preventDefault();
+                setFromMouse(event);
+            }
+
+            function stopDragging() {
+                document.removeEventListener('mousemove', onMouseMove, true);
+                document.removeEventListener('mouseup', stopDragging, true);
+            }
+
+            element.on('mousedown', function(event) {
+                if( event.button !== 0 || input.disabled ) {
+                    return;
+                }
+                event.preventDefault();
+                input.focus();
+                setFromMouse(event);
+                document.addEventListener('mousemove', onMouseMove, true);
+                document.addEventListener('mouseup', stopDragging, true);
+            });
+
+            scope.$watch(attrs.settingsRange, function(value) {
+                element.val(value);
+            });
+            // Keyboard
+            element.on('input change', function() {
+                change(parseFloat(element.val()));
+            });
+            scope.$on('$destroy', stopDragging);
+        },
+    };
+}
+menu_module.directive('settingsRange', settingsRange);
+
 // CONCATENATED MODULE: ./app/js/menu/singleplayer.controller.js
 
 
 
 
-class SingleplayerController {
-    /*@ngInject*/
-    constructor($scope) {
-		$scope.pageID = 'content';
 
+class singleplayer_controller_SingleplayerController {
+    /*@ngInject*/
+    constructor($scope, $location, $timeout, missions, recent) {
+		$scope.pageID = 'page';
+
+        $scope.loaded = false;
+        $scope.missions = [];
+        $scope.missionImage = '';
+
+        // Play again: the last played mission, on the same difficulty
+        var lastMission = recent.lastMission();
+        $scope.lastMission = null;
+        if( lastMission ) {
+            $scope.lastMissionDifficulty = missions.difficultyLabel(lastMission.difficulty);
+        }
+
+        missions.update(function() {
+            $scope.$applyAsync(function() {
+                $scope.loaded = true;
+                $scope.missions = (missions.missions || []).map(missions.describe);
+                $scope.lastMission = lastMission ? $scope.missions.filter(function(mission) {
+                    return mission.mapname === lastMission.mapname;
+                })[0] || null : null;
+                var cardMission = $scope.lastMission || $scope.missions.filter(function(mission) { return mission.image; })[0];
+                $scope.missionImage = cardMission ? cardMission.image : '';
+            });
+        });
+
+        // Opens the mission select with this mission selected
+        $scope.selectMission = function(mission) {
+            missions.missions_index = $scope.missions.indexOf(mission);
+            $location.path('/Missions');
+        };
+
+        $scope.launching = false;
+        $scope.playAgain = function() {
+            if( !$scope.lastMission || $scope.launching ) {
+                return;
+            }
+            $scope.launching = true;
+            recent.setLastMission(lastMission.mapname, lastMission.difficulty);
+            gameui.launchmission(lastMission.mapname, lastMission.difficulty);
+        };
+
+        // Skirmish again: the last game, if it was an offline skirmish
+        var lastGame = recent.lastGame();
+        if( lastGame && lastGame.lobbytype === 'offline' ) {
+            $scope.lastSkirmish = lastGame;
+            $scope.lastSkirmishTitle = lastGame.modename + (lastGame.teamsetup && lastGame.mode !== 'overrun' ? ' · ' + teamSetupLabel(lastGame.teamsetup) : '');
+        }
+
+        // Shows that the tutorial is loading until the game takes over (or this long if it doesn't)
+        $scope.tutorialLoading = false;
         $scope.playtutorial = function() {
+            if( $scope.tutorialLoading ) {
+                return;
+            }
+            $scope.tutorialLoading = true;
             gameui.creategametutorial();
+            $timeout(function() { $scope.tutorialLoading = false; }, 8000);
         };
     }
 
 }
 
-menu_module.controller('SingleplayerController', SingleplayerController);
+menu_module.controller('SingleplayerController', singleplayer_controller_SingleplayerController);
 
 // CONCATENATED MODULE: ./app/js/menu/swarm-keeper-bonus.controller.js
 
@@ -18198,17 +19516,1000 @@ menu_module.controller('SwarmKeeperBonusController', SwarmKeeperBonusController)
 
 
 
+const VISIBILITY_PRIVATE = 2;
+
+// Publishing a new map or updating one of the player's Workshop maps. The list on the left holds "publish a
+// new map" and the player's Workshop items; updates are reviewed in a dialog before uploading.
 class WorkshopController {
     /*@ngInject*/
-    constructor($scope) {
-		$scope.pageID = 'content';
-		
+    constructor($scope, $rootScope, $timeout, $routeParams, $filter) {
+        $scope.pageID = 'page';
+        var translate = $filter('translate');
+
+        // 'new' to publish a new map, 'item' to update the selected Workshop item (entry)
+        $scope.mode = 'new';
+        $scope.entry = null;
+        $scope.newMaps = [];
+        // The review, upload and result are shown in a dialog
+        $scope.dialogOpen = false;
+        $scope.confirmNew = false;
+
+        $scope.loaded = false;
+        $scope.available = false;
+        $scope.error = '';
+        $scope.maps = [];
+        $scope.selected = {map: null};
+        $scope.form = {};
+        $scope.publishing = false;
+        // The map being uploaded {mapname, title, publishedfileid}, kept after the upload for the result
+        $scope.upload = null;
+        $scope.status = null;
+        $scope.progress = 0;
+        $scope.result = null;
+        // Comparison of an update with the item on the Workshop, shown before uploading
+        $scope.review = null;
+        $scope.reviewing = false;
+        $scope.reviewError = '';
+        // Not part of the form, so entering it doesn't make the review outdated
+        $scope.update = {changenote: ''};
+        $scope.fieldLabels = {
+            title: 'WS_Title',
+            description: 'WS_Description',
+            visibility: 'WS_Visibility',
+        };
+        $scope.visibilities = [
+            {value: 0, label: 'WS_Visibility_Public'},
+            {value: 1, label: 'WS_Visibility_FriendsOnly'},
+            {value: 3, label: 'WS_Visibility_Unlisted'},
+            {value: 2, label: 'WS_Visibility_Private'},
+        ];
+
+        if( !('workshop' in window) ) {
+            $scope.loaded = true;
+            $scope.error = 'Workshop component not loaded';
+            return;
+        }
+
+        // Called from Python, outside of the angular digest cycle
+        workshop.sethandler({
+            OnPublishProgress: function(status, processed, total) {
+                $timeout(function() {
+                    $scope.status = status;
+                    $scope.progress = total > 0 ? Math.round(100 * processed / total) : 0;
+                });
+            },
+            OnReviewProgress: function(downloaded, total) {
+                $timeout(function() {
+                    $scope.reviewProgress = total > 0 ? Math.round(100 * downloaded / total) : 0;
+                });
+            },
+            OnPublishFinished: function(success, publishedfileid, message, needslegalagreement) {
+                $timeout(function() {
+                    $scope.publishing = false;
+                    $scope.status = null;
+                    $scope.result = {
+                        success: success,
+                        publishedfileid: publishedfileid,
+                        message: message,
+                        needslegalagreement: needslegalagreement,
+                        isnew: $scope.mode === 'new',
+                    };
+                    if( publishedfileid && $scope.selected.map ) {
+                        $scope.selected.map.publishedfileid = publishedfileid;
+                    }
+                    if( success && $scope.selected.map ) {
+                        $scope.selected.map.lastupload = Math.floor(Date.now() / 1000);
+                    }
+                    // A newly published map is added to the list of Workshop items, and selected
+                    updateWorkshopItems();
+                    if( publishedfileid && $scope.mode === 'new' ) {
+                        selectEntryById(publishedfileid, true);
+                    }
+                    $scope.dialogOpen = true;
+                });
+            },
+        });
+
+        // The minimap of the selected map {state, res, image, src, positions}, loaded by Python (see GetMapMinimap)
+        $scope.minimap = null;
+        $scope.minimapLoading = false;
+        var minimapMapName = null;
+        var lastMinimapId = 0;
+        function loadMinimap(map) {
+            var name = map ? map.name : null;
+            if( name === minimapMapName ) {
+                return;
+            }
+            minimapMapName = name;
+            var minimapId = ++lastMinimapId;
+            $scope.minimap = null;
+            $scope.minimapLoading = !!map;
+            if( !map ) {
+                return;
+            }
+            workshop.getminimap(name, function(minimap) {
+                $timeout(function() {
+                    if( minimapId !== lastMinimapId ) {
+                        return;
+                    }
+                    $scope.minimapLoading = false;
+                    $scope.minimap = minimap;
+                });
+            });
+        }
+
+        // Generating the minimap: the map is loaded to capture it from above, then the game returns to this page
+        // (see menu/workshop/minimapgen.py). minimapDialog is confirm, review (approve or discard) or failed.
+        $scope.minimapDialog = null;
+        $scope.generated = null;
+        $scope.minimapError = '';
+        $scope.savingMinimap = false;
+
+        // Space around the playable area on each side, in percent of its size. Remembered for the next minimap.
+        // From about 21% all of the playable area fits in the round minimap of the HUD.
+        var MINIMAP_MARGIN_KEY = 'lambdawars.minimapmargin';
+        var DEFAULT_MINIMAP_MARGIN = 24;
+        $scope.minimapMargin = DEFAULT_MINIMAP_MARGIN;
+        try {
+            var storedMargin = parseInt(localStorage.getItem(MINIMAP_MARGIN_KEY), 10);
+            if( storedMargin >= 0 && storedMargin <= 50 ) {
+                $scope.minimapMargin = storedMargin;
+            }
+        } catch( e ) {
+            // Keeps the default
+        }
+
+        $scope.setMinimapMargin = function(value) {
+            $scope.minimapMargin = value;
+            try {
+                localStorage.setItem(MINIMAP_MARGIN_KEY, String(value));
+            } catch( e ) {
+                // Not remembered
+            }
+        };
+
+        $scope.canGenerateMinimap = function() {
+            return $scope.available && $scope.selected.map && !$scope.publishing && !$scope.linking;
+        };
+
+        $scope.confirmGenerateMinimap = function() {
+            if( $scope.canGenerateMinimap() ) {
+                $scope.minimapError = '';
+                $scope.minimapDialog = 'confirm';
+            }
+        };
+
+        $scope.generateMinimap = function() {
+            var map = $scope.selected.map;
+            if( !$scope.canGenerateMinimap() ) {
+                return;
+            }
+            // The unsaved details come back with the page after leaving the map (see workshop:minimapgenerated)
+            $rootScope.workshopDraft = {mapname: map.name, form: angular.copy($scope.form)};
+            workshop.generateminimap(map.name, $scope.minimapMargin, function(error) {
+                $timeout(function() {
+                    if( error ) {
+                        $rootScope.workshopDraft = null;
+                        $scope.minimapError = error;
+                    }
+                });
+            });
+        };
+
+        // Cancelling generating again goes back to the minimap that was generated
+        $scope.closeMinimapDialog = function() {
+            $scope.minimapDialog = $scope.generated && $scope.generated.success ? 'review' : null;
+        };
+
+        $scope.discardMinimap = function() {
+            workshop.discardminimap();
+            $scope.generated = null;
+            $scope.minimapDialog = null;
+        };
+
+        $scope.approveMinimap = function() {
+            if( !$scope.generated || $scope.savingMinimap ) {
+                return;
+            }
+            $scope.savingMinimap = true;
+            workshop.approveminimap($scope.generated.mapname, function(error, minimap) {
+                $timeout(function() {
+                    $scope.savingMinimap = false;
+                    if( error ) {
+                        $scope.minimapError = error;
+                        return;
+                    }
+                    $scope.generated = null;
+                    $scope.minimapDialog = null;
+                    if( $scope.selected.map && $scope.selected.map.name === minimapMapName ) {
+                        $scope.minimap = minimap;
+                    }
+                });
+            });
+        };
+
+        // Coming back from generating: show the result for approval
+        function showGeneratedMinimap() {
+            workshop.getgeneratedminimap(function(generated) {
+                $timeout(function() {
+                    if( !generated ) {
+                        return;
+                    }
+                    $scope.generated = generated;
+                    $scope.minimapError = generated.success ? '' : generated.error;
+                    $scope.minimapDialog = generated.success ? 'review' : 'failed';
+                });
+            });
+        }
+
+        // nomap, loading, ok, none (the map has no minimap) or missing (the minimap image isn't found)
+        $scope.minimapState = function() {
+            if( !$scope.selected.map ) {
+                return 'nomap';
+            }
+            if( $scope.minimapLoading ) {
+                return 'loading';
+            }
+            return $scope.minimap ? $scope.minimap.state : 'none';
+        };
+
+        $scope.selectMap = function() {
+            var map = $scope.selected.map;
+            loadMinimap(map);
+            $scope.result = null;
+            $scope.cancelReview();
+            if( !map ) {
+                $scope.form = {};
+                return;
+            }
+            $scope.form = {
+                title: map.title,
+                description: map.description,
+                visibility: map.visibility !== undefined ? map.visibility : VISIBILITY_PRIVATE,
+                preview: map.preview,
+            };
+            $scope.update.changenote = '';
+            $scope.previewError = '';
+        };
+
+        // CEF can't provide the path of a chosen file, so a native file dialog is opened from Python
+        $scope.choosingPreview = false;
+        $scope.previewError = '';
+
+        $scope.choosePreview = function() {
+            if( $scope.choosingPreview || $scope.publishing ) {
+                return;
+            }
+            var map = $scope.selected.map;
+            $scope.choosingPreview = true;
+            workshop.choosepreview($scope.form.preview || '', function(path, error) {
+                $timeout(function() {
+                    $scope.choosingPreview = false;
+                    if( $scope.selected.map !== map ) {
+                        return;
+                    }
+                    $scope.previewError = error;
+                    if( path && !error ) {
+                        $scope.form.preview = path;
+                    }
+                });
+            });
+        };
+
+        $scope.clearPreview = function() {
+            $scope.form.preview = '';
+            $scope.previewError = '';
+        };
+
+        // Shows the chosen preview image, loaded by Python as the menu can't load local files.
+        // Waits a moment after typing, so not every keystroke loads the image.
+        $scope.previewImage = '';
+        var previewImageTimer = null;
+        var lastPreviewImageId = 0;
+        $scope.$watch('form.preview', function(path) {
+            $timeout.cancel(previewImageTimer);
+            var previewImageId = ++lastPreviewImageId;
+            $scope.previewImage = '';
+            if( !path ) {
+                return;
+            }
+            previewImageTimer = $timeout(function() {
+                workshop.getpreviewimage(path, function(image, error) {
+                    $timeout(function() {
+                        if( previewImageId !== lastPreviewImageId ) {
+                            return;
+                        }
+                        $scope.previewImage = image;
+                        $scope.previewError = error;
+                    });
+                });
+            }, 300);
+        });
+
+        $scope.refresh = function(done) {
+            workshop.getinfo(function(available, error, maps, upload) {
+                $timeout(function() {
+                    var selectedName = $scope.selected.map ? $scope.selected.map.name : null;
+                    $scope.loaded = true;
+                    $scope.available = available;
+                    $scope.error = error;
+                    $scope.maps = maps;
+                    $scope.publishing = !!upload;
+                    // Opened during an upload: show its map and progress
+                    if( upload ) {
+                        $scope.upload = upload;
+                        $scope.status = upload.status;
+                        $scope.progress = upload.total > 0 ? Math.round(100 * upload.processed / upload.total) : 0;
+                        if( upload.publishedfileid ) {
+                            pendingItem = upload.publishedfileid;
+                        } else {
+                            $scope.mode = 'new';
+                            selectedName = upload.mapname;
+                        }
+                    }
+                    $scope.selected.map = maps.find(function(map) { return map.name === selectedName; }) || null;
+                    $scope.selectMap();
+                    updateWorkshopItems();
+                    if( done ) {
+                        done();
+                    }
+                });
+            });
+        };
+
+        // The player's Workshop items: the maps published from this PC, and the items on Steam
+        // published from another PC, which are linked to a local map before updating
+        $scope.myItems = [];
+        $scope.myItemsLoading = false;
+        $scope.myItemsError = '';
+        $scope.workshopItems = [];
+        $scope.linking = false;
+        $scope.linkError = '';
+
+        // Not computed in the template, new objects on every digest would never settle
+        function updateWorkshopItems() {
+            var items = $scope.maps.filter(function(map) { return map.publishedfileid; }).map(function(map) {
+                return {id: map.publishedfileid, title: map.title, map: map, lastupload: map.lastupload};
+            });
+            $scope.myItems.forEach(function(item) {
+                if( !items.some(function(entry) { return entry.id === item.id; }) ) {
+                    items.push({id: item.id, title: item.title, map: null, timeupdated: item.timeupdated});
+                }
+            });
+            $scope.workshopItems = items;
+            $scope.newMaps = $scope.maps.filter(function(map) { return !map.publishedfileid; });
+            // Keep the selected item, the list is rebuilt
+            if( $scope.entry ) {
+                $scope.entry = items.find(function(entry) { return entry.id === $scope.entry.id; }) || $scope.entry;
+            }
+        }
+
+        function selectEntryById(id, keepResult) {
+            var entry = $scope.workshopItems.find(function(item) { return String(item.id) === String(id); });
+            if( entry ) {
+                $scope.selectEntry(entry, keepResult);
+            }
+            return !!entry;
+        }
+
+        var pendingItem = $routeParams.item;
+        function selectPendingItem() {
+            if( pendingItem && selectEntryById(pendingItem) ) {
+                pendingItem = null;
+                restoreDraft();
+            }
+        }
+
+        // ?map=<name> selects a local map, as a new map or as its Workshop item
+        var pendingMap = $routeParams.map;
+        function selectPendingMap() {
+            var map = pendingMap ? $scope.maps.find(function(m) { return m.name === pendingMap; }) : null;
+            pendingMap = null;
+            if( !map ) {
+                return;
+            }
+            if( map.publishedfileid ) {
+                pendingItem = map.publishedfileid;
+                selectPendingItem();
+                return;
+            }
+            $scope.selectNew();
+            $scope.selected.map = map;
+            $scope.selectMap();
+            restoreDraft();
+        }
+
+        // The details entered before generating a minimap
+        function restoreDraft() {
+            var draft = $rootScope.workshopDraft;
+            if( draft && $scope.selected.map && draft.mapname === $scope.selected.map.name ) {
+                $scope.form = draft.form;
+                $rootScope.workshopDraft = null;
+            }
+        }
+
+        // Selecting in the list
+        $scope.selectNew = function() {
+            if( $scope.publishing ) {
+                return;
+            }
+            $scope.mode = 'new';
+            $scope.entry = null;
+            $scope.linkError = '';
+            $scope.selected.map = null;
+            $scope.selectMap();
+        };
+
+        // Not blocked while uploading: the list is disabled then, but the page selects the uploading item
+        $scope.selectEntry = function(entry, keepResult) {
+            var result = $scope.result;
+            $scope.mode = 'item';
+            $scope.entry = entry;
+            $scope.linkError = '';
+            $scope.selected.map = entry.map || null;
+            $scope.selectMap();
+            if( keepResult ) {
+                $scope.result = result;
+            }
+        };
+
+        $scope.isSelected = function(entry) {
+            return $scope.mode === 'item' && $scope.entry && $scope.entry.id === entry.id;
+        };
+
+        // The item in the list that is being uploaded, null for a new map that has no id yet
+        $scope.isUploading = function(entry) {
+            return $scope.publishing && $scope.upload && $scope.upload.publishedfileid === (entry ? entry.id : '');
+        };
+
+        // Shows the upload again after closing the dialog
+        $scope.showUpload = function() {
+            $scope.dialogOpen = true;
+        };
+
+        // Items published from another PC are linked first: the item is downloaded to find its map on this PC
+        $scope.linkEntry = function() {
+            var entry = $scope.entry;
+            if( !entry || entry.map || $scope.linking ) {
+                return;
+            }
+            $scope.linking = true;
+            $scope.linkError = '';
+            $scope.reviewProgress = 0;
+            workshop.linkitem(entry.id, function(success, error) {
+                $timeout(function() {
+                    $scope.linking = false;
+                    if( !success ) {
+                        $scope.linkError = error;
+                        return;
+                    }
+                    $scope.refresh(function() {
+                        selectEntryById(entry.id);
+                    });
+                });
+            });
+        };
+
+        $scope.loadMyItems = function() {
+            $scope.myItemsLoading = true;
+            $scope.myItemsError = '';
+            workshop.getmyitems(function(success, error, items) {
+                $timeout(function() {
+                    $scope.myItemsLoading = false;
+                    $scope.myItemsError = success ? '' : error;
+                    $scope.myItems = items;
+                    updateWorkshopItems();
+                    selectPendingItem();
+                });
+            });
+        };
+
+        $scope.canPublish = function() {
+            return $scope.available && !$scope.publishing && $scope.selected.map && $scope.form.title;
+        };
+
+        $scope.publish = function() {
+            if( !$scope.canPublish() ) {
+                return;
+            }
+            var map = $scope.selected.map;
+            // Remember the entered values in case the map is selected again
+            map.title = $scope.form.title;
+            map.description = $scope.form.description || '';
+            map.visibility = $scope.form.visibility;
+            map.preview = $scope.form.preview || '';
+
+            $scope.publishing = true;
+            $scope.upload = {mapname: map.name, title: map.title, publishedfileid: map.publishedfileid || ''};
+            $scope.status = null;
+            $scope.progress = 0;
+            $scope.result = null;
+            workshop.publish(map.name, map.title, map.description, map.visibility,
+                             $scope.update.changenote || '', map.preview);
+        };
+
+        $scope.statusLabel = function() {
+            return $scope.status === null ? 'WS_Publishing' : 'WS_Status_' + $scope.status;
+        };
+
+        // The dialog: a new map is confirmed, an update is reviewed first. Then the upload and its result.
+        $scope.openDialog = function() {
+            if( !$scope.canPublish() ) {
+                return;
+            }
+            $scope.result = null;
+            $scope.dialogOpen = true;
+            if( $scope.mode === 'new' ) {
+                $scope.confirmNew = true;
+            } else {
+                $scope.startReview();
+            }
+        };
+
+        // The upload continues in the background when the dialog is closed
+        $scope.closeDialog = function() {
+            $scope.dialogOpen = false;
+            $scope.confirmNew = false;
+            $scope.cancelReview();
+            if( !$scope.publishing ) {
+                $scope.result = null;
+            }
+        };
+
+        $scope.dialogPhase = function() {
+            if( $scope.publishing ) {
+                return 'uploading';
+            }
+            if( $scope.result ) {
+                return $scope.result.success ? 'done' : 'failed';
+            }
+            if( $scope.reviewing ) {
+                return 'reviewing';
+            }
+            if( $scope.reviewError ) {
+                return 'reviewerror';
+            }
+            if( $scope.review ) {
+                return 'review';
+            }
+            return $scope.confirmNew ? 'confirmnew' : null;
+        };
+
+        $scope.confirmPublish = function() {
+            $scope.confirmNew = false;
+            $scope.publish();
+        };
+
+        $scope.retry = function() {
+            $scope.publish();
+        };
+
+        $scope.fileName = function(path) {
+            return (path || '').split(/[\\/]/).pop();
+        };
+
+        $scope.startReview = function() {
+            if( !$scope.canPublish() || !$scope.selected.map.publishedfileid ) {
+                return;
+            }
+            var map = $scope.selected.map;
+            var reviewedForm = JSON.stringify($scope.form);
+            var reviewId = ++lastReviewId;
+            $scope.review = null;
+            $scope.reviewError = '';
+            $scope.reviewing = true;
+            $scope.reviewProgress = 0;
+            workshop.reviewupdate(map.name, $scope.form.title, $scope.form.description || '', $scope.form.visibility,
+                                  $scope.form.preview || '', function(success, error, review) {
+                $timeout(function() {
+                    // Only the latest review is shown, if it wasn't cancelled
+                    if( reviewId !== lastReviewId || !$scope.reviewing ) {
+                        return;
+                    }
+                    // The form was changed while reviewing, so the review is outdated
+                    if( $scope.selected.map !== map || JSON.stringify($scope.form) !== reviewedForm ) {
+                        $scope.reviewing = false;
+                        return;
+                    }
+                    $scope.reviewing = false;
+                    $scope.review = success ? review : null;
+                    $scope.reviewError = success ? '' : error;
+                });
+            });
+        };
+
+        var lastReviewId = 0;
+
+        $scope.cancelReview = function() {
+            $scope.review = null;
+            $scope.reviewing = false;
+            $scope.reviewError = '';
+        };
+
+        $scope.confirmUpdate = function() {
+            $scope.cancelReview();
+            $scope.publish();
+        };
+
+        // The review shows the form values, so it's outdated when the form changes
+        $scope.$watch('form', function(newValue, oldValue) {
+            if( newValue !== oldValue && ($scope.review || $scope.reviewError) ) {
+                $scope.cancelReview();
+            }
+        }, true);
+
+        $scope.visibilityLabel = function(value) {
+            var visibility = $scope.visibilities.find(function(v) { return v.value === value; });
+            return visibility ? visibility.label : '';
+        };
+
+        // The line next to the review button: what is missing, or what happens next
+        $scope.summary = function() {
+            if( !$scope.available ) {
+                return {text: 'WS_SummaryUnavailable', kind: 'error'};
+            }
+            if( $scope.publishing ) {
+                return {text: 'WS_SummaryUploading', kind: 'info'};
+            }
+            if( $scope.mode === 'item' && !$scope.selected.map ) {
+                return $scope.linkError ? {text: 'WS_SummaryLinkFailed', kind: 'error'} : {text: 'WS_SummaryNotLinked', kind: 'warn'};
+            }
+            if( !$scope.selected.map ) {
+                return {text: $scope.newMaps.length ? 'WS_SummaryChooseMap' : 'WS_SummaryNoMaps', kind: 'info'};
+            }
+            if( !$scope.form.title ) {
+                return {text: 'WS_SummaryNoTitle', kind: 'warn'};
+            }
+            if( $scope.mode === 'new' ) {
+                return {text: 'WS_SummaryReadyNew', kind: 'ok', values: {
+                    title: $scope.form.title,
+                    visibility: translate($scope.visibilityLabel($scope.form.visibility)).toLowerCase(),
+                }};
+            }
+            return {text: 'WS_SummaryReadyUpdate', kind: 'info'};
+        };
+
+        $scope.formatSize = function(bytes) {
+            if( bytes < 1024 ) {
+                return bytes + ' B';
+            }
+            if( bytes < 1024 * 1024 ) {
+                return Math.round(bytes / 1024) + ' KB';
+            }
+            return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+        };
+
+        $scope.formatDate = function(timestamp) {
+            return timestamp ? new Date(timestamp * 1000).toLocaleString([], {day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit'}) : '';
+        };
+
+        $scope.formatDay = function(timestamp) {
+            return timestamp ? new Date(timestamp * 1000).toLocaleDateString([], {day: 'numeric', month: 'short', year: 'numeric'}) : '';
+        };
+
+        $scope.openLegalAgreement = function() {
+            workshop.openlegalagreement();
+        };
+
+        $scope.openItem = function(publishedfileid) {
+            workshop.openitem(publishedfileid);
+        };
+
+        // The browser opens an item of the player with ?item=<id>, which may only be known after loading the items.
+        // With ?progress=1 the upload is shown, when opened from the upload status of the browser.
+        $scope.refresh(function() {
+            selectPendingMap();
+            selectPendingItem();
+            if( $scope.publishing && $routeParams.progress ) {
+                $scope.dialogOpen = true;
+            }
+            if( $routeParams.minimap ) {
+                showGeneratedMinimap();
+            }
+            if( $scope.available ) {
+                $scope.loadMyItems();
+            }
+        });
     }
 
 }
 
 menu_module.controller('WorkshopController', WorkshopController);
+
+// CONCATENATED MODULE: ./app/js/menu/workshop-browse.controller.js
+
+
+
+
+const STATE_UPDATE_INTERVAL = 1000;
+
+class WorkshopBrowseController {
+    /*@ngInject*/
+    constructor($scope, $timeout, $interval) {
+        $scope.pageID = 'page';
+
+        $scope.loading = false;
+        $scope.error = '';
+        $scope.items = [];
+        $scope.total = 0;
+        $scope.numpages = 0;
+        $scope.selected = null;
+        $scope.filter = {
+            page: 1,
+            sort: 'trend',
+            list: 'all',
+            search: '',
+            searchinput: '',
+        };
+        // Shown as tabs
+        $scope.lists = [
+            {value: 'all', label: 'WB_Tab_Browse'},
+            {value: 'subscribed', label: 'WB_Tab_Subscribed'},
+            {value: 'mine', label: 'WB_Tab_Mine'},
+        ];
+        // Relevance needs search text, which Steam only supports when listing all maps.
+        // Sorting by title is only supported for lists of the player.
+        var sorts = [
+            {value: 'relevance', label: 'WB_Sort_Relevance', all: true, user: false},
+            {value: 'trend', label: 'WB_Sort_Trend', all: true, user: false},
+            {value: 'toprated', label: 'WB_Sort_TopRated', all: true, user: true},
+            {value: 'subscriptions', label: 'WB_Sort_Subscriptions', all: true, user: false},
+            {value: 'newest', label: 'WB_Sort_Newest', all: true, user: true},
+            {value: 'updated', label: 'WB_Sort_Updated', all: true, user: true},
+            {value: 'title', label: 'WB_Sort_Title', all: false, user: true},
+        ];
+
+        if( !('workshopbrowser' in window) ) {
+            $scope.error = 'Workshop browser component not loaded';
+            return;
+        }
+
+        $scope.sortOptions = function() {
+            var isAll = $scope.filter.list === 'all';
+            return sorts.filter(function(sort) {
+                if( sort.value === 'relevance' ) {
+                    return isAll && $scope.filter.search;
+                }
+                return isAll ? sort.all : sort.user;
+            });
+        };
+
+        // Keeps the selected sort valid for the current list and search
+        function fixSort() {
+            var options = $scope.sortOptions();
+            var valid = options.some(function(sort) { return sort.value === $scope.filter.sort; });
+            if( !valid ) {
+                $scope.filter.sort = options.length ? options[0].value : 'newest';
+            }
+        }
+
+        var queryId = 0;
+        $scope.load = function(page) {
+            $scope.filter.page = page || 1;
+            $scope.loading = true;
+            $scope.error = '';
+            $scope.selected = null;
+
+            var id = ++queryId;
+            workshopbrowser.query($scope.filter.page, $scope.filter.sort, $scope.filter.search, $scope.filter.list,
+                function(success, error, items, total, numpages) {
+                    // Called from Python, outside of the angular digest cycle
+                    $timeout(function() {
+                        if( id !== queryId ) {
+                            return;
+                        }
+                        $scope.loading = false;
+                        $scope.error = success ? '' : error;
+                        $scope.items = items;
+                        $scope.total = total;
+                        $scope.numpages = numpages;
+                    });
+                });
+        };
+
+        $scope.search = function() {
+            var search = ($scope.filter.searchinput || '').trim();
+            if( search && !$scope.filter.search ) {
+                $scope.filter.sort = 'relevance';
+            }
+            $scope.filter.search = search;
+            fixSort();
+            $scope.load(1);
+        };
+
+        $scope.clearSearch = function() {
+            $scope.filter.searchinput = '';
+            $scope.search();
+        };
+
+        $scope.changeList = function() {
+            fixSort();
+            $scope.load(1);
+        };
+
+        $scope.selectList = function(list) {
+            if( list === $scope.filter.list ) {
+                return;
+            }
+            $scope.filter.list = list;
+            $scope.changeList();
+        };
+
+        $scope.emptyTitle = function() {
+            if( $scope.filter.search && $scope.filter.list === 'all' ) {
+                return 'WB_EmptySearch';
+            }
+            return {all: 'WB_NoResults', subscribed: 'WB_EmptySubscribed', mine: 'WB_EmptyMine'}[$scope.filter.list];
+        };
+
+        $scope.changeSort = function() {
+            $scope.load(1);
+        };
+
+        $scope.goToPage = function(page) {
+            if( page < 1 || page > $scope.numpages || page === $scope.filter.page || $scope.loading ) {
+                return;
+            }
+            $scope.load(page);
+        };
+
+        // Subscribing
+        $scope.isSubscribed = function(item) {
+            return item.state === 'subscribed' || item.state === 'downloading' || item.state === 'installed' || item.state === 'rejected';
+        };
+
+        $scope.toggleSubscription = function(item, $event) {
+            if( $event ) {
+                $event.stopPropagation();
+            }
+            if( $scope.isSubscribed(item) ) {
+                workshopbrowser.unsubscribe(item.id);
+                item.state = 'none';
+            } else {
+                workshopbrowser.subscribe(item.id);
+                item.state = 'subscribed';
+            }
+        };
+
+        $scope.stateLabel = function(item) {
+            switch( item.state ) {
+                case 'downloading': return 'WB_State_Downloading';
+                case 'installed': return 'WB_State_Installed';
+                case 'subscribed': return 'WB_State_Subscribed';
+                case 'rejected': return 'WB_State_Rejected';
+                default: return '';
+            }
+        };
+
+        $scope.stateIcon = function(item) {
+            return {downloading: 'download', installed: 'check', subscribed: 'clock', rejected: 'block'}[item.state] || '';
+        };
+
+        // Longer text of the state, in the details
+        $scope.stateText = function(item) {
+            return {
+                downloading: 'WB_StateText_Downloading',
+                installed: 'WB_StateText_Installed',
+                subscribed: 'WB_StateText_Subscribed',
+                rejected: 'WB_StateText_Rejected',
+            }[item.state] || '';
+        };
+
+        // Details
+        $scope.showDetails = function(item) {
+            $scope.selected = item;
+        };
+
+        $scope.closeDetails = function() {
+            $scope.selected = null;
+        };
+
+        $scope.openItemPage = function(item) {
+            if( 'workshop' in window ) {
+                workshop.openitem(item.id);
+            }
+        };
+
+        // Formatting
+        $scope.rating = function(item) {
+            var votes = item.votesup + item.votesdown;
+            return votes > 0 ? Math.round(100 * item.votesup / votes) : null;
+        };
+
+        $scope.ratingClass = function(item) {
+            var rating = $scope.rating(item);
+            return rating >= 70 ? 'ws-ok' : (rating >= 40 ? '' : 'ws-error');
+        };
+
+        $scope.formatSize = function(bytes) {
+            if( !bytes ) {
+                return '-';
+            }
+            if( bytes < 1024 * 1024 ) {
+                return Math.max(1, Math.round(bytes / 1024)) + ' KB';
+            }
+            return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+        };
+
+        $scope.formatDate = function(timestamp) {
+            return timestamp ? new Date(timestamp * 1000).toLocaleDateString([], {day: 'numeric', month: 'short', year: 'numeric'}) : '-';
+        };
+
+        // A map that is still being published from the publish page, shown above the maps
+        // {mapname, title, publishedfileid, progress}, and its result once finished {success, message}
+        $scope.upload = null;
+        $scope.uploadResult = null;
+        if( 'workshop' in window ) {
+            // Called from Python, outside of the angular digest cycle
+            workshop.sethandler({
+                OnPublishProgress: function(status, processed, total) {
+                    $timeout(function() {
+                        if( $scope.upload ) {
+                            $scope.upload.progress = total > 0 ? Math.round(100 * processed / total) : 0;
+                        }
+                    });
+                },
+                OnReviewProgress: function() {},
+                OnPublishFinished: function(success, publishedfileid, message) {
+                    $timeout(function() {
+                        if( $scope.upload ) {
+                            $scope.uploadResult = {success: success, message: message, publishedfileid: publishedfileid};
+                        }
+                    });
+                },
+            });
+            workshop.getpublishstate(function(upload) {
+                $timeout(function() {
+                    if( upload ) {
+                        upload.progress = upload.total > 0 ? Math.round(100 * upload.processed / upload.total) : 0;
+                    }
+                    $scope.upload = upload;
+                });
+            });
+        }
+
+        $scope.dismissUpload = function() {
+            $scope.upload = null;
+            $scope.uploadResult = null;
+        };
+
+        // Keeps subscription states and author names up to date
+        var stateUpdate = $interval(function() {
+            if( !$scope.items.length ) {
+                return;
+            }
+            var itemIds = $scope.items.map(function(item) { return item.id; });
+            var ownerIds = $scope.items.filter(function(item) { return !item.author; }).map(function(item) { return item.owner; });
+            workshopbrowser.getstates(itemIds, ownerIds, function(states, names) {
+                $timeout(function() {
+                    $scope.items.forEach(function(item) {
+                        var state = states[item.id];
+                        if( state ) {
+                            item.state = state.state;
+                            item.progress = state.progress;
+                            item.error = state.error;
+                        }
+                        if( !item.author && names[item.owner] ) {
+                            item.author = names[item.owner];
+                        }
+                    });
+                });
+            });
+        }, STATE_UPDATE_INTERVAL);
+
+        $scope.$on('$destroy', function() {
+            $interval.cancel(stateUpdate);
+        });
+
+        $scope.load(1);
+    }
+
+}
+
+menu_module.controller('WorkshopBrowseController', WorkshopBrowseController);
+
 // CONCATENATED MODULE: ./app/js/menu/_index.js
+
 
 
 
@@ -18436,6 +20737,7 @@ function ChatlobbyServiceFactory($rootScope, $translate, $sanitize, $timeout, ga
         $timeout(() =>{
             this.history.push({
                 id:this.idcount,
+                time: new Date(),
                 text: text,
                 username: username+':',
                 steamid: usersteamid,
@@ -18569,10 +20871,18 @@ function ChatlobbyServiceFactory($rootScope, $translate, $sanitize, $timeout, ga
 
 lobby_module.factory('ChatlobbyService', ChatlobbyServiceFactory);
 
+// Seconds before searching the chat lobby again, after Steam couldn't list the lobbies or didn't answer
+var CHAT_RETRY_DELAY = 5;
+var CHAT_SEARCH_TIMEOUT = 15;
+
 /*@ngInject*/
-function chat_lobby_service_chatlobby($rootScope, ChatlobbyService, $translate) {
+function chat_lobby_service_chatlobby($rootScope, ChatlobbyService, $translate, $timeout) {
     var GlobalChatService = function(/*broadcastname*/) {
         ChatlobbyService.apply(this, arguments);
+        // In the chat lobby, and searching for it
+        this.joined = false;
+        this.searching = false;
+        this.retryTimer = null;
     };
 
     GlobalChatService.prototype = new ChatlobbyService();
@@ -18587,17 +20897,70 @@ function chat_lobby_service_chatlobby($rootScope, ChatlobbyService, $translate) 
     ;
     GlobalChatService.prototype.ingameStateChanged = function(event, ingame/*, ishosting, isoffline*/) {
         if( ingame ) {
+            this.stopSearching();
+            this.joined = false;
             this.lobbybinding.leavelobby();
         } else {
             this.findAndJoinLobby();
         }
     };
 
+    GlobalChatService.prototype.OnJoinOrCreateLobby = function() {
+        ChatlobbyService.prototype.OnJoinOrCreateLobby.apply(this, arguments);
+        this.joined = true;
+    };
+
+    // Creating or joining failed: search again later
+    GlobalChatService.prototype.OnCreateLobbyFailed = function() {
+        ChatlobbyService.prototype.OnCreateLobbyFailed.apply(this, arguments);
+        this.joined = false;
+        this.retryLater();
+    };
+
+    GlobalChatService.prototype.stopSearching = function() {
+        this.searching = false;
+        if( this.retryTimer ) {
+            $timeout.cancel(this.retryTimer);
+            this.retryTimer = null;
+        }
+    };
+
+    GlobalChatService.prototype.retryLater = function() {
+        var _self = this;
+        this.stopSearching();
+        this.retryTimer = $timeout(function() {
+            _self.retryTimer = null;
+            _self.findAndJoinLobby();
+        }, CHAT_RETRY_DELAY * 1000);
+    };
+
     GlobalChatService.prototype.findAndJoinLobby = function() {
         var lobbybinding = this.lobbybinding;
+        if( this.searching || this.joined ) {
+            return;
+        }
+        this.stopSearching();
+        this.searching = true;
 
         var _self = this;
-        lobbybinding.listlobbies(function(chatLobbies) {
+        // Steam may not answer at all, search again then
+        var searchTimeout = $timeout(function() {
+            if( _self.searching ) {
+                _self.retryLater();
+            }
+        }, CHAT_SEARCH_TIMEOUT * 1000);
+
+        lobbybinding.listlobbies(function(chatLobbies, failed) {
+            $timeout.cancel(searchTimeout);
+            if( !_self.searching ) {
+                return;
+            }
+            _self.searching = false;
+            // Steam couldn't list the lobbies: try again, creating a lobby now would make a second chat lobby
+            if( failed ) {
+                _self.retryLater();
+                return;
+            }
             if( chatLobbies.length === 0 ) {
                 lobbybinding.createlobby('Global Chat Lobby');
             } else {
@@ -18608,6 +20971,19 @@ function chat_lobby_service_chatlobby($rootScope, ChatlobbyService, $translate) 
             });
 
         });
+    };
+
+    // Not in the chat lobby: say so and join it, instead of sending to no lobby
+    GlobalChatService.prototype.sendChatMessage = function(/*text*/) {
+        if( !this.joined ) {
+            var _self = this;
+            $translate('Chat_NotConnected').then(function(notConnected) {
+                _self.OnLobbyChatMsg("", notConnected);
+            });
+            this.findAndJoinLobby();
+            return;
+        }
+        ChatlobbyService.prototype.sendChatMessage.apply(this, arguments);
     };
 
     var globalChatInstance = new GlobalChatService('globalchat');
@@ -18682,7 +21058,7 @@ lobby_module.controller('GameLobbyChatController', GameLobbyChatController);
             if( this.isoffline ) {
                 $location.path('/Singleplayer');
             } else {
-                $location.path('/Multiplayer');
+                $location.path('/OnlineGames');
             }
         } else if( state === 'joining' ) {
             $location.path('/Gamelobby');
@@ -18789,8 +21165,8 @@ lobby_module.factory('gamelobbymanager', game_lobby_manager_service_gamelobbyman
 class game_lobby_player_list_controller_GamelobbyPlayerListController {
     /*@ngInject*/
     constructor($scope, gamelobbymanager, $translate) {
-        $scope.unknownPlayerAvatar = __webpack_require__(26);
-        $scope.crownImg = __webpack_require__(27);
+        $scope.unknownPlayerAvatar = __webpack_require__(25);
+        $scope.crownImg = __webpack_require__(26);
 
         $scope.teamSlots = [];
         $scope.availablefactions = [];
@@ -18828,9 +21204,63 @@ class game_lobby_player_list_controller_GamelobbyPlayerListController {
 		};
 		
 		$scope.isPlayerReady = function(){
-			return $scope.isPlayerReadyByID($scope.localslotid); 
+			return $scope.isPlayerReadyByID($scope.localslotid);
 		}
-		
+
+        $scope.hasLocalSlot = function() {
+            return $scope.localslotid !== undefined && $scope.localslotid !== null;
+        };
+
+        $scope.toggleReady = function() {
+            if( !$scope.hasLocalSlot() ) {
+                return;
+            }
+            $scope.updatePlayerData('ready', $scope.isPlayerReady() ? '0' : '1', $scope.localslotid);
+        };
+
+        $scope.numSlots = function() {
+            return $scope.slots ? $scope.slots.length : 0;
+        };
+
+        $scope.numFilledSlots = function(slots) {
+            return (slots || []).filter(function(slot) { return slot.type === 'player'; }).length;
+        };
+
+        $scope.connectionClass = function(slot) {
+            var member = slot.player ? $scope.lobbymembers[slot.player.steamid] : undefined;
+            if( !member || member.connectstate === undefined ) {
+                return '';
+            }
+            return member.connectstate ? 'lb-conn-good' : 'lb-conn-bad';
+        };
+
+        // Same rule as IsEverybodyReady in the Python lobby: CPUs are always ready
+        $scope.isEverybodyReady = function() {
+            return ($scope.slots || []).every(function(slot) {
+                return slot.type !== 'player' || slot.iscpu || $scope.isPlayerReadyByID(slot.slotid);
+            });
+        };
+
+        // Explains why the game can't be launched yet, as translation key. Other problems, like not
+        // enough players for the game mode, are reported in the lobby chat when launching.
+        $scope.launchHint = function() {
+            if( $scope.state !== 'lobbying' || !$scope.lobbytype || $scope.lobbytype.value === 'offline' ) {
+                return '';
+            }
+            var localReady = !$scope.hasLocalSlot() || $scope.isPlayerReady();
+            if( !$scope.islobbyowner ) {
+                return localReady ? 'GL_HintWaitingForHost' : 'GL_HintReadyUpForHost';
+            }
+            if( !localReady ) {
+                return 'GL_HintReadyUp';
+            }
+            return $scope.isEverybodyReady() ? '' : 'GL_HintWaitingForPlayers';
+        };
+
+        $scope.canLaunch = function() {
+            return $scope.state === 'lobbying' && !$scope.launchHint();
+        };
+
         $scope.updateFromSlotSettings = function(settings) {
             if( !angular_default.a.equals($scope.availablefactions, settings.availablefactions ) ) {
                 $scope.availablefactions = settings.availablefactions;
@@ -18865,23 +21295,20 @@ class game_lobby_player_list_controller_GamelobbyPlayerListController {
                             }
                         }
                     }
-                    curSlots.push({
-                        slotid: slot.slotid,
-                        team: slot.team
-                    });
+                    curSlots.push(slot);
                     if( i === slots.length -1 || (i < slots.length -1 && slot.team !== slots[i+1].team) ) {
                         teamSlots.push({
                             'header' : slot.team === 0 ? translations.GL_FreeForAll : translations.GL_Team + ' ' + (slot.team - 1),
+                            'team' : slot.team,
                             'slots' : curSlots,
                         });
                         curSlots = [];
                     }
                 }
-                
+
+                // The slots are tracked by id in the view, so only changed slots are redrawn
                 $scope.slots = slots;
-                if( !angular_default.a.equals($scope.teamSlots, teamSlots) ) {
-                    $scope.teamSlots = teamSlots;
-                }
+                $scope.teamSlots = teamSlots;
             });
             
         };
@@ -18908,21 +21335,197 @@ lobby_module.controller('GamelobbyPlayerListController', game_lobby_player_list_
 
 
 
+
+var STANDARD_TEAM_SETUPS = ['1vs1', '2vs2', '3vs3', '4vs4'];
+
+// Translation keys for the common custom field values, other values are shown capitalized
+var VALUE_LABELS = {
+    'no': 'GL_ModOff',
+    'yes': 'GL_ModOn',
+    'inverted': 'GL_ModInverted',
+};
+
+// Custom fields that can be turned off ("no") and on ("yes") are modifiers, shown in the
+// modifiers panel. Other custom fields, like the Overrun difficulty, are game settings.
+function isModifierField(field) {
+    var values = field.values || [];
+    return values[0] === 'no' && values.indexOf('yes') !== -1;
+}
+
 class game_lobby_settings_controller_GamelobbySettingsController {
     /*@ngInject*/
-    constructor($scope, gamelobbymanager) {
+    constructor($scope, $window, $filter, gamelobbymanager) {
         $scope.availablemodes = [];
         $scope.availablemaps = [];
         $scope.availableteamsetups = [];
         $scope.customfields = {};
-        
+        $scope.settingFields = [];
+        $scope.modifierFields = [];
+
         $scope.mode = undefined;
         $scope.map = undefined;
         $scope.teamsetup = undefined;
         $scope.selectedCustomFields = {};
         $scope.minimapsrc = '';
+        $scope.mapname = '';
+        $scope.mapstatus = undefined;
+        $scope.mapworkshop = null;
+        $scope.mapwaiting = [];
+        $scope.minimapurl = '';
         
+        // Overview of the map, or the Workshop preview image if the map has no overview (yet)
+        function updateMinimapUrl() {
+            if( $scope.minimapsrc ) {
+                $scope.minimapurl = $scope.minimapsrc + '.vtf';
+            } else {
+                $scope.minimapurl = $scope.mapworkshop ? $scope.mapworkshop.previewurl : '';
+            }
+        }
+
+        $scope.subscribeWorkshopMap = function() {
+            gamelobby.subscribeWorkshopMap();
+        };
+
+        $scope.openWorkshopPage = function() {
+            if( $scope.mapworkshop && 'workshop' in window ) {
+                window.workshop.openitem($scope.mapworkshop.id);
+            }
+        };
+
+        $scope.teamSetupOptions = [];
+        $scope.modifiersOpen = false;
+        $scope.modifiersStyle = {};
+
+        $scope.teamSetupLabel = teamSetupLabel;
+
+        // The common team setups are always shown, the ones the map doesn't support are disabled
+        $scope.buildTeamSetupOptions = function(supportedmodes) {
+            var ids = supportedmodes.indexOf('FFA') !== -1 ? ['FFA'] : [];
+            STANDARD_TEAM_SETUPS.concat(supportedmodes).forEach(function(id) {
+                if( ids.indexOf(id) === -1 ) {
+                    ids.push(id);
+                }
+            });
+            return ids.map(function(id) {
+                return {id: id, label: $scope.teamSetupLabel(id), supported: supportedmodes.indexOf(id) !== -1};
+            });
+        };
+
+        $scope.selectTeamSetup = function(option) {
+            if( !$scope.islobbyowner || !option.supported || $scope.isPlayerReady() ) {
+                return;
+            }
+            if( !$scope.teamsetup || $scope.teamsetup.id !== option.id ) {
+                $scope.updateSetting('teamsetup', option.id);
+            }
+        };
+
+        // Custom fields: game settings and modifiers
+        $scope.buildCustomFieldLists = function() {
+            var fields = Object.keys($scope.customfields || {}).map(function(id) {
+                var field = $scope.customfields[id];
+                return {id: id, name: field.name || id, values: field.values || []};
+            });
+            $scope.settingFields = fields.filter(function(field) { return !isModifierField(field); });
+            $scope.modifierFields = fields.filter(isModifierField).sort(function(a, b) {
+                return a.name.localeCompare(b.name);
+            });
+            if( !$scope.modifierFields.length ) {
+                $scope.closeModifiers();
+            }
+        };
+
+        $scope.valueLabel = function(value) {
+            if( value === undefined || value === null ) {
+                return '';
+            }
+            value = String(value);
+            return VALUE_LABELS[value] || value.charAt(0).toUpperCase() + value.slice(1);
+        };
+
+        $scope.canEditCustomFields = function() {
+            return $scope.islobbyowner && !$scope.isPlayerReady();
+        };
+
+        $scope.isModifierActive = function(field) {
+            var value = $scope.selectedCustomFields[field.id];
+            return !!value && value !== field.values[0];
+        };
+
+        $scope.activeModifiers = function() {
+            return $scope.modifierFields.filter($scope.isModifierActive);
+        };
+
+        // Active modifiers by name, with the value when it's not simply on ("Armor (Inverted)")
+        $scope.modifiersSummary = function() {
+            return $scope.activeModifiers().map(function(field) {
+                var value = $scope.selectedCustomFields[field.id];
+                return value === 'yes' ? field.name : field.name + ' (' + $filter('translate')($scope.valueLabel(value)) + ')';
+            }).join(', ');
+        };
+
+        $scope.setModifier = function(field, value) {
+            if( !$scope.canEditCustomFields() || $scope.selectedCustomFields[field.id] === value ) {
+                return;
+            }
+            $scope.selectedCustomFields[field.id] = value;
+            $scope.updateCustomField(field.id, value);
+        };
+
+        $scope.toggleModifier = function(field) {
+            $scope.setModifier(field, $scope.isModifierActive(field) ? field.values[0] : 'yes');
+        };
+
+        $scope.resetModifiers = function() {
+            $scope.activeModifiers().forEach(function(field) {
+                $scope.setModifier(field, field.values[0]);
+            });
+        };
+
+        // The panel opens to the left of the settings column, level with the modifiers row.
+        // It's fixed positioned, so the scrolling settings column doesn't cut it off.
+        var modifiersRow = null;
+
+        function positionModifiers() {
+            var row = modifiersRow.getBoundingClientRect();
+            var side = angular_default.a.element(modifiersRow).closest('.lb-side')[0].getBoundingClientRect();
+            $scope.modifiersStyle = {
+                right: ($window.innerWidth - side.left + 16) + 'px',
+                bottom: Math.max(16, $window.innerHeight - row.bottom) + 'px',
+            };
+        }
+
+        $scope.toggleModifiers = function(event) {
+            if( $scope.modifiersOpen ) {
+                $scope.closeModifiers();
+                return;
+            }
+            modifiersRow = event.currentTarget;
+            positionModifiers();
+            $scope.modifiersOpen = true;
+        };
+
+        $scope.closeModifiers = function() {
+            $scope.modifiersOpen = false;
+        };
+
+        function onWindowResize() {
+            if( $scope.modifiersOpen ) {
+                $scope.$apply(positionModifiers);
+            }
+        }
+        angular_default.a.element($window).on('resize', onWindowResize);
+        $scope.$on('$destroy', function() {
+            angular_default.a.element($window).off('resize', onWindowResize);
+        });
+
         $scope.updateGameInfoFromSettings = function(settings) {
+            // Shown while the map is not available yet, for example while downloading it from the Workshop
+            $scope.mapname = settings.map;
+            $scope.mapstatus = settings.mapstatus;
+            $scope.mapworkshop = settings.mapworkshop || null;
+            $scope.mapwaiting = settings.mapwaiting || [];
+
             // Update available settings if needed
             if( !angular_default.a.equals($scope.availablemodes, settings.availablemodes ) ) {
                 $scope.availablemodes = settings.availablemodes;
@@ -18932,16 +21535,17 @@ class game_lobby_settings_controller_GamelobbySettingsController {
             }
             if( !angular_default.a.equals($scope.customfields, settings.customfields ) ) {
                 $scope.customfields = settings.customfields;
+                $scope.buildCustomFieldLists();
             }
-            
+
             // Fix current selection if needed
             $scope.mode = $scope.fixSelectedDropdown(settings.mode, $scope.availablemodes);
             $scope.map = $scope.fixSelectedDropdown(settings.map, $scope.availablemaps);
-            
+
             for( var key in $scope.customfields ) {
                 $scope.selectedCustomFields[key] = $scope.fixSelectedArrayDropdown($scope.customfields[key].selectedvalue, $scope.customfields[key].values);
             }
-            
+
             if( settings.availablemaps && settings.availablemaps.hasOwnProperty(settings.map) ) {
                 var supportedmodes = [];
                 for( var i = 0; i < settings.availablemaps[settings.map].supportedmodes.length; i++ ) {
@@ -18953,15 +21557,22 @@ class game_lobby_settings_controller_GamelobbySettingsController {
                 }
                 $scope.availableteamsetups = supportedmodes;
                 $scope.teamsetup = $scope.fixSelectedDropdown(settings.teamsetup, $scope.availableteamsetups);
+                var teamSetupOptions = $scope.buildTeamSetupOptions(settings.availablemaps[settings.map].supportedmodes);
+                if( !angular_default.a.equals($scope.teamSetupOptions, teamSetupOptions) ) {
+                    $scope.teamSetupOptions = teamSetupOptions;
+                }
                 $scope.minimapsrc = settings.availablemaps[settings.map].overviewsrc;
+                updateMinimapUrl();
                 //console.log('map positions: ', settings.availablemaps[settings.map]['positioninfo']);
             } else {
                 $scope.availableteamsetups = [];
                 $scope.teamsetup = undefined;
+                $scope.teamSetupOptions = [];
                 $scope.minimapsrc = '';
+                updateMinimapUrl();
             }
         };
-        
+
         $scope.$on('gamelobby:settings', function(event, settings) {
             $scope.updateGameInfoFromSettings(settings);
         });
@@ -18973,6 +21584,7 @@ class game_lobby_settings_controller_GamelobbySettingsController {
 }
 
 lobby_module.controller('GamelobbySettingsController', game_lobby_settings_controller_GamelobbySettingsController);
+
 // CONCATENATED MODULE: ./app/js/lobby/game-lobby.controller.js
 
 
@@ -18980,7 +21592,7 @@ lobby_module.controller('GamelobbySettingsController', game_lobby_settings_contr
 
 class GamelobbyController {
     /*@ngInject*/
-    constructor($scope, gamelobbymanager, ngDialog) {
+    constructor($scope, $routeParams, gamelobbymanager, ngDialog, recent) {
         $scope.pageID = 'gamelobby';
         $scope.lobbyname = '';
         $scope.lobbytype = null;
@@ -19156,7 +21768,7 @@ class GamelobbyController {
         });
 
         if( gamelobbymanager.state === 'none' ) {
-            gamelobbymanager.createLobby();
+            gamelobbymanager.createLobby($routeParams.preset === 'last' ? recent.lastGame() : null);
         }
 
         if( gamelobbymanager.settings !== undefined ) {
@@ -19173,11 +21785,12 @@ lobby_module.controller('GamelobbyController', GamelobbyController);
 
 
 
+
 /**
  * Game Lobby factory.
  * @ngInject
  */
-function game_lobby_service_GamelobbyServiceFactory($rootScope, $location, $routeParams, ChatlobbyService, $translate) {
+function game_lobby_service_GamelobbyServiceFactory($rootScope, $location, $routeParams, ChatlobbyService, $translate, recent) {
     var GamelobbyService = function(/*broadcastname*/) {
         ChatlobbyService.apply(this, arguments);
         
@@ -19202,6 +21815,7 @@ function game_lobby_service_GamelobbyServiceFactory($rootScope, $location, $rout
         this.settings = {};
         this.slots = [];
         this.lobbyingstate_msg = null;
+        this.pendingPreset = null;
     };
     
     GamelobbyService.prototype.setState = function(state) {
@@ -19222,7 +21836,7 @@ function game_lobby_service_GamelobbyServiceFactory($rootScope, $location, $rout
             if( this.isoffline ) {
                 $location.path('/Singleplayer');
             } else {
-                $location.path('/Multiplayer');
+                $location.path('/OnlineGames');
             }
         } else if( state === 'joining' ) {
             $location.path('/Gamelobby');
@@ -19235,10 +21849,82 @@ function game_lobby_service_GamelobbyServiceFactory($rootScope, $location, $rout
         });
     };
     
-    GamelobbyService.prototype.createLobby = function() {
+    // A preset ("Host again" on the home page) holds the settings of an earlier game, applied
+    // once the lobby is created
+    GamelobbyService.prototype.createLobby = function(preset) {
         this.setState('creating');
         this.isoffline = $routeParams.lobbytype === 'offline';
+        this.pendingPreset = preset ? angular_default.a.copy(preset) : null;
         gamelobby.createlobby('New lobby', $routeParams.lobbytype);
+    };
+
+    // Applies one setting per lobby update, since the available maps depend on the mode and the
+    // team setups on the map. Settings that are no longer available are skipped.
+    GamelobbyService.prototype.applyPreset = function(settings) {
+        var preset = this.pendingPreset;
+        if( !preset || !settings.islobbyowner ) {
+            return;
+        }
+        if( preset.mode && settings.mode !== preset.mode && !preset.triedMode ) {
+            preset.triedMode = true;
+            if( settings.availablemodes && settings.availablemodes[preset.mode] ) {
+                this.setSetting('mode', preset.mode);
+                return;
+            }
+        }
+        if( preset.map && settings.map !== preset.map && !preset.triedMap ) {
+            preset.triedMap = true;
+            if( settings.availablemaps && settings.availablemaps[preset.map] ) {
+                this.setSetting('map', preset.map);
+                return;
+            }
+        }
+        if( preset.teamsetup && settings.teamsetup !== preset.teamsetup && !preset.triedTeamsetup ) {
+            preset.triedTeamsetup = true;
+            var map = settings.availablemaps ? settings.availablemaps[settings.map] : null;
+            if( map && map.supportedmodes.indexOf(preset.teamsetup) !== -1 ) {
+                this.setSetting('teamsetup', preset.teamsetup);
+                return;
+            }
+        }
+        this.pendingPreset = null;
+        var customfields = settings.customfields || {};
+        for( var key in preset.customfields || {} ) {
+            var field = customfields[key];
+            var value = preset.customfields[key];
+            if( field && field.selectedvalue !== value && field.values.indexOf(value) !== -1 ) {
+                this.setCustomField(key, value);
+            }
+        }
+    };
+
+    // Remembers the settings of a launched game for "Host again" on the home page
+    GamelobbyService.prototype.rememberGame = function() {
+        var settings = this.settings;
+        if( !settings || !settings.islobbyowner ) {
+            return;
+        }
+        var map = settings.availablemaps ? settings.availablemaps[settings.map] : null;
+        var mode = settings.availablemodes ? settings.availablemodes[settings.mode] : null;
+        var customfields = {};
+        var nummodifiers = 0;
+        for( var key in settings.customfields || {} ) {
+            var field = settings.customfields[key];
+            customfields[key] = field.selectedvalue;
+            if( field.values[0] === 'no' && field.selectedvalue !== 'no' ) {
+                nummodifiers++;
+            }
+        }
+        recent.setLastGame({
+            lobbytype: settings.lobbytype,
+            mode: settings.mode,
+            modename: mode ? mode.name : settings.mode,
+            map: settings.map,
+            overviewsrc: map ? map.overviewsrc : '',
+            teamsetup: settings.teamsetup,
+            customfields: customfields,
+            nummodifiers: nummodifiers,
+        });
     };
     
     GamelobbyService.prototype.joinLobby = function(lobbysteamid) {
@@ -19255,6 +21941,7 @@ function game_lobby_service_GamelobbyServiceFactory($rootScope, $location, $rout
     };
     
     GamelobbyService.prototype.launch = function() {
+        this.rememberGame();
         gamelobby.launch();
     };
     
@@ -19300,6 +21987,7 @@ function game_lobby_service_GamelobbyServiceFactory($rootScope, $location, $rout
     GamelobbyService.prototype.OnLobbyDataChanged = function(settings, lobbymembers, slots) {
         this.settings = settings;
         this.slots = slots;
+        this.applyPreset(settings);
         
         $rootScope.$apply(function() {
             $rootScope.$broadcast("gamelobby:settings", settings);
@@ -19331,7 +22019,7 @@ lobby_module.factory('gamelobbymanager', game_lobby_service_gamelobbymanager);
 class GlobalChatDirective {
     /*@ngInject*/
     constructor() {
-        this.template = __webpack_require__(28);
+        this.template = __webpack_require__(27);
         this.restrict = 'A';
     }
 
@@ -19376,7 +22064,7 @@ lobby_module.directive('globalChat',  () => new GlobalChatDirective());
  */
 function requisitionTimeChartDirective() {
     return {
-        template: __webpack_require__(29),
+        template: __webpack_require__(28),
         restrict: 'E',
         scope: {
             matchData: '='
@@ -19436,7 +22124,7 @@ charts_module.directive('requisitionTimeChart',  requisitionTimeChartDirective);
  */
 function resourceCollectionChartDirective() {
     return {
-        template: __webpack_require__(30),
+        template: __webpack_require__(29),
         restrict: 'E',
         scope: {
             matchData: '='
@@ -19473,7 +22161,7 @@ charts_module.directive('resourceCollectionChart',  resourceCollectionChartDirec
  */
 function resourcesSpentDetailChartDirective() {
     return {
-        template: __webpack_require__(31),
+        template: __webpack_require__(30),
         restrict: 'E',
         scope: {
             matchData: '=',
@@ -19549,7 +22237,7 @@ charts_module.directive('resourcesSpentDetailChart',  resourcesSpentDetailChartD
  */
 function resourcesSpentChartDirective() {
     return {
-        template: __webpack_require__(32),
+        template: __webpack_require__(31),
         restrict: 'E',
         scope: {
             matchData: '='
@@ -19626,7 +22314,7 @@ charts_module.directive('resourcesSpentChart',  resourcesSpentChartDirective);
  */
 function scoresChartDirective() {
     return {
-        template: __webpack_require__(33),
+        template: __webpack_require__(32),
         restrict: 'E',
         scope: {
             matchData: '='
@@ -19705,7 +22393,7 @@ charts_module.directive('scoresChart',  scoresChartDirective);
  */
 function timeChartDirective() {
     return {
-        template: __webpack_require__(34),
+        template: __webpack_require__(33),
         restrict: 'E',
         scope: {
             matchData: '='
@@ -19738,7 +22426,7 @@ charts_module.directive('timeCharts',  timeChartDirective);
  */
 function unitsChartDirective() {
     return {
-        template: __webpack_require__(35),
+        template: __webpack_require__(34),
         restrict: 'E',
         scope: {
             matchData: '='
@@ -19779,7 +22467,7 @@ charts_module.directive('unitsChart',  unitsChartDirective);
  */
 function MatchResultDirective(Restangular, $timeout) {
     return {
-        template: __webpack_require__(36),
+        template: __webpack_require__(35),
         restrict: 'E',
         scope: {
             'matchUuid': '='
@@ -19861,7 +22549,7 @@ matches_module.directive('matchResult',  MatchResultDirective);
  */
 function MatchHistoryDirective(Restangular) {
     return {
-        template: __webpack_require__(37),
+        template: __webpack_require__(36),
         restrict: 'E',
         scope: {
             'steamid': '='
@@ -19970,7 +22658,7 @@ matches_module.directive('matchHistory',  MatchHistoryDirective);
 
 
 
-__webpack_require__(38);
+__webpack_require__(37);
 
 function setup_low_res_support() {
     // Lazy fix for people with ant resolutions
@@ -19994,6 +22682,21 @@ function setup_low_res_support() {
     win.on('resize', onBodyResize);
     onBodyResize();
 }
+
+function setup_keyboard_focus() {
+    // Stand-in for :focus-visible (not in Chromium 63): only show focus rings while
+    // the keyboard is being used, so clicked buttons and tabs don't keep an outline
+    var root = document.documentElement;
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Tab') {
+            root.classList.add('keyboard-focus');
+        }
+    }, true);
+    document.addEventListener('mousedown', function() {
+        root.classList.remove('keyboard-focus');
+    }, true);
+}
+setup_keyboard_focus();
 
 // create and bootstrap application
 function init_mainmenu(translations, ui_settings) {
@@ -20020,15 +22723,15 @@ function init_mainmenu(translations, ui_settings) {
     // mount on window for testing
     window.app = angular_default.a.module('app', requires);
 
-    __webpack_require__(107);
+    __webpack_require__(105);
 
     angular_default.a.module('app').constant('AppSettings',
-        angular_default.a.merge(__webpack_require__(108), ui_settings)
+        angular_default.a.merge(__webpack_require__(106), ui_settings)
     );
 
-    angular_default.a.module('app').config(__webpack_require__(109));
+    angular_default.a.module('app').config(__webpack_require__(107));
 
-    angular_default.a.module('app').run(__webpack_require__(121));
+    angular_default.a.module('app').run(__webpack_require__(119));
 
     angular_default.a.bootstrap(document, ['app']);
 
@@ -20053,7 +22756,7 @@ window.init_mainmenu = init_mainmenu;
 
 
 /***/ }),
-/* 5 */
+/* 6 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/*!
@@ -30932,7 +33635,7 @@ return jQuery;
 
 
 /***/ }),
-/* 6 */
+/* 7 */
 /***/ (function(module, exports) {
 
 var g;
@@ -30959,7 +33662,7 @@ module.exports = g;
 
 
 /***/ }),
-/* 7 */
+/* 8 */
 /***/ (function(module, exports) {
 
 module.exports = function(module) {
@@ -30987,7 +33690,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 8 */
+/* 9 */
 /***/ (function(module, exports) {
 
 /**
@@ -67423,15 +70126,15 @@ $provide.value("$locale", {
 !window.angular.$$csp().noInlineStyle && window.angular.element(document.head).prepend('<style type="text/css">@charset "UTF-8";[ng\\:cloak],[ng-cloak],[data-ng-cloak],[x-ng-cloak],.ng-cloak,.x-ng-cloak,.ng-hide:not(.ng-hide-animate){display:none !important;}ng\\:form{display:block;}.ng-animate-shim{visibility:hidden;}.ng-anchor{position:absolute;}</style>');
 
 /***/ }),
-/* 9 */
+/* 10 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(10);
+__webpack_require__(11);
 module.exports = 'ngSanitize';
 
 
 /***/ }),
-/* 10 */
+/* 11 */
 /***/ (function(module, exports) {
 
 /**
@@ -68350,15 +71053,15 @@ angular.module('ngSanitize').filter('linky', ['$sanitize', function($sanitize) {
 
 
 /***/ }),
-/* 11 */
+/* 12 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(12);
+__webpack_require__(13);
 module.exports = 'ngAnimate';
 
 
 /***/ }),
-/* 12 */
+/* 13 */
 /***/ (function(module, exports) {
 
 /**
@@ -72636,15 +75339,15 @@ angular.module('ngAnimate', [], function initAngularHelpers() {
 
 
 /***/ }),
-/* 13 */
+/* 14 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(14);
+__webpack_require__(15);
 module.exports = 'ngRoute';
 
 
 /***/ }),
-/* 14 */
+/* 15 */
 /***/ (function(module, exports) {
 
 /**
@@ -73916,7 +76619,7 @@ function ngViewFillContentFactory($compile, $controller, $route) {
 
 
 /***/ }),
-/* 15 */
+/* 16 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/*!
@@ -77706,7 +80409,7 @@ return 'pascalprecht.translate';
 
 
 /***/ }),
-/* 16 */
+/* 17 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/*
@@ -78610,7 +81313,7 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_
 
 
 /***/ }),
-/* 17 */
+/* 18 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/**
@@ -78622,7 +81325,7 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_
   /* global define, require */
   // https://github.com/umdjs/umd/blob/master/templates/returnExports.js
   if (true) {
-    !(__WEBPACK_AMD_DEFINE_ARRAY__ = [__webpack_require__(1), __webpack_require__(0)], __WEBPACK_AMD_DEFINE_FACTORY__ = (factory),
+    !(__WEBPACK_AMD_DEFINE_ARRAY__ = [__webpack_require__(2), __webpack_require__(0)], __WEBPACK_AMD_DEFINE_FACTORY__ = (factory),
 				__WEBPACK_AMD_DEFINE_RESULT__ = (typeof __WEBPACK_AMD_DEFINE_FACTORY__ === 'function' ?
 				(__WEBPACK_AMD_DEFINE_FACTORY__.apply(exports, __WEBPACK_AMD_DEFINE_ARRAY__)) : __WEBPACK_AMD_DEFINE_FACTORY__),
 				__WEBPACK_AMD_DEFINE_RESULT__ !== undefined && (module.exports = __WEBPACK_AMD_DEFINE_RESULT__));
@@ -80071,7 +82774,7 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_
 
 
 /***/ }),
-/* 18 */
+/* 19 */
 /***/ (function(module, exports, __webpack_require__) {
 
 (function (factory) {
@@ -80080,7 +82783,7 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_
     // Node/CommonJS
     module.exports = factory(
       typeof angular !== 'undefined' ? angular : __webpack_require__(0),
-      typeof Chart !== 'undefined' ? Chart : __webpack_require__(19));
+      typeof Chart !== 'undefined' ? Chart : __webpack_require__(20));
   }  else if (typeof define === 'function' && define.amd) {
     // AMD. Register as an anonymous module.
     define(['angular', 'chart'], factory);
@@ -80452,7 +83155,7 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_
 
 
 /***/ }),
-/* 19 */
+/* 20 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/*!
@@ -80766,7 +83469,7 @@ var __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/*!
 			//Method for warning of errors
 			if (window.console && typeof window.console.warn === "function") console.warn(str);
 		},
-		amd = helpers.amd = ("function" === 'function' && __webpack_require__(20)),
+		amd = helpers.amd = ("function" === 'function' && __webpack_require__(21)),
 		//-- Math methods
 		isNumber = helpers.isNumber = function(n){
 			return !isNaN(parseFloat(n)) && isFinite(n);
@@ -84195,7 +86898,7 @@ var __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/*!
 
 
 /***/ }),
-/* 20 */
+/* 21 */
 /***/ (function(module, exports) {
 
 /* WEBPACK VAR INJECTION */(function(__webpack_amd_options__) {/* globals __webpack_amd_options__ */
@@ -84204,19 +86907,19 @@ module.exports = __webpack_amd_options__;
 /* WEBPACK VAR INJECTION */}.call(exports, {}))
 
 /***/ }),
-/* 21 */
+/* 22 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = "\t<div class=\"chat-messages\" id=\"chat-messages\">\r\n\t\t<section ng-repeat=\"line in chatHistory track by line.id\">\r\n\r\n\t\t\t<section class=\"chat-line\" ng-show=\"line.type == 'global'\">\r\n\t\t\t\t<strong ng-style=\"chatCtrl.getChatLineStyle(line.type)\" ng-bind-html=\"line.text\"></strong>\r\n\t\t\t</section>\r\n\r\n\t\t\t<section class=\"chat-line\" ng-show=\"line.type != 'global' \" ng-controller=\"dropdownController\">\r\n\t\t\t\t<img ng-show=\"line.type == 'admin'\" src=\"" + __webpack_require__(22) + "\" ng-tooltip=\"Vortal Storm Developer\"/>\r\n\t\t\t\t<img ng-show=\"line.icon != ''\" ng-src=\"{{line.icon}}\" ng-tooltip=\"{{line.icontooltip}}\"/>\r\n\t\t\t\t<div class=\"inner\">\r\n\t\t\t\t\t<ul class=\"chatdropdown noselect\" ng-show=\"isopen\" ng-mouseleave=\"closeDropdown()\">\r\n\t\t\t\t\t\t<li ng-style=\"chatCtrl.getChatLineStyle(line.type)\" ng-click=\"closeDropdown()\" ng-bind-html=\"line.username\"></li>\r\n\t\t\t\t\t\t<!--<li><span ng-click=\"closeDropdown();\">Invite</span></li>-->\r\n\t\t\t\t\t\t<li><a class=\"noselect\" href=\"http://steamcommunity.com/profiles/{{line.steamid}}\" ng-click=\"closeDropdown();\" >{{ 'Chat_OpenProfile' | translate }}</a></li>\r\n\t\t\t\t\t\t<li><a class=\"noselect\" ng-show=\"isUserMute(line.steamid);\" ng-click=\"unmuteUser(line.steamid); closeDropdown();\">{{ 'Chat_UnmutePlayer' | translate }}</a></li>\r\n\t\t\t\t\t\t<li><a class=\"noselect\" ng-hide=\"isUserMute(line.steamid) || isYourself(line.steamid)\" ng-click=\"muteUser(line.steamid); closeDropdown();\">{{ 'Chat_MutePlayer' | translate }}</a></li>\r\n\t\t\t\t\t</ul>\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<span ng-style=\"chatCtrl.getChatLineStyle(line.type)\" ng-click=\"openDropdown();\" ng-bind-html=\"line.username\"></span>\r\n\t\t\t\t<section ng-bind-html=\"line.text\"></section>\r\n\t\t\t</section>\r\n\r\n\t\t</section>\r\n\t</div>\r\n";
+module.exports = "\t<div class=\"chat-messages\" id=\"chat-messages\">\r\n\t\t<section ng-repeat=\"line in chatHistory track by line.id\">\r\n\r\n\t\t\t<section class=\"chat-line\" ng-show=\"line.type == 'global'\">\r\n\t\t\t\t<span class=\"chat-time\">{{ line.time | date:'HH:mm' }}</span>\r\n\t\t\t\t<strong class=\"selectable\" ng-style=\"chatCtrl.getChatLineStyle(line.type)\" ng-bind-html=\"line.text\"></strong>\r\n\t\t\t</section>\r\n\r\n\t\t\t<section class=\"chat-line\" ng-show=\"line.type != 'global' \" ng-controller=\"dropdownController\">\r\n\t\t\t\t<span class=\"chat-time\">{{ line.time | date:'HH:mm' }}</span>\r\n\t\t\t\t<img ng-show=\"line.type == 'admin'\" src=\"" + __webpack_require__(23) + "\" ng-tooltip=\"Vortal Storm Developer\"/>\r\n\t\t\t\t<img ng-show=\"line.icon != ''\" ng-src=\"{{line.icon}}\" ng-tooltip=\"{{line.icontooltip}}\"/>\r\n\t\t\t\t<div class=\"inner\">\r\n\t\t\t\t\t<ul class=\"chatdropdown noselect\" ng-show=\"isopen\" ng-mouseleave=\"closeDropdown()\">\r\n\t\t\t\t\t\t<li ng-style=\"chatCtrl.getChatLineStyle(line.type)\" ng-click=\"closeDropdown()\" ng-bind-html=\"line.username\"></li>\r\n\t\t\t\t\t\t<!--<li><span ng-click=\"closeDropdown();\">Invite</span></li>-->\r\n\t\t\t\t\t\t<li><a class=\"noselect\" href=\"http://steamcommunity.com/profiles/{{line.steamid}}\" ng-click=\"closeDropdown();\" >{{ 'Chat_OpenProfile' | translate }}</a></li>\r\n\t\t\t\t\t\t<li><a class=\"noselect\" ng-show=\"isUserMute(line.steamid);\" ng-click=\"unmuteUser(line.steamid); closeDropdown();\">{{ 'Chat_UnmutePlayer' | translate }}</a></li>\r\n\t\t\t\t\t\t<li><a class=\"noselect\" ng-hide=\"isUserMute(line.steamid) || isYourself(line.steamid)\" ng-click=\"muteUser(line.steamid); closeDropdown();\">{{ 'Chat_MutePlayer' | translate }}</a></li>\r\n\t\t\t\t\t</ul>\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<span class=\"chat-username\" ng-style=\"chatCtrl.getChatLineStyle(line.type)\" ng-click=\"openDropdown();\" ng-bind-html=\"line.username\"></span>\r\n\t\t\t\t<section class=\"selectable\" ng-bind-html=\"line.text\"></section>\r\n\t\t\t</section>\r\n\r\n\t\t</section>\r\n\t</div>\r\n";
 
 /***/ }),
-/* 22 */
+/* 23 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "7abfc31bda3ad285e51cb2e67e4ec62c.gif";
 
 /***/ }),
-/* 23 */
+/* 24 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/*! tether 1.4.7 */
@@ -86045,100 +88748,88 @@ return Tether;
 
 
 /***/ }),
-/* 24 */
-/***/ (function(module, exports, __webpack_require__) {
-
-module.exports = __webpack_require__.p + "52b5fba01046e0eabc01ecd316fde122.png";
-
-/***/ }),
 /* 25 */
-/***/ (function(module, exports) {
-
-module.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAH0CAYAAADFQEl4AAAACXBIWXMAAAsTAAALEwEAmpwYAAAKT2lDQ1BQaG90b3Nob3AgSUNDIHByb2ZpbGUAAHjanVNnVFPpFj333vRCS4iAlEtvUhUIIFJCi4AUkSYqIQkQSoghodkVUcERRUUEG8igiAOOjoCMFVEsDIoK2AfkIaKOg6OIisr74Xuja9a89+bN/rXXPues852zzwfACAyWSDNRNYAMqUIeEeCDx8TG4eQuQIEKJHAAEAizZCFz/SMBAPh+PDwrIsAHvgABeNMLCADATZvAMByH/w/qQplcAYCEAcB0kThLCIAUAEB6jkKmAEBGAYCdmCZTAKAEAGDLY2LjAFAtAGAnf+bTAICd+Jl7AQBblCEVAaCRACATZYhEAGg7AKzPVopFAFgwABRmS8Q5ANgtADBJV2ZIALC3AMDOEAuyAAgMADBRiIUpAAR7AGDIIyN4AISZABRG8lc88SuuEOcqAAB4mbI8uSQ5RYFbCC1xB1dXLh4ozkkXKxQ2YQJhmkAuwnmZGTKBNA/g88wAAKCRFRHgg/P9eM4Ors7ONo62Dl8t6r8G/yJiYuP+5c+rcEAAAOF0ftH+LC+zGoA7BoBt/qIl7gRoXgugdfeLZrIPQLUAoOnaV/Nw+H48PEWhkLnZ2eXk5NhKxEJbYcpXff5nwl/AV/1s+X48/Pf14L7iJIEyXYFHBPjgwsz0TKUcz5IJhGLc5o9H/LcL//wd0yLESWK5WCoU41EScY5EmozzMqUiiUKSKcUl0v9k4t8s+wM+3zUAsGo+AXuRLahdYwP2SycQWHTA4vcAAPK7b8HUKAgDgGiD4c93/+8//UegJQCAZkmScQAAXkQkLlTKsz/HCAAARKCBKrBBG/TBGCzABhzBBdzBC/xgNoRCJMTCQhBCCmSAHHJgKayCQiiGzbAdKmAv1EAdNMBRaIaTcA4uwlW4Dj1wD/phCJ7BKLyBCQRByAgTYSHaiAFiilgjjggXmYX4IcFIBBKLJCDJiBRRIkuRNUgxUopUIFVIHfI9cgI5h1xGupE7yAAygvyGvEcxlIGyUT3UDLVDuag3GoRGogvQZHQxmo8WoJvQcrQaPYw2oefQq2gP2o8+Q8cwwOgYBzPEbDAuxsNCsTgsCZNjy7EirAyrxhqwVqwDu4n1Y8+xdwQSgUXACTYEd0IgYR5BSFhMWE7YSKggHCQ0EdoJNwkDhFHCJyKTqEu0JroR+cQYYjIxh1hILCPWEo8TLxB7iEPENyQSiUMyJ7mQAkmxpFTSEtJG0m5SI+ksqZs0SBojk8naZGuyBzmULCAryIXkneTD5DPkG+Qh8lsKnWJAcaT4U+IoUspqShnlEOU05QZlmDJBVaOaUt2ooVQRNY9aQq2htlKvUYeoEzR1mjnNgxZJS6WtopXTGmgXaPdpr+h0uhHdlR5Ol9BX0svpR+iX6AP0dwwNhhWDx4hnKBmbGAcYZxl3GK+YTKYZ04sZx1QwNzHrmOeZD5lvVVgqtip8FZHKCpVKlSaVGyovVKmqpqreqgtV81XLVI+pXlN9rkZVM1PjqQnUlqtVqp1Q61MbU2epO6iHqmeob1Q/pH5Z/YkGWcNMw09DpFGgsV/jvMYgC2MZs3gsIWsNq4Z1gTXEJrHN2Xx2KruY/R27iz2qqaE5QzNKM1ezUvOUZj8H45hx+Jx0TgnnKKeX836K3hTvKeIpG6Y0TLkxZVxrqpaXllirSKtRq0frvTau7aedpr1Fu1n7gQ5Bx0onXCdHZ4/OBZ3nU9lT3acKpxZNPTr1ri6qa6UbobtEd79up+6Ynr5egJ5Mb6feeb3n+hx9L/1U/W36p/VHDFgGswwkBtsMzhg8xTVxbzwdL8fb8VFDXcNAQ6VhlWGX4YSRudE8o9VGjUYPjGnGXOMk423GbcajJgYmISZLTepN7ppSTbmmKaY7TDtMx83MzaLN1pk1mz0x1zLnm+eb15vft2BaeFostqi2uGVJsuRaplnutrxuhVo5WaVYVVpds0atna0l1rutu6cRp7lOk06rntZnw7Dxtsm2qbcZsOXYBtuutm22fWFnYhdnt8Wuw+6TvZN9un2N/T0HDYfZDqsdWh1+c7RyFDpWOt6azpzuP33F9JbpL2dYzxDP2DPjthPLKcRpnVOb00dnF2e5c4PziIuJS4LLLpc+Lpsbxt3IveRKdPVxXeF60vWdm7Obwu2o26/uNu5p7ofcn8w0nymeWTNz0MPIQ+BR5dE/C5+VMGvfrH5PQ0+BZ7XnIy9jL5FXrdewt6V3qvdh7xc+9j5yn+M+4zw33jLeWV/MN8C3yLfLT8Nvnl+F30N/I/9k/3r/0QCngCUBZwOJgUGBWwL7+Hp8Ib+OPzrbZfay2e1BjKC5QRVBj4KtguXBrSFoyOyQrSH355jOkc5pDoVQfujW0Adh5mGLw34MJ4WHhVeGP45wiFga0TGXNXfR3ENz30T6RJZE3ptnMU85ry1KNSo+qi5qPNo3ujS6P8YuZlnM1VidWElsSxw5LiquNm5svt/87fOH4p3iC+N7F5gvyF1weaHOwvSFpxapLhIsOpZATIhOOJTwQRAqqBaMJfITdyWOCnnCHcJnIi/RNtGI2ENcKh5O8kgqTXqS7JG8NXkkxTOlLOW5hCepkLxMDUzdmzqeFpp2IG0yPTq9MYOSkZBxQqohTZO2Z+pn5mZ2y6xlhbL+xW6Lty8elQfJa7OQrAVZLQq2QqboVFoo1yoHsmdlV2a/zYnKOZarnivN7cyzytuQN5zvn//tEsIS4ZK2pYZLVy0dWOa9rGo5sjxxedsK4xUFK4ZWBqw8uIq2Km3VT6vtV5eufr0mek1rgV7ByoLBtQFr6wtVCuWFfevc1+1dT1gvWd+1YfqGnRs+FYmKrhTbF5cVf9go3HjlG4dvyr+Z3JS0qavEuWTPZtJm6ebeLZ5bDpaql+aXDm4N2dq0Dd9WtO319kXbL5fNKNu7g7ZDuaO/PLi8ZafJzs07P1SkVPRU+lQ27tLdtWHX+G7R7ht7vPY07NXbW7z3/T7JvttVAVVN1WbVZftJ+7P3P66Jqun4lvttXa1ObXHtxwPSA/0HIw6217nU1R3SPVRSj9Yr60cOxx++/p3vdy0NNg1VjZzG4iNwRHnk6fcJ3/ceDTradox7rOEH0x92HWcdL2pCmvKaRptTmvtbYlu6T8w+0dbq3nr8R9sfD5w0PFl5SvNUyWna6YLTk2fyz4ydlZ19fi753GDborZ752PO32oPb++6EHTh0kX/i+c7vDvOXPK4dPKy2+UTV7hXmq86X23qdOo8/pPTT8e7nLuarrlca7nuer21e2b36RueN87d9L158Rb/1tWeOT3dvfN6b/fF9/XfFt1+cif9zsu72Xcn7q28T7xf9EDtQdlD3YfVP1v+3Njv3H9qwHeg89HcR/cGhYPP/pH1jw9DBY+Zj8uGDYbrnjg+OTniP3L96fynQ89kzyaeF/6i/suuFxYvfvjV69fO0ZjRoZfyl5O/bXyl/erA6xmv28bCxh6+yXgzMV70VvvtwXfcdx3vo98PT+R8IH8o/2j5sfVT0Kf7kxmTk/8EA5jz/GMzLdsAAAAgY0hSTQAAeiUAAICDAAD5/wAAgOkAAHUwAADqYAAAOpgAABdvkl/FRgAACOZJREFUeNrs1zEBAAAIwzDAv+dhgJsrkdCvnaQAAAA+jAQAAIABAQAADAgAAIABAQAADAgAAIABAQAADAgAAGBAAAAADAgAAGBAAAAADAgAAGBAAAAAAwIAAGBAAAAAAwIAAGBAAAAAAwIAABgQAAAAAwIAABgQAAAAAwIAABgQAADAgAAAABgQAADAgAAAABgQAADAgAAAAAYEAADAgAAAAAYEAADAgAAAAAYEAADAgAAAAAYEAAAwIAAAAAYEAAAwIAAAAAYEAAAwIAAAgAEBAAAwIAAAgAEBAAAwIAAAgAEBAAAMCAAAgAEBAAAMCAAAgAEBAAAMCAAAYEAAAAAMCAAAYEAAAAAMCAAAYEAAAAADAgAAYEAAAAADAgAAYEAAAAADAgAAYEAAAAADAgAAGBAAAAADAgAAGBAAAAADAgAAGBAAAMCAAAAAGBAAAMCAAAAAGBAAAMCAAAAABgQAAMCAAAAABgQAAMCAAAAABgQAADAgAAAABgQAADAgAAAABgQAADAgAACAAQEAADAgAACAAQEAADAgAACAAQEAAAyIBAAAgAEBAAAMCAAAgAEBAAAMCAAAgAEBAAAMCAAAYEAAAAAMCAAAYEAAAAAMCAAAYEAAAAADAgAAYEAAAAADAgAAYEAAAAADAgAAGBAAAAADAgAAGBAAAAADAgAAGBAAAMCAAAAAGBAAAMCAAAAAGBAAAMCAAAAABgQAAMCAAAAABgQAAMCAAAAABgQAAMCAAAAABgQAADAgAAAABgQAADAgAAAABgQAADAgAACAAQEAADAgAACAAQEAADAgAACAAQEAAAwIAACAAQEAAAwIAACAAQEAAAwIAABgQAAAAAwIAABgQAAAAAwIAABgQAAAAAMCAABgQAAAAAMCAABgQAAAAAMCAABgQAAAAAMCAAAYEAAAAAMCAAAYEAAAAAMCAAAYEAAAwIAAAAAYEAAAwIAAAAAYEAAAwIAAAAAGBAAAwIAAAAAGBAAAwIAAAAAGBAAAMCAAAAAGBAAAMCAAAAAGBAAAMCAAAIABAQAAMCAAAIABAQAAMCAAAIABAQAADIgEAACAAQEAAAwIAACAAQEAAAwIAACAAQEAAAwIAABgQAAAAAwIAABgQAAAAAwIAABgQAAAAAMCAABgQAAAAAMCAABgQAAAAAMCAAAYEAAAAAMCAAAYEAAAAAMCAAAYEAAAwIAAAAAYEAAAwIAAAAAYEAAAwIAAAAAGBAAAwIAAAAAGBAAAwIAAAAAGBAAAwIAAAAAGBAAAMCAAAAAGBAAAMCAAAAAGBAAAMCAAAIABAQAAMCAAAIABAQAAMCAAAIABAQAADAgAAIABAQAADAgAAIABAQAADAgAAGBAAAAADAgAAGBAAAAADAgAAGBAAAAAAwIAAGBAAAAAAwIAAGBAAAAAAwIAAGBAAAAAAwIAABgQAAAAAwIAABgQAAAAAwIAABgQAADAgAAAABgQAADAgAAAABgQAADAgAAAAAYEAADAgAAAAAYEAADAgAAAAAYEAAAwIAAAAAYEAAAwIAAAAAYEAAAwIAAAgAEBAAAwIAAAgAEBAAAwIAAAgAEBAAAMiAQAAIABAQAADAgAAIABAQAADAgAAIABAQAADAgAAGBAAAAADAgAAGBAAAAADAgAAGBAAAAAAwIAAGBAAAAAAwIAAGBAAAAAAwIAABgQAAAAAwIAABgQAAAAAwIAABgQAADAgAAAABgQAADAgAAAABgQAADAgAAAAAYEAADAgAAAAAYEAADAgAAAAAYEAADAgAAAAAYEAAAwIAAAAAYEAAAwIAAAAAYEAAAwIAAAgAEBAAAwIAAAgAEBAAAwIAAAgAEBAAAMCAAAgAEBAAAMCAAAgAEBAAAMCAAAYEAAAAAMCAAAYEAAAAAMCAAAYEAAAAADAgAAYEAAAAADAgAAYEAAAAADAgAAYEAAAAADAgAAGBAAAAADAgAAGBAAAAADAgAAGBAAAMCAAAAAGBAAAMCAAAAAGBAAAMCAAAAABgQAAMCAAAAABgQAAMCAAAAABgQAADAgAAAABgQAADAgAAAABgQAADAgAACAAQEAADAgAACAAQEAADAgAACAAQEAAAyIBAAAgAEBAAAMCAAAgAEBAAAMCAAAgAEBAAAMCAAAYEAAAAAMCAAAYEAAAAAMCAAAYEAAAAADAgAAYEAAAAADAgAAYEAAAAADAgAAGBAAAAADAgAAGBAAAAADAgAAGBAAAMCAAAAAGBAAAMCAAAAAGBAAAMCAAAAABgQAAMCAAAAABgQAAMCAAAAABgQAAMCAAAAABgQAADAgAAAABgQAADAgAAAABgQAADAgAACAAQEAADAgAACAAQEAADAgAACAAQEAAAwIAACAAQEAAAwIAACAAQEAAAwIAABgQAAAAAwIAABgQAAAAAwIAABgQAAAAAMCAABgQAAAAAMCAABgQAAAAAMCAABgQAAAAAMCAAAYEAAAAAMCAAAYEAAAAAMCAAAYEAAAwIAAAAAYEAAAwIAAAAAYEAAAwIAAAAAGBAAAwIAAAAAGBAAAwIAAAAAGBAAAMCAAAAAGBAAAMCAAAAAGBAAAMCAAAIABAQAAMCAAAIABAQAAMCAAAIABAQAADIgEAACAAQEAAAwIAACAAQEAAAwIAACAAQEAAAwIAABgQAAAAAwIAABgQAAAAAwIAABgQAAAAAMCAABgQAAAAAMCAABgQAAAAAMCAAAYEAAAAAMCAAAYEAAAAAMCAAAYEAAAwIAAAAAYEAAAwIAAAAAYEAAAwIAAAAAGBAAAwIAAAAAGBAAAwIAAAAAGBAAAwIAAAAAGBAAAMCAAAAAGBAAAMCAAAAAGBAAAMCAAAIABAQAAMCAAAIABAQAAMCAAAIABAQAADAgAAIABAQAADAgAAIABAQAADAgAAGBAAAAADAgAAGBAAAAADAgAAGBAAAAAAwIAAGBAAAAAAwIAAGBAAAAAAwIAAGBAAAAAAwIAABgQAAAAAwIAABgQAAAAAwIAABgQAADAgAAAABgQAADAgAAAAFwWAAD//wMA6qIG5R+3lOEAAAAASUVORK5CYII="
-
-/***/ }),
-/* 26 */
 /***/ (function(module, exports) {
 
 module.exports = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gODAK/9sAQwAGBAUGBQQGBgUGBwcGCAoQCgoJCQoUDg8MEBcUGBgXFBYWGh0lHxobIxwWFiAsICMmJykqKRkfLTAtKDAlKCko/9sAQwEHBwcKCAoTCgoTKBoWGigoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgo/8AAEQgAuAC4AwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A8CZt7FnJLE8k9zScelFFABx6UcelFFABx6UcelFFABx6UcelFFABx6UcelFFABx6UcelFFABx6UcelFFABx6UcelFFABx6UcelFFABx6UcelFFABx6UcelFFAFrSgG1O0U/dMyj9RRS6T/yFbL/rsn/oQooAq0lFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUtJRQAtFJS0AFFJRQBb0j/kLWX/XZP8A0IUUaR/yFrL/AK7J/wChCigCrSUUUAFFFFABRRRQAUUUUAFHp7+lKo3MFGST6V7b8MvgrJqcMWp+KS8Fu/KWq/K7j/aPYUAeKwQTXEgSGKSRyM7UUsf0q6dC1fGTpV+B15t3A/lX2vo3hzR9EgWHS9Ot7dB3VBuP1NaxGRyAe2PagD4Emhkgk8uaN4367WXaf1pmcivubWvDGi63bvDqWm206sOrRjI9weteEfEz4KTabDLqXhUyXFsoLSWjHLoB3U96APEKKUgqSGGCOCCMUlABRRS0AJS0UUAJS0UUAWtI/wCQtZf9dk/9CFFGk/8AIVsv+uyf+hCigCrSUtJQAUUUUAFFFFABR/n60UDrQB7F+z14Ii1vU5Nb1KISWVm22JGHDy/4AfrX04ehwMf0rkfhNpSaP8P9HgVcNJCJ3I7l+f5YrrXYIrMxwACSfSgCvqWo2ml2r3OoXEVvAoyXkOB/n/69cgPip4OFx5P9sw5ztDchfzr5u+K/jO68W+JLpxM40yByltED8pUEgsR3J657VxRGMgj60Afe1hfWmoWy3NhcRXED/deNsg1YwCSB0PUDpXxx8L/Hd74N1yJhK76XM4FzCSdpHALD0Izn3r7FikWWJZEIKEBlPqD0oA+aP2h/BEOj6jFr2mxbLW8YrOq9Fk68fX/GvGvyr7R+K2lprHw/1iB1DFIWlU/3SvzZ/Q18XCgApaSigAoopaAEpaSigC3pP/IVsv8Arsn/AKEKKNI/5C1l/wBdk/8AQhRQBVpKWkoAKKKKACiiigAooooA+oPD/wAZfCdloOm2k89yJoLaKJwIWI3KgB7e1O1r41eFZ9HvUs7i6+0PC4j/AHDD5sYHP1r5dooAOh6/Siilx8wU+oOPwoAdFG8sixxKXdyFVR1YntX3boFtJaaJY29wxaWGBFc+pCivnb9nzwEdX1JfEOqRf6Bav/o8bD/Wyjv9F/U19MA9Mc9+O5oAx/GLLH4S1ss2ALKYZ+sbD/CvhgV9b/HrxAmi+Arq2D4ur8iCNQe2csfyGPxr5I6UAFFFLQAUUlFABRRRQBb0j/kLWX/XZP8A0IUUaR/yFrL/AK7J/wChCigCrSUtJQAUUUUAFFFFABRRRQAUUUUAFdR8OfCFz408SQ6dAGS3X57qcD/Vx8/+PHGAPWucs7aa8uora1jMtxMwSNB1dicAfnX2V8LvBcPgrw2tmu19Qnw93KBkNJx8o9QoOAOhyT3oA6XTNPttL063sLCJYbSBPLRF6Kop+oXtvp1ncXt7KIraBDJJITjAHX+oqwefT0xnjrXzX+0F8QRql43hvSJlNlA3+lSKxPmyDjb7gdPegDhPif4yn8Z+IpLlspYxZjtoz/Ao7+7Hr+PtXH/hilyQeOPWk+lABRRRQAUUUUAFFLRQBa0n/kK2X/XZP/QhRRpP/IVsv+uyf+hCigCrSUtJQAUUUUAFFFFABRRRQAUUUUAeqfs36THqHxCF1KoIsLd7hc/3sqin6jcT+FfVR6dAAeK+bP2Wx/xVWr/9eX/tRK+k+o/xoA82+OfjaTwp4cW2sGKarqQaONh1iQD5n+vOAPfPavkxnZmLEtuJycnP4/WvZP2o5S3jLS4STtWwD5HqZGH/ALLXjNABwOnSiiigApaSloASiiigAopaKALWkf8AIVsv+uyf+hCijSP+QtZf9dk/9CFFAFWkpaSgAooooAKKKKACiiigAooooA7/AODvjaz8D6xfXl/BNOk9v5SiPjB3g9/YV6yf2gNC/wCgbe/mtfOukaPqOszSQ6VaS3UiLuYRrkgev61rHwN4m/6Al6B/1zoA1vjB4xtPGviK11DT7eWCKK1W3IkIJJDM2eP96uFq9q+lX+j3CQanaS2szKJFWQYJXJGfzFUaACiiigApaSloAKKKKACiiigC1pH/ACFrL/rsn/oQoo0j/kLWX/XZP/QhRQBUopaKAEopaSgAooooAKKWkoAKB1paTpQB7V+y4ceKNYHpZHH/AH8WvpUn1/nXyT8DvF2leD9d1C61uSaOGa18pDHGXOd4PT6CvZ/+F4eDP+fi9/8AAZqAPMf2oSD4503jppqDP/bWSvHa9E+OHivS/F/iezvtFeV7eKyWBjJHsO4SSHof94V53QAUUUtACUUtJQAUUUUAFFFFAFvSP+QtZf8AXZP/AEIUUaR/yFrL/rsn/oQooAq0lFFABRRRQAUUUtACUUUtACUUtJQAUUUUAFFFFABRS0UAJRRRQAUUUUAFFFFAFvSP+QrZf9dk/wDQhRRpH/IVsv8Arsn/AKEKKAKlFHPofyooAKKWkoAKWiigApKWkoAKKKKAClpKWgBKWkooAKKWkoAKKKKACiiigAooooAt6R/yFbL/AK7J/wChCijSQf7UssdfOT/0IUUATromoMoZYlwf+mq//FUf2HqP/PBf+/qf/FUUUAH9h6j/AM8F/wC/qf8AxVH9h6j/AM8F/wC/qf8AxVFFAB/Yeo/88F/7+p/8VR/Yeo/88F/7+p/8VRRQAf2HqP8AzwX/AL+p/wDFUf2HqP8AzwX/AL+p/wDFUUUAH9h6j/zwX/v6n/xVH9h6j/zwX/v6n/xVFFAB/Yeo/wDPBf8Av6n/AMVR/Yeo/wDPBf8Av6n/AMVRRQAf2HqP/PBf+/qf/FUf2HqP/PBf+/qf/FUUUAH9h6j/AM8F/wC/qf8AxVH9h6j/AM8F/wC/qf8AxVFFAB/Yeo/88E/7+p/8VR/Yeo/88E/7+p/8VRRQAf2HqP8AzwT/AL+p/wDFUf2HqP8AzwT/AL+p/wDFUUUAH9h6j/zwT/v6n/xVKND1H/ngv/f1P/iqKKAJrLSby2vYLiaILHHIGbbIpJ5HGAaKKKAP/9k="
 
 /***/ }),
-/* 27 */
+/* 26 */
 /***/ (function(module, exports) {
 
 module.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAACJSURBVHjaYvz//z8DJYCJgULAxMDAwMDIyIjVGYyMjP/xyTEwMDAwUsULlLiABVng////jMj8uEBdnHIwNtyAuEBduEKY5vZiRwZ0C2Byi9ZfRjUAphibZmxyMAMY////z8DIyPj/6ZE8kgJP2mYSw////xmpkw5GuAHwWCBH8////xkpzguAAQALL0fGMORiyAAAAABJRU5ErkJggg=="
 
 /***/ }),
-/* 28 */
+/* 27 */
 /***/ (function(module, exports) {
 
 module.exports = "<section id=\"chat-menu\" class=\"chat box box-right\" ng-if=\"!ingame\">\r\n\r\n\t<h1>{{ 'Chat_Global' | translate }}<span>{{ numcurplayers }} {{ 'Chat_PlayersOnline' | translate }}</span></h1>\r\n\r\n\t<chat-lines ng-controller=\"LobbyChatHistoryController as chatCtrl\" chat-service=\"chatlobby\"></chat-lines>\r\n\r\n\t<div class=\"chat-controls\" ng-controller=\"LobbySendChatController\" chat-service=\"chatlobby\">\r\n\t\t<form ng-submit=\"sendChat()\" class=\"chat-form\"><input type=\"text\" class=\"chat-input\" ng-model=\"text\" placeholder=\"[{{inputlanguage}}]\" /></form>\r\n\t\t<a href class=\"chat-send btn\" ng-click=\"sendChat()\">{{ 'Chat_Send' | translate }}</a>\r\n\t</div>\r\n\r\n</section>";
 
 /***/ }),
-/* 29 */
+/* 28 */
 /***/ (function(module, exports) {
 
 module.exports = "<h2>Requisition over time:</h2>\r\n<canvas id=\"line\" class=\"chart chart-line\" chart-data=\"resource_data\"\r\n  chart-labels=\"resource_labels\" chart-legend=\"true\" chart-series=\"resource_series\"\r\n  chart-click=\"onClick\" >\r\n</canvas>\r\n";
 
 /***/ }),
-/* 30 */
+/* 29 */
 /***/ (function(module, exports) {
 
 module.exports = "<h2>Total Requisition collected</h2>\r\n<canvas id=\"bar\" class=\"chart chart-bar\"\r\n  chart-data=\"data\" chart-labels=\"labels\" chart-series=\"series\">\r\n</canvas>\r\n";
 
 /***/ }),
-/* 31 */
+/* 30 */
 /***/ (function(module, exports) {
 
 module.exports = "<!--<h2>Resources spent Details - {{matchData.players[owner].name}}</h2>-->\r\n<canvas id=\"line\" class=\"chart chart-line\" chart-data=\"resource_data\"\r\n  chart-labels=\"resource_labels\" chart-legend=\"true\" chart-series=\"resource_series\"\r\n  chart-colours=\"player_colours\" chart-options=\"chart_options\" chart-click=\"onClick\" >\r\n</canvas>\r\n";
 
 /***/ }),
-/* 32 */
+/* 31 */
 /***/ (function(module, exports) {
 
 module.exports = "<!--<h2>Resources spent</h2>-->\r\n<canvas id=\"line\" class=\"chart chart-line\" chart-data=\"resource_data\"\r\n  chart-labels=\"resource_labels\" chart-legend=\"true\" chart-series=\"resource_series\"\r\n  chart-colours=\"player_colours\" chart-options=\"chart_options\" chart-click=\"onClick\" >\r\n</canvas>\r\n";
 
 /***/ }),
-/* 33 */
+/* 32 */
 /***/ (function(module, exports) {
 
 module.exports = "<table class=\"table-chart scores-chart\">\r\n    <tr>\r\n        <th>Team</th>\r\n        <th>Player</th>\r\n        <th>Resources</th>\r\n        <th>Army</th>\r\n        <!--<th>Structures</th>-->\r\n        <th>Technology</th>\r\n        <th>Overview</th>\r\n    </tr>\r\n\r\n    <tr ng-repeat=\"(id, scoreInfo) in scores\">\r\n        <td>{{scoreInfo.team}}</td>\r\n        <td>{{scoreInfo.name}}</td>\r\n        <td>{{scoreInfo.resources}}</td>\r\n        <td>{{scoreInfo.army}}</td>\r\n        <td>{{scoreInfo.technology}}</td>\r\n        <!--<td>0</td>-->\r\n        <td>{{scoreInfo.overview}}</td>\r\n    </tr>\r\n\r\n</table>\r\n";
 
 /***/ }),
-/* 34 */
+/* 33 */
 /***/ (function(module, exports) {
 
 module.exports = "<br />\r\n<select name=\"charts\" ng-model=\"data.selectedChart\">\r\n  <option value=\"resources_spent\">Spent Resources</option>\r\n  <option ng-repeat=\"(owner, id) in resource_spent_detail_charts\" value=\"{{id}}\">Spent Resources Details - {{matchData.players[owner].name}}</option>\r\n</select>\r\n\r\n\r\n<div ng-switch on=\"data.selectedChart\">\r\n    <resources-spent-chart match-data=\"matchData\" ng-switch-when=\"resources_spent\"></resources-spent-chart>\r\n</div>\r\n\r\n<div ng-repeat=\"(owner, id) in resource_spent_detail_charts\">\r\n    <resources-spent-detail-chart match-data=\"matchData\" owner=\"owner\" ng-show=\"data.selectedChart === id\"></resources-spent-chart>\r\n</div>\r\n";
 
 /***/ }),
-/* 35 */
+/* 34 */
 /***/ (function(module, exports) {
 
 module.exports = "<table class=\"table-chart units-chart\">\r\n    <tr>\r\n        <th>Team</th>\r\n        <th>Player</th>\r\n        <th>Units Trained</th>\r\n        <th>Units killed</th>\r\n        <th>Structures built</th>\r\n        <th>Structures Razed</th>\r\n    </tr>\r\n\r\n    <tr ng-repeat=\"(id, player) in matchData.players\">\r\n        <td>{{player.team}}</td>\r\n        <td>{{player.name}}</td>\r\n        <td>{{matchData.units_produced[id] || 0}}</td>\r\n        <td>{{matchData.units_killed[id] || 0}}</td>\r\n        <td>{{matchData.buildings_constructed[id] || 0}}</td>\r\n        <td>{{matchData.buildings_killed[id] || 0}}</td>\r\n    </tr>\r\n\r\n</table>\r\n";
 
 /***/ }),
-/* 36 */
+/* 35 */
 /***/ (function(module, exports) {
 
 module.exports = "<br />\r\n\r\n<div ng-if=\"matchData\">\r\n    <h1>{{matchData.map}} | {{durationMinutes}}:{{durationSeconds}}</h1>\r\n\r\n    <a class=\"btn\" href ng-click=\"selectChart('scores');\">{{ 'MA_Scores' | translate }}</a>\r\n    <a class=\"btn\" href ng-click=\"selectChart('units');\">{{ 'MA_Units' | translate }}</a>\r\n    <a class=\"btn\" href ng-click=\"selectChart('time_charts');\">{{ 'MA_Graphs' | translate }}</a>\r\n\r\n    <!--<a class=\"btn\" href ng-click=\"selectChart('resources_collected');\">Resources Collected</a>\r\n    <a class=\"btn\" href ng-click=\"selectChart('requisition_over_time');\">Requisition over time</a>-->\r\n\r\n    <div ng-switch=\"selectedChart\">\r\n        <scores-chart match-data=\"matchData\" ng-switch-when=\"scores\"></scores-chart>\r\n        <units-chart match-data=\"matchData\" ng-switch-when=\"units\"></units-chart>\r\n        <time-charts match-data=\"matchData\" ng-switch-when=\"time_charts\"></units-chart>\r\n        <resource-collection-chart match-data=\"matchData\" ng-switch-when=\"resources_collected\"></resource-collection-chart>\r\n        <requisition-time-chart match-data=\"matchData\" ng-switch-when=\"requisition_over_time\"></requisition-time-chart>\r\n    </div>\r\n</div>\r\n<div ng-if=\"!matchData\">\r\n<p>{{ 'MA_Fetching' | translate }}</p>\r\n</div>\r\n";
 
 /***/ }),
-/* 37 */
+/* 36 */
 /***/ (function(module, exports) {
 
 module.exports = "<div ng-if=\"!showMatchUuid\">\r\n  <h1>{{ 'MA_MatchHistory' | translate }}:</h1>\r\n  <ul >\r\n      <li ng-repeat=\"match in matchHistory.matches\">\r\n        {{ match.start_date }} - {{ match.mode }} - {{ match.map }} - {{ match.type }} - {{ match.end_state }} <a class=\"btn\" href ng-click=\"showMatchResult(match)\">Show</a>\r\n      </li>\r\n  </ul>\r\n  <a href ng-click=\"prevPage();\" ng-show=\"!busy && page > 1\" class=\"btn\">{{ 'Button_Previous' | translate }}</a>\r\n  <a href ng-click=\"nextPage();\" ng-show=\"!busy && page < (matchHistory.total / matchHistory.per_page)\" class=\"btn\">{{ 'Button_Next' | translate }}</a>\r\n</div>\r\n<div ng-if=\"showMatchUuid\">\r\n  <match-result match-uuid=showMatchUuid></match-result>\r\n  <br />\r\n  <a class=\"btn\" href ng-click=\"backToMatchHistory()\">{{ 'Button_Back' | translate }}</a>\r\n</div>\r\n";
 
 /***/ }),
-/* 38 */
+/* 37 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(39);
+var content = __webpack_require__(38);
 if(typeof content === 'string') content = [[module.i, content, '']];
 // add the styles to the DOM
-var update = __webpack_require__(105)(content, {});
+var update = __webpack_require__(103)(content, {});
 if(content.locals) module.exports = content.locals;
 // Hot Module Replacement
 if(false) {
@@ -86155,22 +88846,22 @@ if(false) {
 }
 
 /***/ }),
-/* 39 */
+/* 38 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var escape = __webpack_require__(40);
-exports = module.exports = __webpack_require__(41)(false);
+var escape = __webpack_require__(39);
+exports = module.exports = __webpack_require__(40)(false);
 // imports
 
 
 // module
-exports.push([module.i, "/*! normalize.css v1.1.3 | MIT License | git.io/normalize */\narticle, aside, details, figcaption, figure, footer, header, hgroup, main, nav, section, summary {\n  display: block; }\n\naudio, canvas, video {\n  display: inline-block;\n  *display: inline;\n  *zoom: 1; }\n\naudio:not([controls]) {\n  display: none;\n  height: 0; }\n\n[hidden] {\n  display: none; }\n\nhtml {\n  font-size: 100%;\n  -ms-text-size-adjust: 100%;\n  -webkit-text-size-adjust: 100%; }\n\nhtml, button, input, select, textarea {\n  font-family: sans-serif; }\n\nbody {\n  margin: 0; }\n\na:focus {\n  outline: thin dotted; }\n\na:active, a:hover {\n  outline: 0; }\n\nh1 {\n  font-size: 2em;\n  margin: .67em 0; }\n\nh2 {\n  font-size: 1.5em;\n  margin: .83em 0; }\n\nh3 {\n  font-size: 1.17em;\n  margin: 1em 0; }\n\nh4 {\n  font-size: 1em;\n  margin: 1.33em 0; }\n\nh5 {\n  font-size: .83em;\n  margin: 1.67em 0; }\n\nh6 {\n  font-size: .67em;\n  margin: 2.33em 0; }\n\nabbr[title] {\n  border-bottom: 1px dotted; }\n\nb, strong {\n  font-weight: bold; }\n\nblockquote {\n  margin: 1em 40px; }\n\ndfn {\n  font-style: italic; }\n\nhr {\n  -moz-box-sizing: content-box;\n  box-sizing: content-box;\n  height: 0; }\n\nmark {\n  background: #ff0;\n  color: #000; }\n\np, pre {\n  margin: 1em 0; }\n\ncode, kbd, pre, samp {\n  font-family: monospace,serif;\n  _font-family: 'courier new',monospace;\n  font-size: 1em; }\n\npre {\n  white-space: pre;\n  white-space: pre-wrap;\n  word-wrap: break-word; }\n\nq {\n  quotes: none; }\n\nq:before, q:after {\n  content: '';\n  content: none; }\n\nsmall {\n  font-size: 80%; }\n\nsub, sup {\n  font-size: 75%;\n  line-height: 0;\n  position: relative;\n  vertical-align: baseline; }\n\nsup {\n  top: -0.5em; }\n\nsub {\n  bottom: -0.25em; }\n\ndl, menu, ol, ul {\n  margin: 1em 0; }\n\ndd {\n  margin: 0 0 0 40px; }\n\nmenu, ol, ul {\n  padding: 0 0 0 40px; }\n\nnav ul, nav ol {\n  list-style: none;\n  list-style-image: none; }\n\nimg {\n  border: 0;\n  -ms-interpolation-mode: bicubic; }\n\nsvg:not(:root) {\n  overflow: hidden; }\n\nfigure {\n  margin: 0; }\n\nform {\n  margin: 0; }\n\nfieldset {\n  border: 1px solid silver;\n  margin: 0 2px;\n  padding: .35em .625em .75em; }\n\nlegend {\n  border: 0;\n  padding: 0;\n  white-space: normal;\n  *margin-left: -7px; }\n\nbutton, input, select, textarea {\n  font-size: 100%;\n  margin: 0;\n  vertical-align: baseline;\n  *vertical-align: middle; }\n\nbutton, input {\n  line-height: normal; }\n\nbutton, select {\n  text-transform: none; }\n\nbutton, html input[type=\"button\"], input[type=\"reset\"], input[type=\"submit\"] {\n  -webkit-appearance: button;\n  cursor: pointer;\n  *overflow: visible; }\n\nbutton[disabled], html input[disabled] {\n  cursor: default; }\n\ninput[type=\"checkbox\"], input[type=\"radio\"] {\n  box-sizing: border-box;\n  padding: 0;\n  *height: 13px;\n  *width: 13px; }\n\ninput[type=\"search\"] {\n  -webkit-appearance: textfield;\n  -moz-box-sizing: content-box;\n  -webkit-box-sizing: content-box;\n  box-sizing: content-box; }\n\ninput[type=\"search\"]::-webkit-search-cancel-button, input[type=\"search\"]::-webkit-search-decoration {\n  -webkit-appearance: none; }\n\nbutton::-moz-focus-inner, input::-moz-focus-inner {\n  border: 0;\n  padding: 0; }\n\ntextarea {\n  overflow: auto;\n  vertical-align: top; }\n\ntable {\n  border-collapse: collapse;\n  border-spacing: 0; }\n\nhtml, body, div, span, applet, object, iframe,\nh1, h2, h3, h4, h5, h6, p, blockquote, pre,\na, abbr, acronym, address, big, cite, code,\ndel, dfn, em, img, ins, kbd, q, s, samp,\nsmall, strike, strong, sub, sup, tt, var,\nb, u, i, center,\ndl, dt, dd, ol, ul, li,\nfieldset, form, label, legend,\ntable, caption, tbody, tfoot, thead, tr, th, td,\narticle, aside, canvas, details, embed,\nfigure, figcaption, footer, header, hgroup,\nmenu, nav, output, ruby, section, summary,\ntime, mark, audio, video {\n  margin: 0;\n  padding: 0;\n  border: 0;\n  font: inherit;\n  font-size: 100%;\n  vertical-align: baseline; }\n\nhtml {\n  line-height: 1; }\n\nol, ul {\n  list-style: none; }\n\ntable {\n  border-collapse: collapse;\n  border-spacing: 0; }\n\ncaption, th, td {\n  text-align: left;\n  font-weight: normal;\n  vertical-align: middle; }\n\nq, blockquote {\n  quotes: none; }\n  q:before, q:after, blockquote:before, blockquote:after {\n    content: \"\";\n    content: none; }\n\na img {\n  border: none; }\n\nelements-of-type(html5-block) {\n  display: block; }\n\n/* open-sans-300 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 300;\n  src: local(\"Open Sans Light\"), local(\"OpenSans-Light\"), url(" + escape(__webpack_require__(42)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(43)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-regular - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 400;\n  src: local(\"Open Sans Regular\"), local(\"OpenSans-Regular\"), url(" + escape(__webpack_require__(44)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(45)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-300italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 300;\n  src: local(\"Open Sans Light Italic\"), local(\"OpenSans-LightItalic\"), url(" + escape(__webpack_require__(46)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(47)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 400;\n  src: local(\"Open Sans Italic\"), local(\"OpenSans-Italic\"), url(" + escape(__webpack_require__(48)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(49)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-600 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 600;\n  src: local(\"Open Sans SemiBold\"), local(\"OpenSans-SemiBold\"), url(" + escape(__webpack_require__(50)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(51)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-700 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 700;\n  src: local(\"Open Sans Bold\"), local(\"OpenSans-Bold\"), url(" + escape(__webpack_require__(52)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(53)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-700italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 700;\n  src: local(\"Open Sans Bold Italic\"), local(\"OpenSans-BoldItalic\"), url(" + escape(__webpack_require__(54)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(55)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-600italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 600;\n  src: local(\"Open Sans SemiBold Italic\"), local(\"OpenSans-SemiBoldItalic\"), url(" + escape(__webpack_require__(56)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(57)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-800 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 800;\n  src: local(\"Open Sans ExtraBold\"), local(\"OpenSans-ExtraBold\"), url(" + escape(__webpack_require__(58)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(59)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-800italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 800;\n  src: local(\"Open Sans ExtraBold Italic\"), local(\"OpenSans-ExtraBoldItalic\"), url(" + escape(__webpack_require__(60)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(61)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-300 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: normal;\n  font-weight: 300;\n  src: local(\"Roboto Condensed Light\"), local(\"RobotoCondensed-Light\"), url(" + escape(__webpack_require__(62)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(63)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-regular - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: normal;\n  font-weight: 400;\n  src: local(\"Roboto Condensed\"), local(\"RobotoCondensed-Regular\"), url(" + escape(__webpack_require__(64)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(65)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-300italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: italic;\n  font-weight: 300;\n  src: local(\"Roboto Condensed Light Italic\"), local(\"RobotoCondensed-LightItalic\"), url(" + escape(__webpack_require__(66)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(67)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: italic;\n  font-weight: 400;\n  src: local(\"Roboto Condensed Italic\"), local(\"RobotoCondensed-Italic\"), url(" + escape(__webpack_require__(68)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(69)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-700 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: normal;\n  font-weight: 700;\n  src: local(\"Roboto Condensed Bold\"), local(\"RobotoCondensed-Bold\"), url(" + escape(__webpack_require__(70)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(71)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-700italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: italic;\n  font-weight: 700;\n  src: local(\"Roboto Condensed Bold Italic\"), local(\"RobotoCondensed-BoldItalic\"), url(" + escape(__webpack_require__(72)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(73)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-100 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 100;\n  src: local(\"Roboto Thin\"), local(\"Roboto-Thin\"), url(" + escape(__webpack_require__(74)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(75)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-300 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 300;\n  src: local(\"Roboto Light\"), local(\"Roboto-Light\"), url(" + escape(__webpack_require__(76)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(77)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-100italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 100;\n  src: local(\"Roboto Thin Italic\"), local(\"Roboto-ThinItalic\"), url(" + escape(__webpack_require__(78)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(79)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-300italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 300;\n  src: local(\"Roboto Light Italic\"), local(\"Roboto-LightItalic\"), url(" + escape(__webpack_require__(80)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(81)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-500 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 500;\n  src: local(\"Roboto Medium\"), local(\"Roboto-Medium\"), url(" + escape(__webpack_require__(82)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(83)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-regular - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 400;\n  src: local(\"Roboto\"), local(\"Roboto-Regular\"), url(" + escape(__webpack_require__(84)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(85)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-500italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 500;\n  src: local(\"Roboto Medium Italic\"), local(\"Roboto-MediumItalic\"), url(" + escape(__webpack_require__(86)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(87)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 400;\n  src: local(\"Roboto Italic\"), local(\"Roboto-Italic\"), url(" + escape(__webpack_require__(88)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(89)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-700 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 700;\n  src: local(\"Roboto Bold\"), local(\"Roboto-Bold\"), url(" + escape(__webpack_require__(90)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(91)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-900 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 900;\n  src: local(\"Roboto Black\"), local(\"Roboto-Black\"), url(" + escape(__webpack_require__(92)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(93)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-900italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 900;\n  src: local(\"Roboto Black Italic\"), local(\"Roboto-BlackItalic\"), url(" + escape(__webpack_require__(94)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(95)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-700italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 700;\n  src: local(\"Roboto Bold Italic\"), local(\"Roboto-BoldItalic\"), url(" + escape(__webpack_require__(96)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(97)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n.chart-legend,\n.bar-legend,\n.line-legend,\n.pie-legend,\n.radar-legend,\n.polararea-legend,\n.doughnut-legend {\n  list-style-type: none;\n  margin-top: 5px;\n  text-align: center;\n  /* NOTE: Browsers automatically add 40px of padding-left to all lists, so we should offset that, otherwise the legend is off-center */\n  -webkit-padding-start: 0;\n  /* Webkit */\n  -moz-padding-start: 0;\n  /* Mozilla */\n  padding-left: 0;\n  /* IE (handles all cases, really, but we should also include the vendor-specific properties just to be safe) */ }\n\n.chart-legend li,\n.bar-legend li,\n.line-legend li,\n.pie-legend li,\n.radar-legend li,\n.polararea-legend li,\n.doughnut-legend li {\n  display: inline-block;\n  white-space: nowrap;\n  position: relative;\n  margin-bottom: 4px;\n  border-radius: 5px;\n  padding: 2px 8px 2px 28px;\n  font-size: smaller;\n  cursor: default; }\n\n.chart-legend li span,\n.bar-legend li span,\n.line-legend li span,\n.pie-legend li span,\n.radar-legend li span,\n.polararea-legend li span,\n.doughnut-legend li span {\n  display: block;\n  position: absolute;\n  left: 0;\n  top: 0;\n  width: 20px;\n  height: 20px;\n  border-radius: 5px; }\n\n@-webkit-keyframes ngdialog-fadeout {\n  0% {\n    opacity: 1; }\n  100% {\n    opacity: 0; } }\n\n@keyframes ngdialog-fadeout {\n  0% {\n    opacity: 1; }\n  100% {\n    opacity: 0; } }\n\n@-webkit-keyframes ngdialog-fadein {\n  0% {\n    opacity: 0; }\n  100% {\n    opacity: 1; } }\n\n@keyframes ngdialog-fadein {\n  0% {\n    opacity: 0; }\n  100% {\n    opacity: 1; } }\n\n.ngdialog,\n.ngdialog *,\n.ngdialog *:before,\n.ngdialog *:after {\n  -webkit-box-sizing: border-box;\n  -moz-box-sizing: border-box;\n  box-sizing: border-box; }\n\n.ngdialog {\n  position: fixed;\n  overflow: auto;\n  -webkit-overflow-scrolling: touch;\n  z-index: 10000;\n  top: 0;\n  right: 0;\n  bottom: 0;\n  left: 0; }\n\n.ngdialog-overlay {\n  position: fixed;\n  background: rgba(0, 0, 0, 0.4);\n  top: 0;\n  right: 0;\n  bottom: 0;\n  left: 0;\n  -webkit-backface-visibility: hidden;\n  -webkit-animation: ngdialog-fadein 0.5s;\n  animation: ngdialog-fadein 0.5s; }\n\n.ngdialog.ngdialog-closing .ngdialog-overlay {\n  -webkit-backface-visibility: hidden;\n  -webkit-animation: ngdialog-fadeout 0.5s;\n  animation: ngdialog-fadeout 0.5s; }\n\n.ngdialog-content {\n  background: white;\n  -webkit-backface-visibility: hidden;\n  -webkit-animation: ngdialog-fadein 0.5s;\n  animation: ngdialog-fadein 0.5s; }\n\n.ngdialog.ngdialog-closing .ngdialog-content {\n  -webkit-backface-visibility: hidden;\n  -webkit-animation: ngdialog-fadeout 0.5s;\n  animation: ngdialog-fadeout 0.5s; }\n\n.ngdialog-close:before {\n  font-family: 'Helvetica', Arial, sans-serif;\n  content: '\\D7';\n  cursor: pointer; }\n\nbody.ngdialog-open {\n  overflow: hidden; }\n\n.ngdialog.ngdialog-theme-wars {\n  padding-bottom: 160px;\n  padding-top: 160px; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-content {\n  background: rgba(39, 39, 39, 0.95);\n  color: #cf880d;\n  font-family: 'Open Sans','Helvetica Neue',sans-serif;\n  font-weight: 600;\n  font-size: 2.1em;\n  line-height: 1.5;\n  margin: 0 auto;\n  max-width: 90%;\n  padding: 1em;\n  position: relative;\n  width: 80rem;\n  border-top: 0.4rem solid rgba(255, 255, 255, 0.2); }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-content h1,\n.ngdialog.ngdialog-theme-wars .ngdialog-content h2,\n.ngdialog.ngdialog-theme-wars .ngdialog-content h3,\n.ngdialog.ngdialog-theme-wars .ngdialog-content h4,\n.ngdialog.ngdialog-theme-wars .ngdialog-content h5,\n.ngdialog.ngdialog-theme-wars .ngdialog-content h6,\n.ngdialog.ngdialog-theme-wars .ngdialog-content p,\n.ngdialog.ngdialog-theme-wars .ngdialog-content ul,\n.ngdialog.ngdialog-theme-wars .ngdialog-content li {\n  color: inherit; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-close {\n  cursor: pointer;\n  position: absolute;\n  right: 0;\n  top: 0; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-close:before {\n  background: transparent;\n  color: #bbb;\n  content: \"\\D7\";\n  font-size: 26px;\n  font-weight: 400;\n  height: 30px;\n  line-height: 26px;\n  position: absolute;\n  right: 3px;\n  text-align: center;\n  top: 3px;\n  width: 30px; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-close:hover:before,\n.ngdialog.ngdialog-theme-wars .ngdialog-close:active:before {\n  color: #777; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-message {\n  margin-bottom: .5em; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-input {\n  margin-bottom: 1em; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-input textarea,\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"text\"],\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"password\"],\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"email\"],\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"url\"] {\n  background: #f0f0f0;\n  border: 0;\n  font-family: inherit;\n  font-size: inherit;\n  font-weight: inherit;\n  margin: 0 0 .25em;\n  min-height: 2.5em;\n  padding: .25em .67em;\n  width: 100%; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-input textarea:focus,\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"text\"]:focus,\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"password\"]:focus,\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"email\"]:focus,\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"url\"]:focus {\n  -webkit-box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.2);\n  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.2);\n  outline: none; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-buttons:after {\n  clear: both;\n  content: '';\n  display: table; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-button {\n  border: 0;\n  cursor: pointer;\n  float: right;\n  font-family: inherit;\n  font-size: .8em;\n  letter-spacing: .1em;\n  line-height: 1em;\n  margin: 0 0 0 .5em;\n  padding: .75em 2em;\n  text-transform: uppercase; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-button:focus {\n  -webkit-animation: ngdialog-pulse 1.1s infinite;\n  animation: ngdialog-pulse 1.1s infinite;\n  outline: none; }\n\n@media (max-width: 568px) {\n  .ngdialog.ngdialog-theme-wars .ngdialog-button:focus {\n    -webkit-animation: none;\n    animation: none; } }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-button.ngdialog-button-primary {\n  background: #3288e6;\n  color: #fff; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-button.ngdialog-button-secondary {\n  background: #e0e0e0;\n  color: #777; }\n\n*, *::before, *::after {\n  box-sizing: border-box; }\n\nbody, html {\n  height: 100%;\n  min-width: 1024px;\n  font-size: 10px;\n  line-height: 1;\n  overflow: hidden; }\n\na {\n  text-decoration: none; }\n\nbody {\n  background: black;\n  background-color: transparent;\n  /*background: url(../img/bg1.jpg);\r\n\tbackground-attachment: fixed;\r\n\tbackground-size: cover;*/\n  font-family: 'Open Sans'; }\n\n.linkDisabled {\n  cursor: not-allowed;\n  pointer-events: none;\n  background: #272727; }\n\n/* Scroll BAR*/\n::-webkit-scrollbar {\n  -webkit-border-image: url(" + escape(__webpack_require__(2)) + ") 0 2 0 2;\n  width: 15px;\n  height: 80px;\n  background-image: url(" + escape(__webpack_require__(2)) + ");\n  background-repeat: repeat; }\n\n::-webkit-scrollbar-button:vertical:decrement {\n  background-image: url(" + escape(__webpack_require__(98)) + ");\n  background-repeat: no-repeat;\n  background-position: 0px 0px, 0 0;\n  height: 15px; }\n\n::-webkit-scrollbar-button:vertical:decrement:active {\n  background-image: url(" + escape(__webpack_require__(99)) + ");\n  background-repeat: no-repeat;\n  background-position: 0 0, 0 0;\n  height: 15px; }\n\n::-webkit-scrollbar-button:vertical:increment {\n  background-image: url(" + escape(__webpack_require__(100)) + ");\n  background-repeat: no-repeat;\n  height: 15px;\n  border-top-width: 0;\n  background-position: 0 0, 0 0; }\n\n::-webkit-scrollbar-button:vertical:increment:active {\n  background-image: url(" + escape(__webpack_require__(101)) + ");\n  background-repeat: no-repeat;\n  height: 15px;\n  border-top-width: 0;\n  background-position: 0 0, 0 0; }\n\n::-webkit-scrollbar-track {\n  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.8);\n  background-color: #1a1a1a; }\n\n::-webkit-scrollbar-thumb:vertical {\n  -webkit-border-image: url(" + escape(__webpack_require__(102)) + ") 15 0 15 0;\n  border-color: transparent;\n  border-width: 15px 0;\n  min-height: 68px; }\n\n::-webkit-scrollbar-thumb:vertical:active {\n  -webkit-border-image: url(" + escape(__webpack_require__(103)) + ") 15 0 15 0;\n  border-color: transparent;\n  border-width: 15px 0;\n  min-height: 68px; }\n\n.select-style {\n  border: 1px solid rgba(255, 255, 255, 0.4);\n  overflow: hidden;\n  background: rgba(39, 39, 39, 0.8);\n  outline: none;\n  color: #cf880d;\n  padding: 0.2rem;\n  margin: 0.2rem;\n  cursor: pointer; }\n  .select-style:disabled {\n    color: rgba(255, 255, 255, 0.4); }\n  .select-style::after {\n    content: \">\";\n    transform: rotate(90deg);\n    color: #ffffff;\n    pointer-events: none;\n    position: absolute;\n    right: 0.8rem;\n    top: 0.4em; }\n\n.select-style select {\n  padding: 5px 8px;\n  width: 130%;\n  border: none;\n  box-shadow: none;\n  background: transparent;\n  -webkit-appearance: none; }\n\n#bg-overlay {\n  min-width: 1024px;\n  width: 100%;\n  height: 100%;\n  background: rgba(0, 0, 0, 0.2);\n  position: fixed; }\n\n.chat-line {\n  color: #ffffff;\n  font-size: 1.4rem; }\n  @media (max-width: 1180px) {\n    .chat-line {\n      font-size: 1.2rem; } }\n  .chat-line span:hover {\n    text-decoration: underline; }\n  .chat-line section {\n    padding: 0;\n    margin: 0;\n    display: inline;\n    word-wrap: break-word; }\n  .chat-line .chatdropdown {\n    top: 0.3rem;\n    position: absolute;\n    padding: 0;\n    display: inline;\n    text-decoration: none;\n    list-style: none; }\n    @media (max-width: 1180px) {\n      .chat-line .chatdropdown {\n        top: 0.3rem; } }\n    .chat-line .chatdropdown li {\n      float: none; }\n      .chat-line .chatdropdown li a {\n        text-decoration: none;\n        display: block;\n        color: #cfc2ae;\n        font-weight: bold;\n        background-color: rgba(0, 0, 0, 0.6);\n        padding: 1px 1px 1px 1px; }\n      .chat-line .chatdropdown li a:link {\n        color: #cfc2ae; }\n      .chat-line .chatdropdown li a:hover {\n        color: #cf880d; }\n      .chat-line .chatdropdown li a:visited {\n        color: #cfc2ae; }\n      .chat-line .chatdropdown li a:active {\n        color: #cfc2ae; }\n    .chat-line .chatdropdown li:first-child {\n      white-space: nowrap;\n      width: 100%;\n      display: inline;\n      background-color: rgba(0, 0, 0, 0.6); }\n  .chat-line .upwards li:nth-child(n+2) {\n    bottom: 270%; }\n\n#top-bar {\n  min-width: 1024px;\n  width: 100%;\n  background: rgba(39, 39, 39, 0.9);\n  position: relative;\n  overflow: hidden; }\n\n.left-float {\n  float: left; }\n\n.right-float {\n  float: right; }\n\n/* ng-Tooltip */\n.tooltip {\n  position: absolute;\n  color: #cf880d;\n  background: #111;\n  border-radius: 3px;\n  padding: 10px 16px;\n  display: inline-block;\n  opacity: 0.9;\n  font-size: 1.1rem;\n  line-height: 1.4rem;\n  font-family: 'Roboto';\n  z-index: 100;\n  max-width: 40rem; }\n\n.tooltip.ng-enter {\n  opacity: 0;\n  transition: opacity 1s; }\n\n.tooltip.ng-enter-active {\n  opacity: 0.9; }\n\n.tooltip-icon {\n  cursor: pointer; }\n\na#menu-logo {\n  margin: 1rem 0 0 2rem;\n  float: left;\n  opacity: 0.85;\n  transition: all .2s; }\n  a#menu-logo img {\n    float: left; }\n  a#menu-logo:hover {\n    opacity: 1; }\n  @media (max-width: 1180px) {\n    a#menu-logo {\n      width: 64px;\n      overflow: hidden; } }\n\n.inner {\n  width: 1200px;\n  margin: 0 auto;\n  max-width: 100%; }\n\n#main-menu {\n  margin: 0;\n  float: left; }\n  #main-menu li {\n    display: inline-block; }\n\n#swarm_keeper_bonus {\n  float: right;\n  margin-left: 1rem; }\n\n#dev-text {\n  color: red;\n  float: right;\n  font-size: 20px;\n  position: fixed;\n  right: 65px;\n  top: 0; }\n\n#player-info {\n  float: right;\n  color: #cfc2ae;\n  text-align: left;\n  font-size: 1.1rem;\n  height: 7.2rem;\n  line-height: 1.4rem;\n  font-family: 'Roboto';\n  text-transform: uppercase;\n  position: relative;\n  padding-right: 6.2rem;\n  padding-top: 1.6rem;\n  padding-left: 1rem; }\n  #player-info span {\n    color: #cf880d; }\n    #player-info span.player-name {\n      color: #ffffff;\n      font-size: 2.2rem;\n      line-height: 2.6rem;\n      text-transform: none;\n      display: block;\n      max-width: 20rem;\n      white-space: nowrap;\n      overflow: hidden;\n      text-overflow: ellipsis; }\n      @media (max-width: 1300px) {\n        #player-info span.player-name {\n          max-width: 15rem; } }\n  #player-info img {\n    position: absolute;\n    top: 1rem;\n    right: 0;\n    width: 5.2rem;\n    height: 5.2rem; }\n\nul {\n  margin: 0;\n  padding: 0; }\n  ul.menu {\n    margin: 0;\n    padding: 0;\n    list-style-type: none; }\n    ul.menu li {\n      margin: 0;\n      padding: 0; }\n  ul.submenu li {\n    margin-bottom: 1rem; }\n    ul.submenu li:last-of-type {\n      margin-bottom: 0; }\n  ul.submenu a {\n    display: block;\n    background: rgba(39, 39, 39, 0.8);\n    color: #cf880d;\n    border-left: 0.4rem solid #cf880d;\n    font-size: 2.8rem;\n    font-family: 'Roboto Condensed';\n    text-transform: uppercase;\n    line-height: 1.2;\n    padding: 1.6rem 2.4rem;\n    opacity: 0.8;\n    transition: all .2s; }\n    @media (max-width: 1180px) {\n      ul.submenu a {\n        font-size: 2.0rem; } }\n    @media (max-width: 1024px) {\n      ul.submenu a {\n        font-size: 1.2rem; } }\n    ul.submenu a p {\n      color: #cfc2ae;\n      font-size: 1.8rem;\n      line-height: 1.5;\n      margin: 0;\n      font-family: 'Open Sans';\n      text-transform: none;\n      transition: all .3s; }\n      @media (max-width: 1180px) {\n        ul.submenu a p {\n          font-size: 1.2rem; } }\n      @media (max-width: 1024px) {\n        ul.submenu a p {\n          font-size: 1.0rem; } }\n    ul.submenu a:hover {\n      background: #272727;\n      border-left: 1rem solid #cf880d;\n      opacity: 1; }\n      ul.submenu a:hover p {\n        color: #ffffff; }\n\na.menu-btn {\n  position: relative;\n  display: block;\n  font-family: 'Roboto Condensed';\n  font-size: 2.8rem;\n  line-height: 2.8rem;\n  padding: 2.2rem 0;\n  margin: 0 2rem;\n  text-transform: uppercase;\n  background: transparent;\n  color: #cfc2ae;\n  transition: all .4s; }\n  @media (max-width: 1600px) {\n    a.menu-btn {\n      max-width: 15rem;\n      overflow: hidden;\n      text-overflow: ellipsis;\n      white-space: nowrap; } }\n  a.menu-btn:hover {\n    color: #cf880d; }\n    a.menu-btn:hover::after {\n      width: 100%;\n      left: 0; }\n  a.menu-btn::after {\n    content: \"\";\n    position: absolute;\n    display: block;\n    top: 0;\n    left: 50%;\n    height: 100%;\n    width: 0;\n    border-bottom: 0.4rem solid #cf880d;\n    transition: all .4s; }\n\n#content, #gamelobby {\n  margin: 2rem auto 0;\n  width: 100%;\n  max-width: 1200px;\n  position: relative;\n  height: calc(100% - 11.2rem);\n  overflow: hidden; }\n\n#content-onlinegames main, #content-loadgame main {\n  height: 100%; }\n\n#content-onlinegames .gamesinprogress, #content-loadgame .gamesinprogress {\n  float: right;\n  color: rgba(255, 255, 255, 0.8);\n  font-size: 1.8rem; }\n\n#content-onlinegames .box-footer, #content-loadgame .box-footer {\n  padding: 0 2rem;\n  height: 50px;\n  background-color: #272727;\n  display: flex;\n  align-items: center;\n  justify-content: center; }\n  #content-onlinegames .box-footer .left-float, #content-loadgame .box-footer .left-float {\n    margin-right: auto; }\n  #content-onlinegames .box-footer .right-float, #content-loadgame .box-footer .right-float {\n    margin-left: auto; }\n\n#content-onlinegames {\n  overflow-y: hidden; }\n\n.content {\n  display: inline-block;\n  width: calc(1200px - 48rem);\n  height: 100%;\n  position: absolute;\n  top: 0;\n  left: 0;\n  z-index: 10;\n  overflow-y: auto;\n  overflow-x: hidden; }\n  @media (max-width: 1180px) {\n    .content {\n      width: calc(1200px - 51rem);\n      overflow-y: auto; } }\n  @media (max-width: 1024px) {\n    .content {\n      width: calc(1200px - 65rem); } }\n\n.content-full {\n  display: inline-block;\n  width: calc(1200px);\n  position: absolute;\n  top: 0;\n  left: 0; }\n\n.content-all.ng-enter {\n  -webkit-transition: opacity 0.18s ease-in 0.2s;\n  opacity: 0; }\n\n.content-all.ng-enter-active {\n  opacity: 1; }\n\n.content-all.ng-leave {\n  -webkit-transition: opacity 0.18s ease-out;\n  opacity: 1; }\n\n.content-all.ng-leave-active {\n  opacity: 0; }\n\n#chat-menu h1 {\n  color: #cf880d; }\n  #chat-menu h1 span {\n    float: right;\n    font-size: 1.4rem;\n    padding-top: 0.5rem; }\n    @media (max-width: 1180px) {\n      #chat-menu h1 span {\n        font-size: 1.0rem; } }\n\n#content-news {\n  display: block;\n  overflow-y: auto;\n  height: 100%; }\n  #content-news h1 {\n    color: #cf880d; }\n  #content-news section.post {\n    font-size: 1.4rem;\n    line-height: 2rem;\n    color: rgba(255, 255, 255, 0.8);\n    margin-bottom: 4rem; }\n    @media (max-width: 1180px) {\n      #content-news section.post {\n        font-size: 1.0rem; } }\n    #content-news section.post a {\n      color: #cf880d;\n      transition: all .2s; }\n      #content-news section.post a:hover {\n        color: #ffffff; }\n    #content-news section.post img {\n      max-width: 100%; }\n\n#content-news ul {\n  list-style-type: disc;\n  margin-left: 2em; }\n\nmain, .box {\n  display: block;\n  position: relative;\n  background: rgba(39, 39, 39, 0.8);\n  font-size: 2rem;\n  padding: 2rem;\n  color: #ffffff; }\n  @media (max-width: 1180px) {\n    main, .box {\n      font-size: 1.0rem; } }\n  main h1, .box h1 {\n    font-size: 2.4rem;\n    font-family: 'Roboto Condensed';\n    font-weight: 400;\n    line-height: 2.4rem;\n    padding: 1rem 2rem;\n    margin: -2rem -2rem 2rem;\n    background: rgba(39, 39, 39, 0.8);\n    border-bottom: 0.4rem solid rgba(255, 255, 255, 0.2);\n    color: rgba(255, 255, 255, 0.8);\n    text-transform: uppercase; }\n    #content-onlinegames main h1, #content-onlinegames .box h1 {\n      color: #cf880d; }\n    @media (max-width: 1180px) {\n      main h1, .box h1 {\n        font-size: 1.4rem; } }\n  main .box-header, .box .box-header {\n    margin: -2rem -2rem 2rem;\n    font-size: 2rem;\n    line-height: 3.6rem;\n    padding: 0 2rem;\n    color: #cf880d;\n    text-transform: uppercase;\n    background: rgba(39, 39, 39, 0.8);\n    border-bottom: 0.4rem solid rgba(255, 255, 255, 0.2);\n    font-family: 'Roboto Condensed'; }\n    @media (max-width: 1180px) {\n      main .box-header, .box .box-header {\n        font-size: 1.1rem; } }\n  main .box-footer, .box .box-footer {\n    position: absolute;\n    bottom: 0;\n    left: 0;\n    right: 0;\n    padding: 0 2rem 2rem; }\n  main.box-right, .box.box-right {\n    float: right;\n    width: 46rem; }\n\n.player-meta {\n  display: none; }\n\n#chat-global {\n  display: none; }\n\na.btn {\n  background: #cfc2ae;\n  color: #000000;\n  display: inline-block;\n  padding: 0 1rem;\n  height: 3.4rem;\n  margin-right: 1rem;\n  font-family: 'Roboto Condensed';\n  font-size: 2.2rem;\n  font-weight: 400;\n  letter-spacing: 0.08rem;\n  line-height: 3.4rem;\n  text-transform: uppercase;\n  opacity: 0.8;\n  transition: all .2s; }\n  @media (max-width: 1180px) {\n    a.btn {\n      font-size: 1.4rem;\n      height: 2.0rem;\n      line-height: 2.2rem;\n      padding: 0 0.5rem;\n      margin-right: 0.5rem; } }\n  a.btn:last-of-type {\n    margin-right: 0; }\n  a.btn:hover {\n    opacity: 1;\n    background: #856e46;\n    color: #ffffff; }\n  a.btn.btn-small {\n    font-size: 1.6rem;\n    letter-spacing: 0.05rem;\n    line-height: 2.6rem;\n    height: 2.6rem; }\n    @media (max-width: 1180px) {\n      a.btn.btn-small {\n        font-size: 0.7rem; } }\n    @media (max-width: 1180px) {\n      a.btn.btn-small {\n        font-size: 1.2rem;\n        letter-spacing: 0.05rem;\n        line-height: 2.2rem;\n        height: 2.2rem; } }\n  a.btn.btn-highlight {\n    background: #cf880d;\n    color: #000000;\n    opacity: 1; }\n    a.btn.btn-highlight:hover {\n      background: #cfc2ae; }\n    a.btn.btn-highlight.linkDisabled {\n      background: #9e9e9e; }\n\na.disabled {\n  background: #cfc2ae !important;\n  opacity: 0.15 !important;\n  color: #000000 !important;\n  cursor: default;\n  text-decoration: none; }\n  a.disabled:hover {\n    background: #cfc2ae !important;\n    color: #000000; }\n\n.dev-warning {\n  color: white;\n  background-color: red;\n  margin: 0;\n  padding: 5px; }\n\n#onlinelobbylist {\n  display: block;\n  overflow-y: scroll;\n  height: calc(100% - 100px); }\n  #onlinelobbylist ul.lobbylist li.lobby-header {\n    display: block;\n    font-size: 0;\n    padding: 0.1rem;\n    overflow: hidden;\n    margin-bottom: 0.6rem; }\n    #onlinelobbylist ul.lobbylist li.lobby-header div, #onlinelobbylist ul.lobbylist li.lobby-header a {\n      padding: 0 1rem;\n      line-height: 3.2rem;\n      font-size: 1.6rem;\n      display: inline-block;\n      vertical-align: top;\n      color: #cdcdcd;\n      text-overflow: ellipsis;\n      white-space: nowrap;\n      overflow: hidden; }\n      @media (max-width: 1180px) {\n        #onlinelobbylist ul.lobbylist li.lobby-header div, #onlinelobbylist ul.lobbylist li.lobby-header a {\n          font-size: 1.0rem; } }\n    #onlinelobbylist ul.lobbylist li.lobby-header .map-preview {\n      width: 3.2rem;\n      margin-right: 0.7rem; }\n      @media (max-width: 1180px) {\n        #onlinelobbylist ul.lobbylist li.lobby-header .map-preview {\n          width: 2.2rem; } }\n    #onlinelobbylist ul.lobbylist li.lobby-header .lobby-name {\n      width: 20rem;\n      margin-right: 2rem; }\n      @media (max-width: 1180px) {\n        #onlinelobbylist ul.lobbylist li.lobby-header .lobby-name {\n          width: 15rem;\n          margin-right: 0.7rem; } }\n    #onlinelobbylist ul.lobbylist li.lobby-header .lobby-map {\n      width: 18rem;\n      margin-right: 1.5rem; }\n      @media (max-width: 1180px) {\n        #onlinelobbylist ul.lobbylist li.lobby-header .lobby-map {\n          width: 12rem;\n          margin-right: 0.7rem; } }\n    #onlinelobbylist ul.lobbylist li.lobby-header .lobby-mode {\n      width: 12rem;\n      margin-right: 0.2rem; }\n  #onlinelobbylist ul.lobbylist li.lobby {\n    display: block;\n    font-size: 0;\n    padding: 0.9rem;\n    background: rgba(39, 39, 39, 0.8);\n    overflow: hidden;\n    margin-bottom: 0.6rem; }\n    #onlinelobbylist ul.lobbylist li.lobby:last-of-type {\n      margin-bottom: 0; }\n    #onlinelobbylist ul.lobbylist li.lobby div, #onlinelobbylist ul.lobbylist li.lobby a {\n      padding: 0 1rem;\n      line-height: 3.2rem;\n      font-size: 1.5rem;\n      display: inline-block;\n      vertical-align: top;\n      color: #cdcdcd;\n      text-overflow: ellipsis;\n      white-space: nowrap;\n      overflow: hidden; }\n      @media (max-width: 1180px) {\n        #onlinelobbylist ul.lobbylist li.lobby div, #onlinelobbylist ul.lobbylist li.lobby a {\n          font-size: 1.0rem; } }\n    #onlinelobbylist ul.lobbylist li.lobby .map-preview {\n      width: 3.2rem;\n      height: 3.2rem;\n      display: inline-block;\n      margin-right: 0.7rem; }\n      @media (max-width: 1180px) {\n        #onlinelobbylist ul.lobbylist li.lobby .map-preview {\n          width: 2.2rem;\n          height: 2.2rem; } }\n    #onlinelobbylist ul.lobbylist li.lobby .lobby-name {\n      width: 20rem;\n      margin-right: 2rem; }\n      @media (max-width: 1180px) {\n        #onlinelobbylist ul.lobbylist li.lobby .lobby-name {\n          width: 15rem;\n          margin-right: 0.7rem; } }\n    #onlinelobbylist ul.lobbylist li.lobby .lobby-map {\n      width: 18rem;\n      margin-right: 1.5rem; }\n      @media (max-width: 1180px) {\n        #onlinelobbylist ul.lobbylist li.lobby .lobby-map {\n          width: 12rem;\n          margin-right: 0.7rem; } }\n    #onlinelobbylist ul.lobbylist li.lobby .lobby-mode {\n      width: 12rem;\n      margin-right: 0.2rem; }\n    #onlinelobbylist ul.lobbylist li.lobby .lobby-join-btn {\n      color: #000000;\n      float: right;\n      width: 3.2rem;\n      height: 3.2rem;\n      background: no-repeat center/cover url(" + escape(__webpack_require__(104)) + ");\n      border-radius: 2px;\n      box-shadow: 1px 1px 1px 4px rgba(0, 0, 0, 0.1); }\n\n.gamelobby-lobbyname-input {\n  background-color: transparent;\n  border: 1px dashed #cf880d;\n  color: #cf880d;\n  padding: 2px 4px;\n  width: 45rem; }\n  @media (max-width: 1180px) {\n    .gamelobby-lobbyname-input {\n      width: 25rem; } }\n  .gamelobby-lobbyname-input:focus {\n    border: 0px; }\n\n#gamelobby-status {\n  display: block;\n  background: rgba(0, 0, 0, 0.2);\n  color: #cfc2ae;\n  font-size: 1.4rem;\n  line-height: 2rem;\n  font-family: 'Roboto';\n  text-transform: uppercase;\n  padding: 0.5rem 1rem;\n  margin-bottom: 1rem; }\n  @media (max-width: 1180px) {\n    #gamelobby-status {\n      font-size: 1.0rem;\n      padding: 0.2rem 0.5rem;\n      margin-bottom: 0.6rem; } }\n  #gamelobby-status span {\n    color: #ffffff; }\n    #gamelobby-status span.success {\n      color: #cf880d; }\n\n#playerlist {\n  display: block;\n  float: left;\n  height: 100%; }\n  #playerlist .box-header {\n    margin-bottom: 1rem; }\n  #playerlist h2.team-header {\n    text-transform: uppercase;\n    padding: 6px 0;\n    margin: 0 0 4px; }\n  #playerlist ul.playerlist {\n    overflow: auto;\n    height: calc(100% - 10rem); }\n    #playerlist ul.playerlist li.player {\n      display: block;\n      font-size: 0;\n      padding: 0.9rem;\n      background: rgba(39, 39, 39, 0.8);\n      overflow: hidden;\n      margin-bottom: 0.4rem; }\n      #playerlist ul.playerlist li.player.ready {\n        background: rgba(207, 136, 13, 0.8); }\n      @media (max-width: 1024px) {\n        #playerlist ul.playerlist li.player {\n          max-width: 1024px; } }\n      #playerlist ul.playerlist li.player .connection {\n        display: inline-block;\n        width: 3px;\n        height: 3.2rem;\n        margin-right: 2px; }\n      #playerlist ul.playerlist li.player .goodconn {\n        background-color: rgba(0, 255, 0, 0.5); }\n      #playerlist ul.playerlist li.player .badconn {\n        background-color: rgba(255, 0, 0, 0.5); }\n      #playerlist ul.playerlist li.player a, #playerlist ul.playerlist li.player select {\n        padding: 0 1rem;\n        line-height: 3.2rem;\n        height: 3.2rem;\n        font-size: 1.8rem;\n        display: inline-block;\n        vertical-align: top;\n        color: #cdcdcd;\n        margin-top: 0; }\n        #playerlist ul.playerlist li.player a:disabled, #playerlist ul.playerlist li.player select:disabled {\n          color: rgba(255, 255, 255, 0.4); }\n        @media (max-width: 1180px) {\n          #playerlist ul.playerlist li.player a, #playerlist ul.playerlist li.player select {\n            font-size: 1.0rem;\n            line-height: 2.2rem;\n            height: 2.2rem; } }\n      #playerlist ul.playerlist li.player img.steam-avatar {\n        display: inline-block;\n        margin-right: 1rem;\n        width: 3.2rem;\n        height: 3.2rem; }\n        @media (max-width: 1180px) {\n          #playerlist ul.playerlist li.player img.steam-avatar {\n            width: 2.2rem;\n            height: 2.2rem;\n            margin-right: 0.5rem; } }\n      #playerlist ul.playerlist li.player img.steam-avatar-host {\n        box-shadow: 0px 0px 5px white; }\n      #playerlist ul.playerlist li.player .player-name {\n        width: 22rem;\n        margin-right: 3rem; }\n      #playerlist ul.playerlist li.player .player-color {\n        width: 3.2rem;\n        height: 3.2rem;\n        background: rgba(255, 255, 255, 0.1);\n        margin-right: 3rem; }\n        @media (max-width: 1180px) {\n          #playerlist ul.playerlist li.player .player-color {\n            width: 2.2rem;\n            height: 2.2rem;\n            margin-right: 2rem; } }\n      #playerlist ul.playerlist li.player .player-color-select {\n        width: 3.2rem;\n        height: 3.2rem;\n        overflow: hidden;\n        background: rgba(255, 255, 255, 0.1);\n        outline: none;\n        color: #ffffff;\n        margin-right: 3rem; }\n        @media (max-width: 1180px) {\n          #playerlist ul.playerlist li.player .player-color-select {\n            width: 2.2rem;\n            height: 2.2rem;\n            margin-right: 0.5rem; } }\n      #playerlist ul.playerlist li.player .player-color-select select {\n        width: 130%;\n        border: none;\n        box-shadow: none;\n        background: transparent;\n        -webkit-appearance: none;\n        outline: none; }\n      #playerlist ul.playerlist li.player .player-faction {\n        width: 12rem;\n        margin-right: 1rem; }\n        @media (max-width: 1180px) {\n          #playerlist ul.playerlist li.player .player-faction {\n            width: 9rem;\n            margin-right: 1rem; } }\n      #playerlist ul.playerlist li.player .player-ready {\n        font-size: 2.4rem;\n        width: 3.2rem;\n        padding: 0;\n        border: 1px solid rgba(207, 194, 174, 0.5);\n        color: rgba(255, 255, 255, 0.1);\n        background: rgba(39, 39, 39, 0.2);\n        text-align: center;\n        float: right;\n        transition: all .2s; }\n        @media (max-width: 1180px) {\n          #playerlist ul.playerlist li.player .player-ready {\n            width: 2.2rem;\n            font-size: 1.4rem; } }\n        #playerlist ul.playerlist li.player .player-ready.checked {\n          color: #cf880d;\n          border-color: #cfc2ae;\n          background: rgba(39, 39, 39, 0.9); }\n    #playerlist ul.playerlist li.self .player-name, #playerlist ul.playerlist li.self .player-faction, #playerlist ul.playerlist li.self .player-team {\n      position: relative;\n      padding-right: 2.4rem;\n      white-space: nowrap;\n      overflow: hidden;\n      text-overflow: ellipsis;\n      transition: all .2s; }\n    #playerlist ul.playerlist li.self .player-ready:hover {\n      color: #cf880d;\n      border-color: #cfc2ae;\n      background: rgba(255, 255, 255, 0.1); }\n    #playerlist ul.playerlist li.self .player-color {\n      position: relative; }\n    #playerlist ul.playerlist li.self .player-name::before, #playerlist ul.playerlist li.self .player-faction::before, #playerlist ul.playerlist li.self .player-color::before, #playerlist ul.playerlist li.self .player-team::before {\n      position: absolute;\n      right: 1rem;\n      top: 1.2rem;\n      content: \" \";\n      width: 0;\n      height: 0;\n      border-left: 6px solid transparent;\n      border-right: 6px solid transparent;\n      border-top: 8px solid #cf880d;\n      transition: all .2s; }\n    #playerlist ul.playerlist li.self .player-name:hover, #playerlist ul.playerlist li.self .player-faction:hover, #playerlist ul.playerlist li.self .player-color:hover, #playerlist ul.playerlist li.self .player-team:hover {\n      background: rgba(255, 255, 255, 0.1);\n      color: #cf880d; }\n      #playerlist ul.playerlist li.self .player-name:hover::before, #playerlist ul.playerlist li.self .player-faction:hover::before, #playerlist ul.playerlist li.self .player-color:hover::before, #playerlist ul.playerlist li.self .player-team:hover::before {\n        border-top: 8px solid #ffffff; }\n    #playerlist ul.playerlist li.closed a {\n      color: rgba(255, 255, 255, 0.4); }\n    #playerlist ul.playerlist li.closed .player-ready {\n      color: rgba(255, 255, 255, 0.1);\n      border-color: rgba(255, 255, 255, 0.1); }\n\n#spectator-list {\n  padding-bottom: 2rem;\n  font-size: 1.4rem;\n  color: rgba(255, 255, 255, 0.4); }\n  @media (max-width: 1180px) {\n    #spectator-list {\n      font-size: 0.8rem;\n      padding-bottom: 1rem; } }\n  #spectator-list span {\n    color: rgba(255, 255, 255, 0.8); }\n\n#spectator-list a {\n  color: rgba(255, 255, 255, 0.4); }\n\n#gameinfo {\n  height: 35rem;\n  margin-bottom: 2rem;\n  overflow-y: scroll; }\n  #gameinfo .gameinfo-dropdown {\n    display: inline-block;\n    height: 2.2rem;\n    margin: 0; }\n  #gameinfo .info-container {\n    display: flex; }\n    #gameinfo .info-container .map-small {\n      width: 20rem;\n      height: 20rem;\n      margin: 0 2rem 0 0; }\n    #gameinfo .info-container ul {\n      width: calc(100% - 17rem);\n      flex: 1; }\n      #gameinfo .info-container ul li {\n        font-size: 1.6rem;\n        line-height: 2.2rem;\n        color: #cdcdcd;\n        font-weight: 400;\n        font-family: 'Open Sans'; }\n        #gameinfo .info-container ul li span.tooltip-icon {\n          text-transform: none;\n          color: #cf880d;\n          margin-left: 0.6rem; }\n        #gameinfo .info-container ul li span.gameinfo-heading {\n          font-size: 1.1rem;\n          line-height: 1.6rem;\n          display: block;\n          text-transform: uppercase;\n          font-family: Roboto;\n          color: rgba(255, 255, 255, 0.8); }\n        #gameinfo .info-container ul li span.gameinfo-text {\n          color: #cdcdcd;\n          font-size: 1.5rem;\n          line-height: 1.6rem;\n          margin: 0 0 0.4rem;\n          display: block;\n          padding: 0.2rem 0; }\n        #gameinfo .info-container ul li .gameinfo-input {\n          width: 90%;\n          background: rgba(39, 39, 39, 0.8);\n          border: 1px solid rgba(255, 255, 255, 0.4);\n          color: #cf880d;\n          padding: 2px 4px; }\n          #gameinfo .info-container ul li .gameinfo-input:focus {\n            border: 0px; }\n        #gameinfo .info-container ul li select.select-style {\n          display: inline-block;\n          width: 90%;\n          margin: 0 0 0.4rem;\n          font-size: 1.5rem;\n          line-height: 1.6rem;\n          padding: 0.2rem; }\n\n.chat, #chat, #chat-menu {\n  background: rgba(39, 39, 39, 0.8);\n  position: relative; }\n  .chat .box-header span.active, #chat .box-header span.active, #chat-menu .box-header span.active {\n    cursor: pointer; }\n  .chat .box-header span.disabled, #chat .box-header span.disabled, #chat-menu .box-header span.disabled {\n    color: rgba(255, 255, 255, 0.4); }\n  .chat .box-header span.inactive, #chat .box-header span.inactive, #chat-menu .box-header span.inactive {\n    color: rgba(255, 255, 255, 0.4);\n    font-weight: 300;\n    cursor: pointer; }\n    .chat .box-header span.inactive:hover, #chat .box-header span.inactive:hover, #chat-menu .box-header span.inactive:hover {\n      color: #deb062; }\n  .chat .chat-messages, #chat .chat-messages, #chat-menu .chat-messages {\n    height: calc(100% - 10rem);\n    overflow-y: auto;\n    overflow-x: hidden; }\n    @media (max-width: 1180px) {\n      .chat .chat-messages, #chat .chat-messages, #chat-menu .chat-messages {\n        height: calc(100% - 6rem); } }\n    .chat .chat-messages p, #chat .chat-messages p, #chat-menu .chat-messages p {\n      font-size: 1.4rem;\n      color: #cdcdcd; }\n      @media (max-width: 1180px) {\n        .chat .chat-messages p, #chat .chat-messages p, #chat-menu .chat-messages p {\n          font-size: 1.0rem; } }\n      .chat .chat-messages p span, #chat .chat-messages p span, #chat-menu .chat-messages p span {\n        color: #cf880d; }\n  .chat .chat-form, #chat .chat-form, #chat-menu .chat-form {\n    display: inline; }\n  .chat .chat-controls, #chat .chat-controls, #chat-menu .chat-controls {\n    position: absolute;\n    bottom: 2rem;\n    left: 2rem;\n    right: 2rem;\n    display: flex; }\n    @media (max-width: 1180px) {\n      .chat .chat-controls, #chat .chat-controls, #chat-menu .chat-controls {\n        left: 0.7rem;\n        bottom: 0.1rem;\n        right: 0.7rem; } }\n    .chat .chat-controls .chat-form, #chat .chat-controls .chat-form, #chat-menu .chat-controls .chat-form {\n      flex: 1; }\n    .chat .chat-controls input, #chat .chat-controls input, #chat-menu .chat-controls input {\n      display: inline-block;\n      width: 100%;\n      height: 3.4rem;\n      vertical-align: top;\n      line-height: 2rem;\n      background: #272727;\n      color: #ffffff;\n      font-size: 1.4rem;\n      border: 1px solid rgba(255, 255, 255, 0.4);\n      transition: all .2s;\n      padding: 0.6rem 1rem; }\n      @media (max-width: 1180px) {\n        .chat .chat-controls input, #chat .chat-controls input, #chat-menu .chat-controls input {\n          font-size: 1.0rem;\n          line-height: 1rem;\n          padding: 0.2rem 0.7rem;\n          height: 1.8rem;\n          vertical-align: bottom; } }\n      .chat .chat-controls input:focus, .chat .chat-controls input:hover, #chat .chat-controls input:focus, #chat .chat-controls input:hover, #chat-menu .chat-controls input:focus, #chat-menu .chat-controls input:hover {\n        border-color: #cfc2ae;\n        outline: 0; }\n    .chat .chat-controls .chat-send, #chat .chat-controls .chat-send, #chat-menu .chat-controls .chat-send {\n      float: right; }\n      @media (max-width: 1180px) {\n        .chat .chat-controls .chat-send, #chat .chat-controls .chat-send, #chat-menu .chat-controls .chat-send {\n          font-size: 1.0rem; } }\n  #gamelobby .chat, #gamelobby #chat, #gamelobby #chat-menu {\n    height: calc(100% - 37rem); }\n  #content .chat, #content #chat, #content #chat-menu {\n    height: 100%; }\n\n/*MISSION*/\n.textStyle {\n  font-size: 30px;\n  color: #FFFFF2;\n  /*text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);*/\n  text-shadow: 0 1px 3px #000000,\r 0 0 3px #000000;\n  -moz-user-select: none;\n  -webkit-user-select: none;\n  cursor: default;\n  overflow: hidden;\n  pointer-events: none; }\n\n.textStyleNav2 {\n  font-size: 15px;\n  color: #FFFFFF;\n  /*text-shadow:0 1px 1px rgba(0, 0, 0, 0.5);*/\n  text-shadow: 0 1px 2px #000000,\r 0 0 1px #000000;\n  cursor: default;\n  pointer-events: none; }\n\n#content_missions {\n  width: 100%;\n  display: none; }\n\n#mission_wrap {\n  position: absolute;\n  width: 100%;\n  top: 50px;\n  left: 0; }\n\n#mission_wrap_name {\n  text-align: center;\n  width: 100%;\n  margin: 0 auto;\n  margin-top: 350px; }\n\n#mission_wrap_description {\n  width: 50%;\n  margin: 0 auto;\n  margin-top: 10px;\n  background-color: rgba(208, 130, 20, 0.2);\n  border-radius: 5px; }\n  @media (max-width: 1180px) {\n    #mission_wrap_description {\n      font-size: 1.0rem; } }\n\n.mis_pic_left {\n  position: absolute;\n  left: 40px;\n  opacity: 0.45;\n  top: 25px;\n  width: 400px; }\n\n.mis_pic_mid {\n  position: absolute;\n  left: 0;\n  right: 0;\n  margin: auto;\n  width: 500px;\n  box-shadow: 0 0 30px #df9745; }\n\n.mis_pic_right {\n  position: absolute;\n  right: 40px;\n  opacity: 0.45;\n  top: 25px;\n  width: 400px; }\n\n.mis_right_arrow {\n  position: absolute;\n  right: 40px;\n  top: 50px; }\n\n.mis_left_arrow {\n  position: absolute;\n  left: 40px;\n  top: 50px; }\n\n#savedgameslist {\n  display: block;\n  height: calc(100% - 10.4rem);\n  overflow-y: auto; }\n  #savedgameslist ul.savedgames li.savedgame {\n    display: block;\n    cursor: hand;\n    font-size: 0;\n    padding: 0.9rem;\n    background: rgba(39, 39, 39, 0.8);\n    overflow: hidden;\n    margin-bottom: 0.6rem; }\n    #savedgameslist ul.savedgames li.savedgame:last-of-type {\n      margin-bottom: 0; }\n    #savedgameslist ul.savedgames li.savedgame div, #savedgameslist ul.savedgames li.savedgame a {\n      padding: 0 1rem;\n      line-height: 3.2rem;\n      font-size: 1.8rem;\n      display: inline-block;\n      vertical-align: top;\n      color: #cdcdcd;\n      text-overflow: ellipsis;\n      white-space: nowrap;\n      overflow: hidden; }\n      @media (max-width: 1180px) {\n        #savedgameslist ul.savedgames li.savedgame div, #savedgameslist ul.savedgames li.savedgame a {\n          font-size: 1.0rem; } }\n    #savedgameslist ul.savedgames li.savedgame .savedgame-name {\n      width: 100%;\n      margin-right: 2rem; }\n  #savedgameslist ul.savedgames li.selectedSavedGame {\n    background: #cf880d; }\n\n.noselect {\n  -webkit-touch-callout: none;\n  -webkit-user-select: none;\n  -khtml-user-select: none;\n  -moz-user-select: none;\n  -ms-user-select: none;\n  user-select: none;\n  cursor: default; }\n\n.inner {\n  position: relative;\n  height: auto;\n  padding: 0;\n  display: inline; }\n\n.table-chart {\n  width: 100%;\n  padding: 20px;\n  background-color: rgba(39, 39, 39, 0.6); }\n  .table-chart th, .table-chart td {\n    line-height: 1.5;\n    text-align: center; }\n", ""]);
+exports.push([module.i, "/*! normalize.css v1.1.3 | MIT License | git.io/normalize */\narticle, aside, details, figcaption, figure, footer, header, hgroup, main, nav, section, summary {\n  display: block; }\n\naudio, canvas, video {\n  display: inline-block;\n  *display: inline;\n  *zoom: 1; }\n\naudio:not([controls]) {\n  display: none;\n  height: 0; }\n\n[hidden] {\n  display: none; }\n\nhtml {\n  font-size: 100%;\n  -ms-text-size-adjust: 100%;\n  -webkit-text-size-adjust: 100%; }\n\nhtml, button, input, select, textarea {\n  font-family: sans-serif; }\n\nbody {\n  margin: 0; }\n\na:focus {\n  outline: thin dotted; }\n\na:active, a:hover {\n  outline: 0; }\n\nh1 {\n  font-size: 2em;\n  margin: .67em 0; }\n\nh2 {\n  font-size: 1.5em;\n  margin: .83em 0; }\n\nh3 {\n  font-size: 1.17em;\n  margin: 1em 0; }\n\nh4 {\n  font-size: 1em;\n  margin: 1.33em 0; }\n\nh5 {\n  font-size: .83em;\n  margin: 1.67em 0; }\n\nh6 {\n  font-size: .67em;\n  margin: 2.33em 0; }\n\nabbr[title] {\n  border-bottom: 1px dotted; }\n\nb, strong {\n  font-weight: bold; }\n\nblockquote {\n  margin: 1em 40px; }\n\ndfn {\n  font-style: italic; }\n\nhr {\n  -moz-box-sizing: content-box;\n  box-sizing: content-box;\n  height: 0; }\n\nmark {\n  background: #ff0;\n  color: #000; }\n\np, pre {\n  margin: 1em 0; }\n\ncode, kbd, pre, samp {\n  font-family: monospace,serif;\n  _font-family: 'courier new',monospace;\n  font-size: 1em; }\n\npre {\n  white-space: pre;\n  white-space: pre-wrap;\n  word-wrap: break-word; }\n\nq {\n  quotes: none; }\n\nq:before, q:after {\n  content: '';\n  content: none; }\n\nsmall {\n  font-size: 80%; }\n\nsub, sup {\n  font-size: 75%;\n  line-height: 0;\n  position: relative;\n  vertical-align: baseline; }\n\nsup {\n  top: -0.5em; }\n\nsub {\n  bottom: -0.25em; }\n\ndl, menu, ol, ul {\n  margin: 1em 0; }\n\ndd {\n  margin: 0 0 0 40px; }\n\nmenu, ol, ul {\n  padding: 0 0 0 40px; }\n\nnav ul, nav ol {\n  list-style: none;\n  list-style-image: none; }\n\nimg {\n  border: 0;\n  -ms-interpolation-mode: bicubic; }\n\nsvg:not(:root) {\n  overflow: hidden; }\n\nfigure {\n  margin: 0; }\n\nform {\n  margin: 0; }\n\nfieldset {\n  border: 1px solid silver;\n  margin: 0 2px;\n  padding: .35em .625em .75em; }\n\nlegend {\n  border: 0;\n  padding: 0;\n  white-space: normal;\n  *margin-left: -7px; }\n\nbutton, input, select, textarea {\n  font-size: 100%;\n  margin: 0;\n  vertical-align: baseline;\n  *vertical-align: middle; }\n\nbutton, input {\n  line-height: normal; }\n\nbutton, select {\n  text-transform: none; }\n\nbutton, html input[type=\"button\"], input[type=\"reset\"], input[type=\"submit\"] {\n  -webkit-appearance: button;\n  cursor: pointer;\n  *overflow: visible; }\n\nbutton[disabled], html input[disabled] {\n  cursor: default; }\n\ninput[type=\"checkbox\"], input[type=\"radio\"] {\n  box-sizing: border-box;\n  padding: 0;\n  *height: 13px;\n  *width: 13px; }\n\ninput[type=\"search\"] {\n  -webkit-appearance: textfield;\n  -moz-box-sizing: content-box;\n  -webkit-box-sizing: content-box;\n  box-sizing: content-box; }\n\ninput[type=\"search\"]::-webkit-search-cancel-button, input[type=\"search\"]::-webkit-search-decoration {\n  -webkit-appearance: none; }\n\nbutton::-moz-focus-inner, input::-moz-focus-inner {\n  border: 0;\n  padding: 0; }\n\ntextarea {\n  overflow: auto;\n  vertical-align: top; }\n\ntable {\n  border-collapse: collapse;\n  border-spacing: 0; }\n\nhtml, body, div, span, applet, object, iframe,\nh1, h2, h3, h4, h5, h6, p, blockquote, pre,\na, abbr, acronym, address, big, cite, code,\ndel, dfn, em, img, ins, kbd, q, s, samp,\nsmall, strike, strong, sub, sup, tt, var,\nb, u, i, center,\ndl, dt, dd, ol, ul, li,\nfieldset, form, label, legend,\ntable, caption, tbody, tfoot, thead, tr, th, td,\narticle, aside, canvas, details, embed,\nfigure, figcaption, footer, header, hgroup,\nmenu, nav, output, ruby, section, summary,\ntime, mark, audio, video {\n  margin: 0;\n  padding: 0;\n  border: 0;\n  font: inherit;\n  font-size: 100%;\n  vertical-align: baseline; }\n\nhtml {\n  line-height: 1; }\n\nol, ul {\n  list-style: none; }\n\ntable {\n  border-collapse: collapse;\n  border-spacing: 0; }\n\ncaption, th, td {\n  text-align: left;\n  font-weight: normal;\n  vertical-align: middle; }\n\nq, blockquote {\n  quotes: none; }\n  q:before, q:after, blockquote:before, blockquote:after {\n    content: \"\";\n    content: none; }\n\na img {\n  border: none; }\n\nelements-of-type(html5-block) {\n  display: block; }\n\n/* open-sans-300 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 300;\n  src: local(\"Open Sans Light\"), local(\"OpenSans-Light\"), url(" + escape(__webpack_require__(41)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(42)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-regular - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 400;\n  src: local(\"Open Sans Regular\"), local(\"OpenSans-Regular\"), url(" + escape(__webpack_require__(43)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(44)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-300italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 300;\n  src: local(\"Open Sans Light Italic\"), local(\"OpenSans-LightItalic\"), url(" + escape(__webpack_require__(45)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(46)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 400;\n  src: local(\"Open Sans Italic\"), local(\"OpenSans-Italic\"), url(" + escape(__webpack_require__(47)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(48)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-600 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 600;\n  src: local(\"Open Sans SemiBold\"), local(\"OpenSans-SemiBold\"), url(" + escape(__webpack_require__(49)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(50)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-700 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 700;\n  src: local(\"Open Sans Bold\"), local(\"OpenSans-Bold\"), url(" + escape(__webpack_require__(51)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(52)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-700italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 700;\n  src: local(\"Open Sans Bold Italic\"), local(\"OpenSans-BoldItalic\"), url(" + escape(__webpack_require__(53)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(54)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-600italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 600;\n  src: local(\"Open Sans SemiBold Italic\"), local(\"OpenSans-SemiBoldItalic\"), url(" + escape(__webpack_require__(55)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(56)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-800 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 800;\n  src: local(\"Open Sans ExtraBold\"), local(\"OpenSans-ExtraBold\"), url(" + escape(__webpack_require__(57)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(58)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* open-sans-800italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 800;\n  src: local(\"Open Sans ExtraBold Italic\"), local(\"OpenSans-ExtraBoldItalic\"), url(" + escape(__webpack_require__(59)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(60)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-300 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: normal;\n  font-weight: 300;\n  src: local(\"Roboto Condensed Light\"), local(\"RobotoCondensed-Light\"), url(" + escape(__webpack_require__(61)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(62)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-regular - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: normal;\n  font-weight: 400;\n  src: local(\"Roboto Condensed\"), local(\"RobotoCondensed-Regular\"), url(" + escape(__webpack_require__(63)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(64)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-300italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: italic;\n  font-weight: 300;\n  src: local(\"Roboto Condensed Light Italic\"), local(\"RobotoCondensed-LightItalic\"), url(" + escape(__webpack_require__(65)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(66)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: italic;\n  font-weight: 400;\n  src: local(\"Roboto Condensed Italic\"), local(\"RobotoCondensed-Italic\"), url(" + escape(__webpack_require__(67)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(68)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-700 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: normal;\n  font-weight: 700;\n  src: local(\"Roboto Condensed Bold\"), local(\"RobotoCondensed-Bold\"), url(" + escape(__webpack_require__(69)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(70)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-condensed-700italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto Condensed';\n  font-style: italic;\n  font-weight: 700;\n  src: local(\"Roboto Condensed Bold Italic\"), local(\"RobotoCondensed-BoldItalic\"), url(" + escape(__webpack_require__(71)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(72)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-100 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 100;\n  src: local(\"Roboto Thin\"), local(\"Roboto-Thin\"), url(" + escape(__webpack_require__(73)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(74)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-300 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 300;\n  src: local(\"Roboto Light\"), local(\"Roboto-Light\"), url(" + escape(__webpack_require__(75)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(76)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-100italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 100;\n  src: local(\"Roboto Thin Italic\"), local(\"Roboto-ThinItalic\"), url(" + escape(__webpack_require__(77)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(78)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-300italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 300;\n  src: local(\"Roboto Light Italic\"), local(\"Roboto-LightItalic\"), url(" + escape(__webpack_require__(79)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(80)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-500 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 500;\n  src: local(\"Roboto Medium\"), local(\"Roboto-Medium\"), url(" + escape(__webpack_require__(81)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(82)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-regular - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 400;\n  src: local(\"Roboto\"), local(\"Roboto-Regular\"), url(" + escape(__webpack_require__(83)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(84)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-500italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 500;\n  src: local(\"Roboto Medium Italic\"), local(\"Roboto-MediumItalic\"), url(" + escape(__webpack_require__(85)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(86)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 400;\n  src: local(\"Roboto Italic\"), local(\"Roboto-Italic\"), url(" + escape(__webpack_require__(87)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(88)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-700 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 700;\n  src: local(\"Roboto Bold\"), local(\"Roboto-Bold\"), url(" + escape(__webpack_require__(89)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(90)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-900 - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 900;\n  src: local(\"Roboto Black\"), local(\"Roboto-Black\"), url(" + escape(__webpack_require__(91)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(92)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-900italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 900;\n  src: local(\"Roboto Black Italic\"), local(\"Roboto-BlackItalic\"), url(" + escape(__webpack_require__(93)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(94)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n/* roboto-700italic - vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic */\n@font-face {\n  font-family: 'Roboto';\n  font-style: italic;\n  font-weight: 700;\n  src: local(\"Roboto Bold Italic\"), local(\"Roboto-BoldItalic\"), url(" + escape(__webpack_require__(95)) + ") format(\"woff2\"), url(" + escape(__webpack_require__(96)) + ") format(\"woff\");\n  /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */ }\n\n.chart-legend,\n.bar-legend,\n.line-legend,\n.pie-legend,\n.radar-legend,\n.polararea-legend,\n.doughnut-legend {\n  list-style-type: none;\n  margin-top: 5px;\n  text-align: center;\n  /* NOTE: Browsers automatically add 40px of padding-left to all lists, so we should offset that, otherwise the legend is off-center */\n  -webkit-padding-start: 0;\n  /* Webkit */\n  -moz-padding-start: 0;\n  /* Mozilla */\n  padding-left: 0;\n  /* IE (handles all cases, really, but we should also include the vendor-specific properties just to be safe) */ }\n\n.chart-legend li,\n.bar-legend li,\n.line-legend li,\n.pie-legend li,\n.radar-legend li,\n.polararea-legend li,\n.doughnut-legend li {\n  display: inline-block;\n  white-space: nowrap;\n  position: relative;\n  margin-bottom: 4px;\n  border-radius: 5px;\n  padding: 2px 8px 2px 28px;\n  font-size: smaller;\n  cursor: default; }\n\n.chart-legend li span,\n.bar-legend li span,\n.line-legend li span,\n.pie-legend li span,\n.radar-legend li span,\n.polararea-legend li span,\n.doughnut-legend li span {\n  display: block;\n  position: absolute;\n  left: 0;\n  top: 0;\n  width: 20px;\n  height: 20px;\n  border-radius: 5px; }\n\n@-webkit-keyframes ngdialog-fadeout {\n  0% {\n    opacity: 1; }\n  100% {\n    opacity: 0; } }\n\n@keyframes ngdialog-fadeout {\n  0% {\n    opacity: 1; }\n  100% {\n    opacity: 0; } }\n\n@-webkit-keyframes ngdialog-fadein {\n  0% {\n    opacity: 0; }\n  100% {\n    opacity: 1; } }\n\n@keyframes ngdialog-fadein {\n  0% {\n    opacity: 0; }\n  100% {\n    opacity: 1; } }\n\n.ngdialog,\n.ngdialog *,\n.ngdialog *:before,\n.ngdialog *:after {\n  -webkit-box-sizing: border-box;\n  -moz-box-sizing: border-box;\n  box-sizing: border-box; }\n\n.ngdialog {\n  position: fixed;\n  overflow: auto;\n  -webkit-overflow-scrolling: touch;\n  z-index: 10000;\n  top: 0;\n  right: 0;\n  bottom: 0;\n  left: 0; }\n\n.ngdialog-overlay {\n  position: fixed;\n  background: rgba(0, 0, 0, 0.4);\n  top: 0;\n  right: 0;\n  bottom: 0;\n  left: 0;\n  -webkit-backface-visibility: hidden;\n  -webkit-animation: ngdialog-fadein 0.5s;\n  animation: ngdialog-fadein 0.5s; }\n\n.ngdialog.ngdialog-closing .ngdialog-overlay {\n  -webkit-backface-visibility: hidden;\n  -webkit-animation: ngdialog-fadeout 0.5s;\n  animation: ngdialog-fadeout 0.5s; }\n\n.ngdialog-content {\n  background: white;\n  -webkit-backface-visibility: hidden;\n  -webkit-animation: ngdialog-fadein 0.5s;\n  animation: ngdialog-fadein 0.5s; }\n\n.ngdialog.ngdialog-closing .ngdialog-content {\n  -webkit-backface-visibility: hidden;\n  -webkit-animation: ngdialog-fadeout 0.5s;\n  animation: ngdialog-fadeout 0.5s; }\n\n.ngdialog-close:before {\n  font-family: 'Helvetica', Arial, sans-serif;\n  content: '\\D7';\n  cursor: pointer; }\n\nbody.ngdialog-open {\n  overflow: hidden; }\n\n.ngdialog.ngdialog-theme-wars {\n  padding-bottom: 160px;\n  padding-top: 160px; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-content {\n  background: rgba(39, 39, 39, 0.95);\n  color: #e9952a;\n  font-family: 'Open Sans','Helvetica Neue',sans-serif;\n  font-weight: 600;\n  font-size: 2.1em;\n  line-height: 1.5;\n  margin: 0 auto;\n  max-width: 90%;\n  padding: 1em;\n  position: relative;\n  width: 80rem;\n  border-top: 0.4rem solid rgba(255, 255, 255, 0.2); }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-content h1,\n.ngdialog.ngdialog-theme-wars .ngdialog-content h2,\n.ngdialog.ngdialog-theme-wars .ngdialog-content h3,\n.ngdialog.ngdialog-theme-wars .ngdialog-content h4,\n.ngdialog.ngdialog-theme-wars .ngdialog-content h5,\n.ngdialog.ngdialog-theme-wars .ngdialog-content h6,\n.ngdialog.ngdialog-theme-wars .ngdialog-content p,\n.ngdialog.ngdialog-theme-wars .ngdialog-content ul,\n.ngdialog.ngdialog-theme-wars .ngdialog-content li {\n  color: inherit; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-close {\n  cursor: pointer;\n  position: absolute;\n  right: 0;\n  top: 0; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-close:before {\n  background: transparent;\n  color: #bbb;\n  content: \"\\D7\";\n  font-size: 26px;\n  font-weight: 400;\n  height: 30px;\n  line-height: 26px;\n  position: absolute;\n  right: 3px;\n  text-align: center;\n  top: 3px;\n  width: 30px; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-close:hover:before,\n.ngdialog.ngdialog-theme-wars .ngdialog-close:active:before {\n  color: #777; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-message {\n  margin-bottom: .5em; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-input {\n  margin-bottom: 1em; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-input textarea,\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"text\"],\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"password\"],\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"email\"],\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"url\"] {\n  background: #f0f0f0;\n  border: 0;\n  font-family: inherit;\n  font-size: inherit;\n  font-weight: inherit;\n  margin: 0 0 .25em;\n  min-height: 2.5em;\n  padding: .25em .67em;\n  width: 100%; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-input textarea:focus,\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"text\"]:focus,\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"password\"]:focus,\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"email\"]:focus,\n.ngdialog.ngdialog-theme-wars .ngdialog-input input[type=\"url\"]:focus {\n  -webkit-box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.2);\n  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.2);\n  outline: none; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-buttons:after {\n  clear: both;\n  content: '';\n  display: table; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-button {\n  border: 0;\n  cursor: pointer;\n  float: right;\n  font-family: inherit;\n  font-size: .8em;\n  letter-spacing: .1em;\n  line-height: 1em;\n  margin: 0 0 0 .5em;\n  padding: .75em 2em;\n  text-transform: uppercase; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-button:focus {\n  -webkit-animation: ngdialog-pulse 1.1s infinite;\n  animation: ngdialog-pulse 1.1s infinite;\n  outline: none; }\n\n@media (max-width: 568px) {\n  .ngdialog.ngdialog-theme-wars .ngdialog-button:focus {\n    -webkit-animation: none;\n    animation: none; } }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-button.ngdialog-button-primary {\n  background: #3288e6;\n  color: #fff; }\n\n.ngdialog.ngdialog-theme-wars .ngdialog-button.ngdialog-button-secondary {\n  background: #e0e0e0;\n  color: #777; }\n\n#top-bar {\n  position: relative;\n  z-index: 20;\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  min-width: 1024px;\n  width: 100%;\n  height: 8rem;\n  padding: 0 4rem;\n  background: linear-gradient(to bottom, rgba(11, 12, 13, 0.95), rgba(11, 12, 13, 0.8));\n  border-bottom: 1px solid rgba(255, 255, 255, 0.1); }\n  @media (max-width: 1180px) {\n    #top-bar {\n      padding: 0 2rem; } }\n\na#menu-logo {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  margin-right: 5rem;\n  opacity: 0.9;\n  transition: opacity .2s; }\n  a#menu-logo:hover {\n    opacity: 1; }\n  a#menu-logo img {\n    display: block;\n    width: auto;\n    height: 5.2rem; }\n  @media (max-width: 1180px) {\n    a#menu-logo {\n      width: 6.4rem;\n      overflow: hidden;\n      margin-right: 2rem; } }\n\n#main-menu {\n  display: flex;\n  flex-direction: row;\n  align-self: stretch;\n  margin: 0; }\n  #main-menu li {\n    display: flex; }\n\na.menu-btn {\n  position: relative;\n  display: flex;\n  align-items: center;\n  margin: 0 2.2rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.7rem;\n  letter-spacing: 0.3rem;\n  text-transform: uppercase;\n  white-space: nowrap;\n  color: #8b9194;\n  cursor: pointer;\n  transition: color .2s; }\n  @media (max-width: 1180px) {\n    a.menu-btn {\n      margin: 0 1.2rem;\n      font-size: 1.4rem;\n      letter-spacing: 0.2rem; } }\n  a.menu-btn::after {\n    content: \"\";\n    position: absolute;\n    left: 50%;\n    bottom: 0;\n    width: 0;\n    height: 0.3rem;\n    background: #e9952a;\n    transition: all .25s; }\n  a.menu-btn:hover {\n    color: #ffffff; }\n    a.menu-btn:hover::after {\n      left: 0;\n      width: 100%; }\n  a.menu-btn.active {\n    color: #ffffff; }\n    a.menu-btn.active::after {\n      left: 0;\n      width: 100%; }\n\n#top-bar-right {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  margin-left: auto; }\n\n#swarm_keeper_bonus {\n  display: block;\n  width: 6.4rem;\n  height: 6.4rem;\n  margin-right: 2rem;\n  cursor: pointer; }\n\n#player-info {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  font-family: 'Roboto'; }\n  #player-info .player-text {\n    display: flex;\n    flex-direction: column;\n    align-items: flex-end;\n    margin-right: 1.4rem; }\n  #player-info .player-name {\n    max-width: 20rem;\n    overflow: hidden;\n    white-space: nowrap;\n    text-overflow: ellipsis;\n    color: #ece9e2;\n    font-weight: 500;\n    font-size: 1.6rem;\n    line-height: 2.2rem; }\n    @media (max-width: 1300px) {\n      #player-info .player-name {\n        max-width: 15rem; } }\n  #player-info .player-status {\n    font-family: 'Roboto Condensed';\n    font-weight: bold;\n    font-size: 1.1rem;\n    letter-spacing: 0.2rem;\n    text-transform: uppercase;\n    color: #8fcf98; }\n    #player-info .player-status::before {\n      content: \"\";\n      display: inline-block;\n      width: 0.6rem;\n      height: 0.6rem;\n      margin: 0 0.6rem 0.15rem 0;\n      border-radius: 50%;\n      background: currentColor; }\n    #player-info .player-status.offline {\n      color: #8b9194; }\n  #player-info .player-avatar {\n    display: block;\n    width: 4rem;\n    height: 4rem;\n    border-radius: 0.2rem; }\n  #player-info:hover .player-name {\n    color: #f3a944; }\n\n.top-bar-divider {\n  width: 1px;\n  height: 3.2rem;\n  margin: 0 2.4rem;\n  background: rgba(255, 255, 255, 0.2); }\n\n#menu-quit {\n  display: flex;\n  color: #8b9194;\n  transition: color .2s; }\n  #menu-quit .icon {\n    width: 2.2rem;\n    height: 2.2rem; }\n  #menu-quit:hover {\n    color: #e9952a; }\n\n#dev-text {\n  position: fixed;\n  top: 0;\n  right: 65px;\n  color: red;\n  font-size: 20px; }\n\n#menu-discord {\n  margin-left: 1.4rem; }\n  #menu-discord .icon {\n    width: 1.2rem;\n    height: 1.2rem;\n    margin: 0 0 0 0.8rem; }\n\n#menu-chat.active {\n  border-color: #e9952a;\n  color: #ffffff; }\n\n.menu-chat-online {\n  margin-left: 1rem;\n  color: #8fcf98; }\n\n#chat-drawer {\n  position: fixed;\n  top: 8rem;\n  right: 0;\n  bottom: 0;\n  z-index: 25;\n  display: flex;\n  flex-direction: column;\n  width: 42rem;\n  background: #121416;\n  border-left: 1px solid rgba(255, 255, 255, 0.1);\n  box-shadow: -2.4rem 0 6rem rgba(0, 0, 0, 0.6);\n  animation: chat-drawer-in .18s ease-out; }\n\n@keyframes chat-drawer-in {\n  from {\n    transform: translateX(4rem);\n    opacity: 0; }\n  to {\n    transform: none;\n    opacity: 1; } }\n\n.chat-drawer-header {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  flex-shrink: 0;\n  height: 5.6rem;\n  padding: 0 1.2rem 0 2.4rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.1); }\n  .chat-drawer-header h2 {\n    margin: 0;\n    font-family: \"Roboto\";\n    font-weight: 500;\n    font-size: 1.9rem;\n    letter-spacing: 0;\n    text-transform: none;\n    color: #ece9e2; }\n  .chat-drawer-header .lb-icon-btn {\n    margin-left: auto; }\n\n.chat-drawer-online {\n  margin-left: 1rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.3rem;\n  letter-spacing: 0.15rem;\n  text-transform: uppercase;\n  color: #8fcf98; }\n\n@media (max-width: 1400px) {\n  a#menu-logo {\n    margin-right: 3rem; }\n  a.menu-btn {\n    margin: 0 1.4rem;\n    letter-spacing: 0.2rem; }\n  .top-bar-divider {\n    margin: 0 1.6rem; }\n  .menu-chat-online {\n    display: none; } }\n\n@media (max-width: 1180px) {\n  #menu-discord {\n    display: none; } }\n\n@keyframes lb-pulse {\n  0% {\n    opacity: 1; }\n  50% {\n    opacity: 0.3; }\n  100% {\n    opacity: 1; } }\n\n#gamelobby, #page {\n  position: relative;\n  width: 100%;\n  max-width: 180rem;\n  height: calc(100% - 8rem);\n  margin: 0 auto;\n  padding: 3.6rem 4rem 3rem;\n  overflow: hidden;\n  color: #ece9e2;\n  font-family: 'Roboto'; }\n  @media (max-width: 1400px) {\n    #gamelobby, #page {\n      padding: 3rem 2.4rem 2.4rem; } }\n  @media (max-height: 820px) {\n    #gamelobby, #page {\n      padding-top: 2.4rem;\n      padding-bottom: 2rem; } }\n  #gamelobby::before, #page::before {\n    content: \"\";\n    position: fixed;\n    top: 8rem;\n    left: 0;\n    right: 0;\n    bottom: 0;\n    z-index: -1;\n    pointer-events: none;\n    background: radial-gradient(ellipse at 35% 40%, rgba(11, 12, 13, 0.8), rgba(11, 12, 13, 0.94)); }\n\n.lb-page {\n  display: flex;\n  flex-direction: row;\n  height: 100%; }\n\n.lb-main {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-width: 0; }\n\n.lb-side {\n  display: flex;\n  flex-direction: column;\n  flex-shrink: 0;\n  width: 46rem;\n  margin-left: 4rem;\n  overflow-x: hidden;\n  overflow-y: auto; }\n  @media (max-width: 1400px) {\n    .lb-side {\n      width: 36rem;\n      margin-left: 3rem; } }\n\n.lb-muted {\n  color: #8b9194; }\n\n.lb-label {\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.25rem;\n  letter-spacing: 0.25rem;\n  text-transform: uppercase;\n  color: #8b9194;\n  margin-right: 1.4rem; }\n\n.lb-page .lb-label {\n  font-family: \"Roboto\";\n  font-weight: 400;\n  font-size: 1.5rem;\n  letter-spacing: 0;\n  text-transform: none; }\n\n.lb-header {\n  flex-shrink: 0;\n  padding-bottom: 2.4rem;\n  margin-bottom: 2.4rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n  @media (max-height: 820px) {\n    .lb-header {\n      padding-bottom: 1.6rem;\n      margin-bottom: 1.6rem; } }\n\n.lb-header-row {\n  display: flex;\n  flex-direction: row;\n  flex-wrap: wrap;\n  align-items: center; }\n\n.lb-heading {\n  flex: 1;\n  min-width: 20rem;\n  margin-right: 3rem; }\n\n.lb-breadcrumb {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  margin: 0.6rem 0 0;\n  white-space: nowrap;\n  overflow: hidden;\n  font-family: \"Roboto\";\n  font-size: 1.6rem;\n  color: #a3a7a9; }\n\n.lb-breadcrumb-separator {\n  margin: 0 0.6rem; }\n\n.lb-status {\n  display: flex;\n  align-items: center;\n  min-width: 0; }\n  .lb-status span {\n    overflow: hidden;\n    text-overflow: ellipsis; }\n\n.lb-status-creating, .lb-status-joining, .lb-status-searchingserver, .lb-status-startinglocalserver {\n  color: #f0a040; }\n\n.lb-status-gamestarted {\n  color: #8fcf98; }\n\n.lb-breadcrumb-count {\n  flex-shrink: 0;\n  font-variant-numeric: tabular-nums; }\n\n.lb-title {\n  margin: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-family: 'Roboto';\n  font-weight: 500;\n  font-size: 4rem;\n  line-height: 4.8rem;\n  color: #ffffff; }\n\n.lb-title-input {\n  display: block;\n  width: 100%;\n  padding: 0;\n  background: transparent;\n  border: none;\n  border-bottom: 1px dashed transparent;\n  outline: none;\n  transition: border-color .2s; }\n  .lb-title-input:hover {\n    border-bottom-color: rgba(255, 255, 255, 0.2); }\n  .lb-title-input:focus {\n    border-bottom-color: #e9952a; }\n\n.lb-header-controls {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  flex-shrink: 0; }\n  @media (max-width: 1180px) {\n    .lb-header-controls {\n      margin-top: 0.8rem; } }\n  .lb-header-controls .lb-btn {\n    margin-left: 2.4rem; }\n\n.lb-control {\n  display: flex;\n  align-items: center;\n  height: 4.4rem;\n  padding: 0 2.4rem;\n  border-right: 1px solid rgba(255, 255, 255, 0.08);\n  font-size: 1.6rem;\n  color: #ece9e2; }\n  @media (max-width: 1400px) {\n    .lb-control {\n      padding: 0 1.6rem; } }\n  .lb-control > .icon, .lb-control > wars-icon .icon {\n    flex-shrink: 0;\n    width: 1.8rem;\n    height: 1.8rem;\n    margin-right: 1rem;\n    color: #8b9194; }\n\n.lb-password {\n  width: 16rem;\n  background: transparent;\n  border: none;\n  outline: none;\n  font-family: 'Roboto';\n  font-size: 1.6rem;\n  color: #ece9e2; }\n  @media (max-width: 1180px) {\n    .lb-password {\n      width: 11rem; } }\n  .lb-password::placeholder {\n    color: #8b9194; }\n\n.lb-select-wrap {\n  position: relative;\n  display: inline-flex;\n  align-items: center;\n  min-width: 0;\n  max-width: 100%; }\n  .lb-select-wrap .icon {\n    position: absolute;\n    right: 0;\n    width: 1.4rem;\n    height: 1.4rem;\n    color: #8b9194;\n    pointer-events: none; }\n\n.lb-select {\n  -webkit-appearance: none;\n  max-width: 100%;\n  padding: 0.4rem 2.4rem 0.4rem 0;\n  background: transparent;\n  border: none;\n  outline: none;\n  font-family: 'Roboto';\n  font-size: 1.6rem;\n  color: #ece9e2;\n  text-overflow: ellipsis;\n  cursor: pointer; }\n  .lb-select:hover:not(:disabled) {\n    color: #ffffff; }\n  .lb-select:disabled {\n    color: #8b9194;\n    cursor: default; }\n  .lb-select option {\n    background: #121416;\n    color: #ece9e2; }\n\n.lb-btn {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  height: 4.4rem;\n  padding: 0 2rem;\n  background: rgba(11, 12, 13, 0.4);\n  border: 1px solid rgba(255, 255, 255, 0.16);\n  border-radius: 0.2rem;\n  outline: none;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.5rem;\n  letter-spacing: 0.25rem;\n  text-transform: uppercase;\n  color: #d9d6cf;\n  white-space: nowrap;\n  cursor: pointer;\n  transition: all .2s; }\n  .lb-btn .icon {\n    flex-shrink: 0;\n    width: 1.6rem;\n    height: 1.6rem;\n    margin-right: 1rem; }\n  .lb-btn:hover:not(:disabled) {\n    background: rgba(255, 255, 255, 0.04);\n    border-color: rgba(255, 255, 255, 0.4);\n    color: #ffffff; }\n  .lb-btn:disabled {\n    opacity: 0.45;\n    cursor: default; }\n\n.lb-btn-small {\n  height: 3.6rem;\n  padding: 0 1.6rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.3rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase; }\n\n.lb-btn-outline {\n  border-color: rgba(233, 149, 42, 0.7);\n  color: #f0a040; }\n  .lb-btn-outline:hover:not(:disabled) {\n    background: rgba(233, 149, 42, 0.12);\n    border-color: #e9952a;\n    color: #f0a040; }\n\n.lb-btn-ready.active {\n  background: rgba(233, 149, 42, 0.12);\n  border-color: #e9952a;\n  color: #e9952a; }\n\n.lb-btn-launch {\n  background: #e9952a;\n  border-color: #e9952a;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 2.2rem;\n  letter-spacing: 0.6rem;\n  text-transform: uppercase;\n  color: #15110b; }\n  .lb-btn-launch .icon {\n    width: 2rem;\n    height: 2rem;\n    margin: 0 0 0 1.4rem; }\n  .lb-btn-launch:hover:not(:disabled) {\n    background: #f3a944;\n    border-color: #f3a944;\n    color: #15110b; }\n  .lb-btn-launch:disabled {\n    opacity: 1;\n    background: rgba(233, 149, 42, 0.18);\n    border-color: rgba(233, 149, 42, 0.25);\n    color: rgba(243, 169, 68, 0.45); }\n\n.lb-icon-btn {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  width: 2.8rem;\n  height: 2.8rem;\n  padding: 0;\n  background: transparent;\n  border: 1px solid transparent;\n  outline: none;\n  color: #8b9194;\n  cursor: pointer; }\n  .lb-icon-btn .icon {\n    width: 1.4rem;\n    height: 1.4rem; }\n  .lb-icon-btn:hover:not(:disabled) {\n    border-color: rgba(224, 100, 92, 0.4);\n    color: #e0645c; }\n  .lb-icon-btn:disabled {\n    opacity: 0.4;\n    cursor: default; }\n\n.lb-body {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-height: 0; }\n\n.lb-teams {\n  display: flex;\n  flex-direction: row;\n  flex-wrap: wrap;\n  flex-shrink: 0;\n  margin: 0 -2rem; }\n\n.lb-team {\n  flex: 1 1 40%;\n  min-width: 0;\n  margin: 0 2rem 2rem; }\n  .lb-team.lb-team-0 .lb-team-marker {\n    background: #e9952a; }\n  .lb-team.lb-team-1 .lb-team-marker {\n    background: #8fb8d8; }\n  .lb-team.lb-team-2 .lb-team-marker {\n    background: #8fcf98; }\n  .lb-team.lb-team-3 .lb-team-marker {\n    background: #b07fe0; }\n\n.lb-team-header {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  height: 4rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08);\n  margin: 0;\n  font-family: \"Roboto\";\n  font-weight: 500;\n  font-size: 1.9rem;\n  letter-spacing: 0;\n  text-transform: none;\n  color: #ece9e2; }\n\n.lb-team-marker {\n  width: 0.8rem;\n  height: 0.8rem;\n  margin-right: 1.2rem;\n  background: #8b9194; }\n\n.lb-team-count {\n  margin-left: auto;\n  font-weight: 400;\n  font-size: 1.5rem;\n  font-variant-numeric: tabular-nums;\n  color: #8b9194; }\n\n.lb-slots {\n  margin: 0;\n  padding: 0;\n  list-style: none; }\n  .lb-teams-single .lb-slots {\n    display: flex;\n    flex-wrap: wrap;\n    margin: 0 -2rem; }\n    .lb-teams-single .lb-slots .lb-slot {\n      width: calc(50% - 4rem);\n      margin: 0 2rem; }\n\n.lb-slot {\n  position: relative;\n  overflow: hidden;\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  height: 6rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08);\n  font-size: 1.6rem; }\n  .lb-slot.lb-slot-self {\n    background: linear-gradient(to right, rgba(233, 149, 42, 0.08), transparent 60%); }\n  .lb-slot:hover .lb-slot-actions-hover {\n    opacity: 1; }\n\n.lb-avatar {\n  display: block;\n  flex-shrink: 0;\n  width: 3.6rem;\n  height: 3.6rem;\n  border-radius: 0.2rem; }\n\n.lb-avatar-empty {\n  margin-right: 1.4rem;\n  background: rgba(255, 255, 255, 0.02);\n  border: 1px solid rgba(255, 255, 255, 0.1); }\n\n.lb-avatar-cpu {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background: #121416;\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.1rem;\n  letter-spacing: 0.1rem;\n  text-transform: uppercase;\n  color: #8b9194; }\n\n.lb-avatar-wrap {\n  position: relative;\n  flex-shrink: 0;\n  margin-right: 1.4rem; }\n  .lb-avatar-wrap.lb-conn-bad::after {\n    content: \"\";\n    position: absolute;\n    right: -0.3rem;\n    bottom: -0.3rem;\n    width: 1rem;\n    height: 1rem;\n    border-radius: 50%;\n    background: #e0645c;\n    border: 2px solid #0b0c0d; }\n\n.lb-color {\n  flex-shrink: 0;\n  width: 1.6rem;\n  height: 1.6rem;\n  margin-right: 1.4rem;\n  border-radius: 50%;\n  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.6), 0 0 0 3px rgba(255, 255, 255, 0.2); }\n\n.lb-color-select {\n  -webkit-appearance: none;\n  padding: 0;\n  border: none;\n  outline: none;\n  font-size: 0;\n  color: transparent;\n  cursor: pointer; }\n  .lb-color-select:hover:not(:disabled) {\n    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.6), 0 0 0 3px rgba(255, 255, 255, 0.8); }\n  .lb-color-select:disabled {\n    cursor: default; }\n  .lb-color-select option {\n    font-size: 1.4rem; }\n\n.lb-slot-name {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  flex: 1 1 auto;\n  min-width: 10rem;\n  color: #ffffff; }\n  .lb-slot-name.lb-muted {\n    color: #8b9194; }\n  .lb-slot-name .lb-select {\n    color: #ffffff; }\n\n.lb-slot-playername {\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n\n.lb-tag {\n  flex-shrink: 0;\n  margin-left: 1rem;\n  font-family: \"Roboto\";\n  font-size: 1.4rem;\n  color: #8b9194; }\n\n.lb-tag-host {\n  color: #f0a040; }\n\n@media (max-width: 1400px) {\n  .lb-tag-you {\n    display: none; } }\n\n.lb-slot-faction {\n  flex: 0 1 13rem;\n  min-width: 6rem;\n  margin-left: 1.4rem;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  color: #8b9194; }\n  .lb-slot-faction .lb-select {\n    color: #d9d6cf; }\n  @media (max-width: 1400px) {\n    .lb-slot-faction {\n      flex-basis: 9.5rem; } }\n\n.lb-slot-ready {\n  display: flex;\n  justify-content: flex-end;\n  flex-shrink: 0;\n  min-width: 8rem;\n  margin-left: 1.4rem;\n  white-space: nowrap;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.25rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase; }\n  .lb-slot-ready.lb-clickable {\n    cursor: pointer; }\n    .lb-slot-ready.lb-clickable:hover .lb-notready {\n      color: #ffffff; }\n\n.lb-ready {\n  display: flex;\n  align-items: center;\n  color: #e9952a; }\n  .lb-ready .icon {\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-right: 0.6rem; }\n\n.lb-notready {\n  color: #8b9194; }\n\n.lb-slot-actions {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  margin-left: auto; }\n  .lb-slot-actions .lb-btn + .lb-btn {\n    margin-left: 1rem; }\n\n.lb-slot-actions-hover {\n  margin-left: 1rem;\n  opacity: 0;\n  transition: opacity .15s; }\n\n.lb-spectators {\n  flex-shrink: 0;\n  margin: 0 0 2rem;\n  font-size: 1.5rem;\n  color: #d9d6cf; }\n  .lb-spectators a {\n    color: #d9d6cf; }\n    .lb-spectators a:hover {\n      color: #e0645c;\n      text-decoration: line-through; }\n\n.lb-chat {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-height: 16rem; }\n\n.lb-tabs {\n  display: flex;\n  flex-direction: row;\n  flex-shrink: 0;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n  .lb-tabs a {\n    position: relative;\n    display: flex;\n    align-items: center;\n    height: 4rem;\n    margin: 0;\n    font-family: \"Roboto\";\n    font-weight: 500;\n    font-size: 1.9rem;\n    letter-spacing: 0;\n    text-transform: none;\n    color: #ece9e2;\n    margin-right: 3rem;\n    color: #8b9194; }\n    .lb-tabs a:hover {\n      color: #ffffff; }\n    .lb-tabs a.active {\n      color: #ffffff; }\n      .lb-tabs a.active::after {\n        content: \"\";\n        position: absolute;\n        left: 0;\n        right: 0;\n        bottom: -1px;\n        height: 0.2rem;\n        background: #e9952a; }\n\n.lb-chat-pane {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-height: 0; }\n  .lb-chat-pane chat-lines {\n    display: block;\n    flex: 1;\n    min-height: 0; }\n  .lb-chat-pane .chat-messages {\n    height: 100%;\n    padding: 1.4rem 0;\n    overflow-x: hidden;\n    overflow-y: auto; }\n  .lb-chat-pane .chat-line {\n    position: relative;\n    font-size: 1.5rem;\n    line-height: 2.6rem;\n    color: #ece9e2; }\n    .lb-chat-pane .chat-line strong {\n      font-weight: 400; }\n  .lb-chat-pane .chat-time {\n    display: inline-block;\n    width: 5.6rem;\n    font-size: 1.3rem;\n    font-variant-numeric: tabular-nums;\n    color: #8b9194; }\n  .lb-chat-pane .chat-username {\n    margin-right: 0.6rem;\n    cursor: pointer; }\n\n.lb-chat-controls {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  flex-shrink: 0;\n  height: 5.4rem;\n  padding: 0 1.6rem 0 1.4rem;\n  background: #121416;\n  border: 1px solid rgba(255, 255, 255, 0.1); }\n\n.lb-chat-form {\n  flex: 1; }\n  .lb-chat-form input {\n    width: 100%;\n    background: transparent;\n    border: none;\n    outline: none;\n    font-family: 'Roboto';\n    font-size: 1.5rem;\n    color: #ece9e2; }\n    .lb-chat-form input::placeholder {\n      color: #8b9194; }\n\n.lb-chat-language {\n  margin: 0 2rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.2rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #8b9194; }\n\n.lb-chat-send {\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.4rem;\n  letter-spacing: 0.25rem;\n  text-transform: uppercase;\n  color: #e9952a; }\n  .lb-chat-send:hover {\n    color: #f3a944; }\n\n.lb-scores {\n  flex: 1;\n  min-height: 0;\n  overflow-y: auto; }\n  .lb-scores .lb-btn {\n    margin-top: 2rem; }\n\n.lb-map-card {\n  position: relative;\n  flex-shrink: 0;\n  margin: 0.6rem 0.6rem 2.4rem; }\n\n.lb-corner {\n  position: absolute;\n  z-index: 2;\n  width: 2.4rem;\n  height: 2.4rem;\n  border: 0 solid #e9952a; }\n  .lb-corner.lb-corner-tl {\n    top: -0.6rem;\n    left: -0.6rem;\n    border-top-width: 0.2rem;\n    border-left-width: 0.2rem; }\n  .lb-corner.lb-corner-tr {\n    top: -0.6rem;\n    right: -0.6rem;\n    border-top-width: 0.2rem;\n    border-right-width: 0.2rem; }\n  .lb-corner.lb-corner-bl {\n    bottom: -0.6rem;\n    left: -0.6rem;\n    border-bottom-width: 0.2rem;\n    border-left-width: 0.2rem; }\n  .lb-corner.lb-corner-br {\n    bottom: -0.6rem;\n    right: -0.6rem;\n    border-bottom-width: 0.2rem;\n    border-right-width: 0.2rem; }\n\n.lb-map-image {\n  position: relative;\n  height: 46rem;\n  max-height: 42vh;\n  overflow: hidden;\n  background: #121416; }\n  .lb-map-image img {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover; }\n\n.lb-map-noimage {\n  position: absolute;\n  top: 25%;\n  width: 100%;\n  text-align: center;\n  font-size: 1.4rem;\n  color: #8b9194; }\n\n.lb-map-badge, .lb-map-link {\n  position: absolute;\n  top: 1.4rem;\n  display: flex;\n  align-items: center;\n  height: 2.8rem;\n  padding: 0 1.2rem;\n  background: rgba(11, 12, 13, 0.85);\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.2rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase; }\n  .lb-map-badge .icon, .lb-map-link .icon {\n    width: 1.3rem;\n    height: 1.3rem; }\n\n.lb-map-badge {\n  left: 1.4rem;\n  color: #e9952a; }\n  .lb-map-badge .icon {\n    margin-right: 0.8rem; }\n\n.lb-map-link {\n  right: 1.4rem;\n  color: #ffffff; }\n  .lb-map-link .icon {\n    margin-left: 0.8rem; }\n  @media (max-width: 1400px) {\n    .lb-map-link .lb-map-link-text {\n      display: none; }\n    .lb-map-link .icon {\n      margin-left: 0; } }\n\n.lb-map-info {\n  position: absolute;\n  left: 1px;\n  right: 1px;\n  bottom: 1px;\n  display: flex;\n  flex-direction: row;\n  align-items: flex-end;\n  padding: 6rem 2rem 1.8rem;\n  background: linear-gradient(to bottom, transparent, rgba(11, 12, 13, 0.92) 65%); }\n\n.lb-map-text {\n  flex: 1;\n  min-width: 0; }\n\n.lb-map-mode {\n  margin: 0 0 0.4rem;\n  font-family: \"Roboto\";\n  font-size: 1.5rem;\n  color: #d9d6cf; }\n\n.lb-map-name {\n  margin: 0 0 0.2rem;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-family: 'Roboto';\n  font-weight: 500;\n  font-size: 2.6rem;\n  color: #ffffff; }\n\n.lb-map-meta {\n  margin: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-size: 1.4rem;\n  color: #d9d6cf; }\n\n.lb-btn.lb-map-subscribe {\n  flex-shrink: 0;\n  margin-left: 1.2rem; }\n\n.lb-map-state {\n  color: #f3a944; }\n\n.lb-map-state-failed, .lb-map-state-mismatch {\n  color: #e0645c; }\n\n.lb-map-subscribed {\n  flex-shrink: 0;\n  margin-left: 1.2rem;\n  display: flex;\n  align-items: center;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.2rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #8fcf98; }\n  .lb-map-subscribed .icon {\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-right: 0.6rem; }\n\n.lb-settings {\n  flex-shrink: 0;\n  margin: 0;\n  padding: 0;\n  list-style: none; }\n  .lb-settings li {\n    display: flex;\n    flex-direction: row;\n    align-items: center;\n    justify-content: space-between;\n    min-height: 4.6rem;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n  .lb-settings li.lb-setting-note {\n    display: block;\n    min-height: 0;\n    padding: 1rem 0;\n    font-size: 1.4rem;\n    line-height: 1.45;\n    color: #f3a944; }\n  .lb-settings li.lb-map-status-failed, .lb-settings li.lb-map-status-mismatch {\n    color: #e0645c; }\n  .lb-settings .lb-label {\n    display: flex;\n    align-items: center;\n    flex-shrink: 0;\n    margin-right: 2rem; }\n  .lb-settings .lb-select-wrap {\n    max-width: 65%; }\n  .lb-settings .lb-select {\n    text-align-last: right; }\n\n.lb-setting-value {\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  text-align: right;\n  font-size: 1.6rem;\n  color: #ece9e2; }\n\n.lb-count {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  min-width: 2rem;\n  height: 2rem;\n  margin-left: 1rem;\n  padding: 0 0.6rem;\n  border-radius: 1rem;\n  background: rgba(255, 255, 255, 0.1);\n  font-size: 1.1rem;\n  letter-spacing: 0;\n  color: #d9d6cf; }\n  .lb-count.active {\n    background: rgba(233, 149, 42, 0.18);\n    color: #e9952a; }\n\n.lb-modifiers-row {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  align-self: stretch;\n  width: 100%;\n  padding: 0;\n  background: transparent;\n  border: none;\n  outline: none;\n  color: #ece9e2;\n  text-align: left;\n  cursor: pointer; }\n  .lb-modifiers-row .icon {\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-left: 0.8rem;\n    color: #8b9194; }\n  .lb-modifiers-row:hover:not(:disabled) {\n    color: #ffffff; }\n    .lb-modifiers-row:hover:not(:disabled) .icon {\n      color: #ffffff; }\n  .lb-modifiers-row.open .icon {\n    color: #e9952a; }\n  .lb-modifiers-row:disabled {\n    cursor: default; }\n\n.lb-modifiers-summary {\n  flex: 1;\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  text-align: right;\n  font-family: 'Roboto';\n  font-size: 1.6rem; }\n\n.lb-segmented {\n  display: flex;\n  flex-direction: row; }\n  .lb-segmented button {\n    min-width: 4.4rem;\n    height: 3rem;\n    padding: 0 1rem;\n    margin-left: 0.4rem;\n    background: transparent;\n    border: 1px solid transparent;\n    outline: none;\n    font-family: 'Roboto Condensed';\n    font-weight: bold;\n    font-size: 1.4rem;\n    color: #d9d6cf;\n    cursor: pointer; }\n    .lb-segmented button:hover:not(:disabled) {\n      border-color: rgba(255, 255, 255, 0.2);\n      color: #ffffff; }\n    .lb-segmented button:disabled {\n      color: rgba(255, 255, 255, 0.22);\n      cursor: default; }\n    .lb-segmented button.active {\n      background: rgba(233, 149, 42, 0.18);\n      border-color: rgba(233, 149, 42, 0.35);\n      color: #e9952a; }\n\n.lb-flyout {\n  position: fixed;\n  z-index: 30;\n  width: 41rem;\n  background: #121416;\n  border: 1px solid rgba(255, 255, 255, 0.2);\n  box-shadow: 0 2.4rem 6rem rgba(0, 0, 0, 0.7);\n  animation: lb-flyout-in .16s ease-out; }\n\n@keyframes lb-flyout-in {\n  from {\n    opacity: 0;\n    transform: translateX(0.8rem); }\n  to {\n    opacity: 1;\n    transform: none; } }\n\n.lb-flyout-arrow {\n  position: absolute;\n  right: -0.7rem;\n  bottom: 1.5rem;\n  width: 1.2rem;\n  height: 1.2rem;\n  background: #121416;\n  border-top: 1px solid rgba(255, 255, 255, 0.2);\n  border-right: 1px solid rgba(255, 255, 255, 0.2);\n  transform: rotate(45deg); }\n\n.lb-flyout-header {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  height: 5.2rem;\n  padding: 0 1.2rem 0 2rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n  .lb-flyout-header h2 {\n    margin: 0;\n    font-family: \"Roboto\";\n    font-weight: 500;\n    font-size: 1.9rem;\n    letter-spacing: 0;\n    text-transform: none;\n    color: #ece9e2;\n    margin: 0 1rem 0 0; }\n\n.lb-flyout-subtitle {\n  font-family: 'Roboto Condensed';\n  font-size: 1.4rem;\n  letter-spacing: 0.08rem;\n  color: #8b9194; }\n\n.lb-flyout-close {\n  margin-left: auto; }\n\n.lb-flyout-list {\n  margin: 0;\n  padding: 0.4rem 2rem;\n  list-style: none; }\n  .lb-flyout-list li {\n    display: flex;\n    flex-direction: row;\n    align-items: center;\n    justify-content: space-between;\n    min-height: 4.8rem;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n    .lb-flyout-list li:last-child {\n      border-bottom: none; }\n  .lb-flyout-list .lb-segmented button {\n    min-width: 0; }\n\n.lb-flyout-name {\n  margin-right: 1.6rem;\n  font-size: 1.6rem;\n  color: #ece9e2; }\n\n.lb-flyout-footer {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  justify-content: space-between;\n  height: 6rem;\n  padding: 0 2rem;\n  border-top: 1px solid rgba(255, 255, 255, 0.08);\n  font-size: 1.4rem; }\n  .lb-flyout-footer .lb-btn {\n    margin-left: auto; }\n\n.lb-text-btn {\n  padding: 0;\n  background: transparent;\n  border: none;\n  outline: none;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.4rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #d9d6cf;\n  cursor: pointer; }\n  .lb-text-btn:hover:not(:disabled) {\n    color: #ffffff; }\n  .lb-text-btn:disabled {\n    color: rgba(255, 255, 255, 0.22);\n    cursor: default; }\n\n.lb-switch {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  height: 3.4rem;\n  padding: 0;\n  background: transparent;\n  border: none;\n  outline: none;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.3rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #8b9194;\n  cursor: pointer; }\n  .lb-switch:disabled {\n    cursor: default; }\n    .lb-switch:disabled .lb-switch-track {\n      opacity: 0.6; }\n  .lb-switch.on {\n    color: #e9952a; }\n\n.lb-switch-track {\n  position: relative;\n  width: 3.6rem;\n  height: 2rem;\n  margin-left: 1rem;\n  border: 1px solid rgba(255, 255, 255, 0.2);\n  border-radius: 1rem;\n  transition: all .15s; }\n  .lb-switch.on .lb-switch-track {\n    background: rgba(233, 149, 42, 0.25);\n    border-color: #e9952a; }\n\n.lb-switch-knob {\n  position: absolute;\n  top: 0.3rem;\n  left: 0.3rem;\n  width: 1.2rem;\n  height: 1.2rem;\n  border-radius: 50%;\n  background: #8b9194;\n  transition: left .15s; }\n  .lb-switch.on .lb-switch-knob {\n    left: 1.9rem;\n    background: #e9952a; }\n\n.lb-actions {\n  flex-shrink: 0;\n  margin-top: auto;\n  padding-top: 2.4rem; }\n\n.lb-actions-row {\n  display: flex;\n  flex-direction: row;\n  margin: 0 -0.6rem 1.2rem; }\n  .lb-actions-row .lb-btn {\n    flex: 1;\n    min-width: 0;\n    margin: 0 0.6rem; }\n  .lb-actions-row.lb-actions-main .lb-btn {\n    height: 6.4rem; }\n  .lb-actions-row .lb-btn-launch {\n    flex: 2; }\n\n.lb-hint {\n  margin: 0;\n  font-size: 1.4rem;\n  line-height: 2rem;\n  color: #8b9194; }\n\n@media (max-width: 1400px) {\n  .lb-teams {\n    margin: 0 -1.2rem; }\n  .lb-team {\n    margin-left: 1.2rem;\n    margin-right: 1.2rem; }\n  .lb-slot {\n    font-size: 1.5rem; }\n  .lb-avatar-wrap, .lb-avatar-empty, .lb-color {\n    margin-right: 1rem; }\n  .lb-slot-faction, .lb-slot-ready {\n    margin-left: 1rem; }\n  .lb-slot-ready {\n    min-width: 0;\n    font-family: 'Roboto Condensed';\n    font-weight: bold;\n    font-size: 1.1rem;\n    letter-spacing: 0.15rem;\n    text-transform: uppercase; }\n  .lb-tag {\n    margin-left: 0.8rem; } }\n\n@media (max-width: 1180px) {\n  .lb-teams {\n    flex: 0 1 auto;\n    min-height: 0;\n    overflow-x: hidden;\n    overflow-y: auto; }\n  .lb-team {\n    flex-basis: 100%; }\n  .lb-spectators {\n    flex-shrink: 0; }\n  .lb-chat {\n    flex: 1 0 14rem; } }\n\n@media (max-height: 820px) {\n  .lb-title {\n    font-size: 3.2rem;\n    line-height: 4rem; }\n  .lb-team {\n    margin-bottom: 1.4rem; }\n  .lb-slot {\n    height: 5rem; }\n  .lb-chat {\n    min-height: 12rem; }\n  .lb-map-card {\n    margin-bottom: 1.6rem; }\n  .lb-map-image {\n    max-height: 26vh; }\n  .lb-settings li {\n    min-height: 3.8rem; }\n  .lb-actions {\n    padding-top: 1.6rem; }\n  .lb-actions-row.lb-actions-main .lb-btn {\n    height: 5.2rem; }\n  .lb-btn-launch {\n    font-size: 1.9rem; } }\n\n.pg-page {\n  display: flex;\n  flex-direction: column;\n  height: 100%; }\n  @media (max-width: 1180px) {\n    .pg-page {\n      overflow-x: hidden;\n      overflow-y: auto; } }\n\n.pg-heading {\n  flex-shrink: 0; }\n\n.pg-eyebrow {\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.3rem;\n  letter-spacing: 0.25rem;\n  text-transform: uppercase;\n  color: #e9952a; }\n\n.pg-title {\n  margin: 0.6rem 0 0;\n  font-family: 'Roboto';\n  font-weight: 500;\n  font-size: 4.4rem;\n  line-height: 5.2rem;\n  color: #ffffff; }\n\n.pg-status {\n  display: flex;\n  align-items: center;\n  margin: 0.8rem 0 0;\n  font-size: 1.6rem;\n  color: #d9d6cf; }\n\n.pg-pulse {\n  flex-shrink: 0;\n  width: 0.7rem;\n  height: 0.7rem;\n  margin-right: 1rem;\n  border-radius: 50%;\n  background: #8fcf98;\n  animation: lb-pulse 1.8s ease-in-out infinite; }\n\n.pg-cards {\n  display: flex;\n  flex-direction: row;\n  flex-shrink: 0;\n  margin: 3.6rem -1.2rem 0; }\n\n.pg-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-width: 0;\n  height: 26rem;\n  margin: 0 1.2rem;\n  padding: 3.2rem;\n  background: #121416;\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  border-radius: 0.2rem;\n  outline: none;\n  font-family: 'Roboto';\n  text-align: left;\n  color: #ece9e2;\n  cursor: pointer;\n  transition: border-color .15s, background-color .15s; }\n  .pg-card:hover {\n    border-color: rgba(255, 255, 255, 0.28); }\n\n.pg-card-icon .icon {\n  width: 3.4rem;\n  height: 3.4rem;\n  color: #d9d6cf; }\n\n.pg-card-title {\n  margin-top: 2.2rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 2.8rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #ffffff; }\n\n.pg-card-text {\n  margin-top: 0.8rem;\n  font-size: 1.7rem;\n  line-height: 1.45;\n  color: #8b9194; }\n\n.pg-card-footer {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  margin-top: auto;\n  font-size: 1.5rem;\n  color: #8b9194; }\n  .pg-card-footer .icon {\n    width: 1.8rem;\n    height: 1.8rem; }\n\n.pg-card-hot {\n  background-color: rgba(233, 149, 42, 0.07);\n  border-color: rgba(233, 149, 42, 0.55); }\n  .pg-card-hot:hover {\n    background-color: rgba(233, 149, 42, 0.12);\n    border-color: #f3a944; }\n  .pg-card-hot .pg-card-title, .pg-card-hot .pg-card-icon .icon, .pg-card-hot .pg-card-footer .icon {\n    color: #f0a040; }\n  .pg-card-hot .pg-card-text {\n    color: #d9d6cf; }\n\n.pg-card-corner {\n  position: absolute;\n  left: -1px;\n  top: -1px;\n  width: 1.8rem;\n  height: 1.8rem;\n  border-left: 2px solid #e9952a;\n  border-top: 2px solid #e9952a; }\n\n.pg-card-row {\n  flex: none;\n  flex-direction: row;\n  align-items: center;\n  height: auto;\n  margin: 1.6rem 0 0;\n  padding: 2.2rem 2.4rem; }\n  .pg-card-row .pg-card-icon .icon {\n    width: 3rem;\n    height: 3rem; }\n  .pg-card-row > wars-icon:last-child .icon {\n    width: 1.3rem;\n    height: 1.3rem;\n    color: #8b9194; }\n\n.pg-card-row-text {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-width: 0;\n  margin: 0 1.6rem 0 1.8rem; }\n\n.pg-card-row-title {\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.8rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #ffffff; }\n\n.pg-card-row-desc {\n  margin-top: 0.4rem;\n  font-size: 1.5rem;\n  line-height: 1.4;\n  color: #8b9194; }\n\n.pg-lower {\n  display: flex;\n  flex-direction: row;\n  flex: 1;\n  min-height: 0;\n  margin-top: 4rem; }\n\n.pg-section {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  min-height: 0; }\n\n.pg-grow {\n  flex: 1; }\n\n.pg-side {\n  flex-shrink: 0;\n  width: 44rem;\n  margin-left: 5.6rem;\n  overflow-x: hidden;\n  overflow-y: auto; }\n\n.pg-section-header {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  flex-shrink: 0;\n  height: 4rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n  .pg-section-header h2 {\n    margin: 0;\n    font-family: \"Roboto\";\n    font-weight: 500;\n    font-size: 1.9rem;\n    letter-spacing: 0;\n    text-transform: none;\n    color: #ece9e2; }\n\n.pg-link {\n  display: flex;\n  align-items: center;\n  margin-left: auto;\n  font-family: \"Roboto\";\n  font-size: 1.6rem;\n  color: #f0a040;\n  cursor: pointer; }\n  .pg-link:hover {\n    color: #f6bb6a;\n    text-decoration: underline; }\n  .pg-link .icon {\n    width: 1.2rem;\n    height: 1.2rem;\n    margin-left: 0.4rem; }\n\n.pg-dev-link {\n  margin: 1.6rem 0 0;\n  color: #8b9194; }\n\n.pg-rows {\n  min-height: 0;\n  margin: 0;\n  padding: 0;\n  overflow-x: hidden;\n  overflow-y: auto;\n  list-style: none; }\n\n.pg-row {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  height: 5.8rem;\n  padding: 0 0.4rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.06);\n  font-size: 1.5rem;\n  color: #d9d6cf;\n  transition: background-color .15s; }\n  .pg-row:hover {\n    background: rgba(255, 255, 255, 0.03); }\n  .pg-row > * + * {\n    margin-left: 1.8rem; }\n\n.pg-thumb {\n  display: block;\n  flex-shrink: 0;\n  width: 3.6rem;\n  height: 3.6rem;\n  overflow: hidden;\n  border: 1px solid rgba(255, 255, 255, 0.08);\n  border-radius: 0.2rem;\n  background-color: #121416;\n  background-image: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0, rgba(255, 255, 255, 0.04) 6px, transparent 6px, transparent 12px); }\n  .pg-thumb img {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover; }\n\n.pg-row-name {\n  flex: 1.4 1 0;\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-weight: 500;\n  font-size: 1.7rem;\n  color: #ece9e2; }\n\n.pg-row-mode {\n  flex: 0 0 19rem;\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n\n.pg-row-map {\n  flex: 1 1 0;\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n\n.pg-fill {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  width: 12rem; }\n\n.pg-fill-bar {\n  width: 5.4rem;\n  height: 0.4rem;\n  overflow: hidden;\n  border-radius: 0.2rem;\n  background: rgba(255, 255, 255, 0.1); }\n  .pg-fill-bar span {\n    display: block;\n    height: 100%;\n    background: #e9952a; }\n\n.pg-fill-count {\n  margin-left: 1rem;\n  font-size: 1.5rem;\n  font-variant-numeric: tabular-nums;\n  color: #d9d6cf; }\n\n.pg-empty {\n  margin: 0;\n  padding: 2.4rem 0.4rem;\n  font-size: 1.5rem;\n  line-height: 1.5;\n  color: #8b9194; }\n\n@media (max-width: 1400px) {\n  .pg-side {\n    width: 36rem;\n    margin-left: 3rem; }\n  .pg-row-mode {\n    flex-basis: 15rem; } }\n\n@media (max-width: 1180px) {\n  .pg-lower {\n    flex-direction: column;\n    flex: none; }\n  .pg-rows {\n    overflow: visible; }\n  .pg-side {\n    width: auto;\n    margin: 3rem 0 0; } }\n\n@media (max-height: 820px) {\n  .pg-title {\n    font-size: 3.4rem;\n    line-height: 4.2rem; }\n  .pg-cards {\n    margin-top: 2.4rem; }\n  .pg-cards .pg-card {\n    height: 19rem;\n    padding: 2.4rem; }\n  .pg-card-icon .icon {\n    width: 2.6rem;\n    height: 2.6rem; }\n  .pg-card-title {\n    margin-top: 1.2rem;\n    font-size: 2.4rem; }\n  .pg-card-text {\n    font-size: 1.5rem; }\n  .pg-card-row {\n    padding: 1.6rem 2rem; }\n  .pg-lower {\n    margin-top: 2.4rem; }\n  .pg-row {\n    height: 5rem; } }\n\n.hm-warning {\n  color: #e9952a; }\n\n.hm-grid {\n  display: grid;\n  grid-template-columns: minmax(0, 1fr) 52rem;\n  grid-template-rows: 44rem minmax(0, 1fr);\n  grid-column-gap: 4.8rem;\n  grid-row-gap: 4.8rem;\n  height: 100%;\n  padding: 0.6rem 0.6rem 0;\n  font-family: \"Roboto\";\n  color: #a3a7a9; }\n\n.hm-grow {\n  flex-grow: 1; }\n\n.hm-heading {\n  margin: 0;\n  font-family: \"Roboto\";\n  font-weight: 500;\n  font-size: 1.9rem;\n  letter-spacing: 0;\n  text-transform: none;\n  color: #ece9e2;\n  flex-shrink: 0;\n  height: 3.2rem; }\n\n.hm-meta {\n  font-size: 1.5rem;\n  color: #a3a7a9; }\n\n.hm-link {\n  font-size: 1.7rem;\n  color: #f0a040;\n  cursor: pointer; }\n  .hm-link:hover {\n    color: #f6bb6a;\n    text-decoration: underline; }\n\n.lb-btn.hm-btn-primary {\n  width: 30rem;\n  height: 5.8rem;\n  background: #e9952a;\n  border-color: #e9952a;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 2rem;\n  letter-spacing: 0.36rem;\n  text-transform: uppercase;\n  color: #15110b; }\n  .lb-btn.hm-btn-primary .icon {\n    width: 1.8rem;\n    height: 1.8rem;\n    margin: 0 0 0 1.2rem; }\n  .lb-btn.hm-btn-primary:hover:not(:disabled) {\n    background: #f3a944;\n    border-color: #f3a944;\n    color: #15110b; }\n\n.hm-nomap {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background-color: #15171a;\n  background-image: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0, rgba(255, 255, 255, 0.04) 6px, transparent 6px, transparent 12px); }\n  .hm-nomap img {\n    width: 6rem;\n    height: 5.3rem;\n    opacity: 0.35;\n    filter: grayscale(1) brightness(1.5); }\n\n.hm-join {\n  display: flex;\n  flex-direction: row;\n  min-width: 0;\n  background: #121416;\n  border: 1px solid rgba(255, 255, 255, 0.08); }\n\n.hm-join-map {\n  position: relative;\n  flex-shrink: 0;\n  width: 44rem;\n  height: 44rem;\n  margin: -1px 0 0 -1px;\n  background-color: #15171a;\n  background-image: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0, rgba(255, 255, 255, 0.04) 6px, transparent 6px, transparent 12px); }\n  .hm-join-map > img, .hm-join-map > .hm-nomap {\n    width: 100%;\n    height: 100%; }\n  .hm-join-map > img {\n    display: block; }\n  .hm-join-map .hm-nomap img {\n    width: 9.6rem;\n    height: auto; }\n\n.hm-bracket {\n  position: absolute;\n  width: 1.8rem;\n  height: 1.8rem;\n  border: 0 solid #e9952a; }\n\n.hm-bracket-tl {\n  left: -0.6rem;\n  top: -0.6rem;\n  border-left-width: 2px;\n  border-top-width: 2px; }\n\n.hm-bracket-tr {\n  right: -0.6rem;\n  top: -0.6rem;\n  border-right-width: 2px;\n  border-top-width: 2px; }\n\n.hm-bracket-bl {\n  left: -0.6rem;\n  bottom: -0.6rem;\n  border-left-width: 2px;\n  border-bottom-width: 2px; }\n\n.hm-bracket-br {\n  right: -0.6rem;\n  bottom: -0.6rem;\n  border-right-width: 2px;\n  border-bottom-width: 2px; }\n\n.hm-join-body {\n  display: flex;\n  flex-direction: column;\n  flex-grow: 1;\n  min-width: 0;\n  padding: 4rem 4.4rem; }\n\n.hm-join-title {\n  margin: 0;\n  font-family: \"Roboto\";\n  font-weight: 500;\n  font-size: 4rem;\n  letter-spacing: 0;\n  text-transform: none;\n  color: #ece9e2;\n  letter-spacing: -0.015em; }\n\n.hm-join-need {\n  margin: 0.8rem 0 0;\n  font-size: 1.7rem;\n  line-height: 1.4;\n  color: #a3a7a9; }\n\n.hm-join-lobby {\n  display: flex;\n  flex-direction: column;\n  margin-top: 4rem; }\n\n.hm-join-label {\n  margin-bottom: 0.6rem;\n  font-size: 1.5rem;\n  color: #8b9194; }\n\n.hm-join-name {\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-weight: 500;\n  font-size: 2.6rem;\n  color: #ece9e2; }\n\n.hm-join-mode {\n  margin-top: 0.4rem;\n  font-size: 1.7rem;\n  color: #a3a7a9; }\n\n.hm-join-players {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  margin-top: 1.8rem;\n  margin-bottom: auto; }\n\n.hm-pips {\n  display: flex;\n  flex-wrap: wrap;\n  max-width: 36rem; }\n\n.hm-pip {\n  width: 1.8rem;\n  height: 1.8rem;\n  margin: 0 0.6rem 0.2rem 0;\n  border: 1px solid rgba(255, 255, 255, 0.28); }\n  .hm-pip.taken {\n    background: #e9952a;\n    border-color: #e9952a; }\n\n.hm-join-count {\n  margin-left: 0.8rem;\n  font-size: 1.6rem;\n  font-variant-numeric: tabular-nums;\n  color: #d9d6cf; }\n\n.hm-join-actions {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  margin-top: 2.4rem; }\n  .hm-join-actions > * + * {\n    margin-left: 2.8rem; }\n\n.hm-single {\n  display: flex;\n  flex-direction: column;\n  min-height: 0; }\n\n.hm-mission {\n  display: flex;\n  flex-direction: column;\n  margin-top: 1.2rem;\n  border: 1px solid transparent;\n  color: inherit;\n  transition: border-color .15s; }\n  .hm-mission:hover {\n    border-color: rgba(255, 255, 255, 0.28); }\n\n.hm-mission-shot {\n  display: block;\n  height: 22.8rem;\n  background-position: center;\n  background-size: cover; }\n\n.hm-mission-text {\n  display: flex;\n  flex-direction: row;\n  align-items: flex-end;\n  justify-content: space-between;\n  margin-top: 1.4rem; }\n  .hm-mission-text .icon {\n    width: 1.8rem;\n    height: 1.8rem;\n    margin-bottom: 0.4rem;\n    color: #a3a7a9; }\n\n.hm-mission-titles {\n  display: flex;\n  flex-direction: column;\n  min-width: 0; }\n\n.hm-mission-title {\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-weight: 500;\n  font-size: 2rem;\n  color: #ece9e2;\n  margin-bottom: 0.2rem; }\n\n.hm-tutorial {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  flex-shrink: 0;\n  width: 100%;\n  height: 7.2rem;\n  padding: 0 0.4rem;\n  background: transparent;\n  border: 0;\n  border-top: 1px solid rgba(255, 255, 255, 0.08);\n  font-family: \"Roboto\";\n  text-align: left;\n  color: inherit;\n  cursor: pointer;\n  transition: background-color .15s; }\n  .hm-tutorial:hover:not(:disabled) {\n    background: rgba(255, 255, 255, 0.03); }\n  .hm-tutorial:disabled {\n    cursor: default; }\n  .hm-tutorial > wars-icon:last-child .icon {\n    display: block;\n    flex-shrink: 0;\n    width: 1.4rem;\n    height: 1.4rem;\n    color: #a3a7a9; }\n  .hm-tutorial .hm-tutorial-icon .icon {\n    width: 2.6rem;\n    height: 2.6rem;\n    color: #d9d6cf; }\n\n.hm-tutorial-text {\n  display: flex;\n  flex-direction: column;\n  flex-grow: 1;\n  min-width: 0;\n  margin: 0 1.6rem; }\n\n.hm-tutorial-title {\n  margin-bottom: 0.2rem;\n  font-weight: 500;\n  font-size: 1.7rem;\n  color: #ece9e2; }\n\n.hm-loading {\n  color: #f0a040; }\n\n.hm-waiting {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  min-height: 0; }\n\n.hm-row {\n  color: #a3a7a9; }\n\n.hm-row-name {\n  flex: 0 0 30rem;\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-weight: 500;\n  font-size: 1.7rem;\n  color: #ece9e2; }\n\n.hm-row-mode {\n  flex: 1 1 0;\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n\n.hm-row-count {\n  flex: 0 0 6.4rem;\n  font-variant-numeric: tabular-nums;\n  color: #d9d6cf; }\n\n.hm-host {\n  display: flex;\n  flex-direction: column;\n  min-height: 0; }\n\n.hm-host-game {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  margin-top: 1.6rem; }\n\n.pg-thumb.hm-host-thumb {\n  width: 7.2rem;\n  height: 7.2rem; }\n\n.hm-host-text {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  margin-left: 1.6rem; }\n\n.hm-host-title {\n  margin-bottom: 0.3rem;\n  font-weight: 500;\n  font-size: 1.7rem;\n  color: #ece9e2; }\n\n.lb-btn.hm-host-btn {\n  width: 100%;\n  margin-top: 1.8rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.4rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase; }\n\n@media (max-width: 1400px) {\n  .hm-grid {\n    grid-template-columns: minmax(0, 1fr) 40rem;\n    grid-template-rows: 34rem minmax(0, 1fr);\n    grid-column-gap: 3.2rem;\n    grid-row-gap: 3.6rem; }\n  .hm-join-map {\n    width: 34rem;\n    height: 34rem; }\n  .hm-join-body {\n    padding: 3rem 3.2rem; }\n  .hm-join-title {\n    font-size: 3.2rem; }\n  .hm-join-lobby {\n    margin-top: 2.4rem; }\n  .lb-btn.hm-btn-primary {\n    width: 24rem;\n    height: 5rem;\n    font-size: 1.7rem; }\n  .hm-mission-shot {\n    height: 16rem; }\n  .hm-row-name {\n    flex-basis: 20rem; } }\n\n@media (max-width: 1180px) {\n  .hm-grid {\n    display: flex;\n    flex-direction: column;\n    height: auto; }\n    .hm-grid > * + * {\n      margin-top: 3.2rem; }\n  .hm-join-map {\n    width: 28rem;\n    height: 28rem; }\n  .hm-tutorial {\n    margin-top: 1.6rem; } }\n\n@media (max-height: 820px) {\n  .hm-grid {\n    grid-template-rows: 30rem minmax(0, 1fr);\n    grid-row-gap: 2.4rem; }\n  .hm-join-map {\n    width: 30rem;\n    height: 30rem; }\n  .hm-join-body {\n    padding: 2.4rem 3.2rem; }\n  .hm-join-title {\n    font-size: 3rem; }\n  .hm-join-lobby {\n    margin-top: 1.6rem; }\n  .hm-mission-shot {\n    height: 12rem; }\n  .hm-tutorial {\n    height: 6rem; } }\n\n.hm-mission-card {\n  overflow: hidden;\n  background-color: #121416; }\n  .hm-mission-card > * {\n    position: relative; }\n  .hm-mission-card .pg-card-title {\n    margin-top: auto; }\n  .hm-mission-card .pg-card-footer {\n    margin-top: 0.6rem;\n    color: #d9d6cf; }\n\n.hm-mission-image, .hm-mission-shade, .hm-mission-card > .pg-card-corner {\n  position: absolute; }\n\n.hm-mission-image {\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  background-position: center;\n  background-size: cover;\n  transition: transform .6s ease-out; }\n  .hm-mission-card:hover .hm-mission-image {\n    transform: scale(1.05); }\n\n.hm-mission-shade {\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  background: linear-gradient(180deg, rgba(11, 12, 13, 0.15) 0%, rgba(11, 12, 13, 0.92) 78%); }\n\n.hm-row-text {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-width: 0; }\n  .hm-row-text .pg-row-name {\n    flex: none; }\n\n.hm-row-meta {\n  margin-top: 0.2rem;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-size: 1.3rem;\n  color: #8b9194; }\n  .hm-row-meta .icon {\n    display: inline-block;\n    width: 1.3rem;\n    height: 1.3rem;\n    vertical-align: -0.2rem; }\n\n.hm-side-section + .hm-side-section {\n  margin-top: 2.8rem; }\n\n.hm-host-again {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  margin-top: 1.4rem; }\n\n.hm-host-again-text {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  margin-left: 1.4rem; }\n\n.hm-host-again-title {\n  font-weight: 500;\n  font-size: 1.7rem;\n  color: #ece9e2; }\n\n.hm-host-again-btn {\n  width: 100%;\n  height: 4rem;\n  margin-top: 1.4rem; }\n\n.pg-browser {\n  flex-direction: row; }\n\n.br-main {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-width: 0; }\n\n.br-heading {\n  display: flex;\n  flex-direction: row;\n  align-items: flex-end;\n  justify-content: space-between;\n  flex-shrink: 0; }\n\n.br-updated {\n  margin-left: 0.6rem;\n  color: #8b9194; }\n\n.br-refresh {\n  margin-left: 0.6rem; }\n  .br-refresh:hover:not(:disabled) {\n    border-color: rgba(255, 255, 255, 0.2);\n    color: #ffffff; }\n\n.lb-btn-launch.br-create {\n  height: 4.8rem;\n  padding: 0 2.4rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.6rem;\n  letter-spacing: 0.25rem;\n  text-transform: uppercase; }\n  .lb-btn-launch.br-create .icon {\n    width: 1.6rem;\n    height: 1.6rem;\n    margin: 0 1rem 0 0; }\n\n.br-dev-warning {\n  margin-top: 1.6rem;\n  font-size: 1.4rem; }\n\n.br-filters {\n  display: flex;\n  flex-direction: row;\n  flex-wrap: wrap;\n  align-items: center;\n  flex-shrink: 0;\n  margin-top: 2.8rem;\n  padding-bottom: 1.6rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n  .br-filters > * {\n    margin-right: 2.4rem; }\n  .br-filters .lb-segmented button:first-child {\n    margin-left: 0; }\n  .br-filters .lb-switch-track {\n    margin-left: 0; }\n\n.br-search {\n  display: flex;\n  align-items: center;\n  width: 32rem;\n  height: 4rem;\n  padding: 0 1.2rem;\n  background: rgba(11, 12, 13, 0.4);\n  border: 1px solid rgba(255, 255, 255, 0.2);\n  border-radius: 0.2rem; }\n  .br-search .icon {\n    width: 1.6rem;\n    height: 1.6rem;\n    margin-right: 1rem;\n    color: #8b9194; }\n  .br-search input {\n    flex: 1;\n    min-width: 0;\n    background: transparent;\n    border: none;\n    outline: none;\n    font-family: 'Roboto';\n    font-size: 1.5rem;\n    color: #ece9e2; }\n    .br-search input::placeholder {\n      color: #8b9194; }\n  .br-search:focus-within {\n    border-color: #e9952a; }\n\n.br-switch-label {\n  margin-left: 1rem; }\n\n.br-sort {\n  display: flex;\n  align-items: center;\n  margin-left: auto; }\n  .br-sort.br-sort {\n    margin-right: 0; }\n\n.br-table-header, .br-row {\n  display: flex;\n  flex-direction: row;\n  align-items: center; }\n  .br-table-header > *, .br-row > * {\n    padding-right: 1.6rem; }\n\n.br-table-header {\n  flex-shrink: 0;\n  height: 4rem;\n  padding: 0 1.2rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08);\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.2rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #8b9194; }\n\n.br-th {\n  padding-top: 0;\n  padding-bottom: 0;\n  padding-left: 0;\n  background: transparent;\n  border: none;\n  outline: none;\n  font: inherit;\n  letter-spacing: inherit;\n  text-transform: inherit;\n  text-align: left;\n  color: inherit;\n  cursor: pointer; }\n  .br-th:hover {\n    color: #ffffff; }\n  .br-th.active {\n    color: #e9952a; }\n\n.br-rows {\n  flex: 1;\n  min-height: 0;\n  overflow-x: hidden;\n  overflow-y: auto;\n  outline: none; }\n\n.br-row {\n  width: 100%;\n  height: 5.6rem;\n  padding: 0 1.2rem 0 1rem;\n  background: transparent;\n  border: none;\n  border-left: 2px solid transparent;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.06);\n  outline: none;\n  font-family: 'Roboto';\n  font-size: 1.5rem;\n  text-align: left;\n  color: #d9d6cf;\n  cursor: pointer;\n  transition: background-color .15s; }\n  .br-row:hover {\n    background: rgba(255, 255, 255, 0.03); }\n  .br-row.selected {\n    background: rgba(233, 149, 42, 0.08);\n    border-left-color: #e9952a; }\n  .br-row.full > *:not(.br-col-status) {\n    opacity: 0.62; }\n\n.br-col-thumb {\n  flex: 0 0 3.6rem;\n  margin-right: 1.6rem; }\n  .br-col-thumb.pg-thumb {\n    padding-right: 0; }\n\n.br-col-name {\n  flex: 1.4 1 0;\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n  .br-row .br-col-name {\n    font-weight: 500;\n    font-size: 1.6rem;\n    color: #ece9e2; }\n\n.br-col-mode {\n  flex: 0 0 18rem;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n\n.br-col-map {\n  flex: 1 1 0;\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n\n.br-col-players {\n  flex: 0 0 13rem; }\n\n.br-col-status {\n  flex: 0 0 7rem;\n  text-align: right; }\n  .br-table-header > .br-col-status, .br-row > .br-col-status {\n    padding-right: 0; }\n  .br-row .br-col-status {\n    font-family: 'Roboto Condensed';\n    font-weight: bold;\n    font-size: 1.2rem;\n    letter-spacing: 0.2rem;\n    text-transform: uppercase; }\n\n.br-status-open {\n  color: #8fcf98; }\n\n.br-status-full {\n  color: #8b9194; }\n\n.br-empty {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  padding: 6rem 2rem;\n  text-align: center; }\n\n.br-empty-title {\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.8rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #ece9e2; }\n\n.br-empty-text {\n  margin-top: 0.8rem;\n  font-size: 1.5rem;\n  color: #8b9194; }\n\n.br-empty-actions {\n  display: flex;\n  margin-top: 2rem; }\n  .br-empty-actions .lb-btn + .lb-btn {\n    margin-left: 1.2rem; }\n\n.br-details {\n  display: flex;\n  flex-direction: column;\n  flex: 0 0 46rem;\n  min-height: 0;\n  margin-left: 4rem;\n  overflow-x: hidden;\n  overflow-y: auto; }\n\n.br-map {\n  position: relative;\n  flex-shrink: 0;\n  margin: 0.6rem 0.6rem 2rem; }\n  .br-map .lb-map-name, .br-map .br-map-mode {\n    display: block; }\n\n.br-map-mode {\n  font-size: 1.5rem;\n  color: #d9d6cf; }\n\n.br-sort .lb-label, .br-details-list .lb-label {\n  font-family: \"Roboto\";\n  font-weight: 400;\n  font-size: 1.5rem;\n  letter-spacing: 0;\n  text-transform: none;\n  color: #8b9194; }\n\n.br-details-name {\n  margin: 0 0 1.2rem;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-family: 'Roboto';\n  font-weight: 500;\n  font-size: 2.6rem;\n  color: #ffffff; }\n\n.br-details-list {\n  flex-shrink: 0; }\n\n.br-dots {\n  display: flex;\n  flex-direction: row; }\n\n.br-dot {\n  width: 1.2rem;\n  height: 1.2rem;\n  margin-left: 0.6rem;\n  border: 1px solid rgba(255, 255, 255, 0.25);\n  border-radius: 50%; }\n  .br-dot.taken {\n    background: #e9952a;\n    border-color: #e9952a; }\n\n.br-details-actions {\n  flex-shrink: 0;\n  margin-top: auto;\n  padding-top: 2.4rem; }\n  .br-details-actions > .lb-btn-launch {\n    width: 100%;\n    height: 6.4rem; }\n  .br-details-actions .lb-actions-row {\n    margin-bottom: 0; }\n  .br-details-actions .lb-hint {\n    margin-top: 1.2rem; }\n\n@media (max-width: 1400px) {\n  .br-details {\n    flex-basis: 38rem;\n    margin-left: 3rem; }\n  .br-col-mode {\n    flex-basis: 14rem; }\n  .br-search {\n    width: 24rem; } }\n\n@media (max-width: 1180px) {\n  .pg-browser {\n    overflow: hidden; }\n  .br-details {\n    flex-basis: 32rem; }\n  .br-col-mode {\n    display: none; }\n  .br-details-actions .lb-actions-row .lb-btn {\n    padding: 0 1.2rem;\n    font-family: 'Roboto Condensed';\n    font-weight: bold;\n    font-size: 1.5rem;\n    letter-spacing: 0.2rem;\n    text-transform: uppercase; } }\n\n@media (max-height: 820px) {\n  .br-filters {\n    margin-top: 2rem; }\n  .br-row {\n    height: 5rem; }\n  .br-details-actions > .lb-btn-launch {\n    height: 5.2rem; } }\n\n.pg-missions {\n  flex-direction: row; }\n\n.ms-list {\n  display: flex;\n  flex-direction: column;\n  flex: 0 0 44rem;\n  min-height: 0;\n  margin-right: 4.8rem; }\n\n.ms-list-header {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  justify-content: space-between;\n  flex-shrink: 0;\n  padding-bottom: 1.4rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n\n.ms-list-title {\n  display: flex;\n  align-items: center;\n  margin: 0;\n  font-family: \"Roboto\";\n  font-weight: 500;\n  font-size: 1.9rem;\n  letter-spacing: 0;\n  text-transform: none;\n  color: #ece9e2; }\n\n.ms-list-count {\n  margin-left: 0.8rem;\n  font-weight: 400;\n  font-variant-numeric: tabular-nums;\n  color: #8b9194; }\n\n.ms-position {\n  font-size: 1.5rem;\n  font-variant-numeric: tabular-nums;\n  color: #a3a7a9; }\n\n.ms-items {\n  flex: 1;\n  min-height: 0;\n  padding-top: 0.8rem;\n  overflow-x: hidden;\n  overflow-y: auto; }\n\n.ms-item {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  width: 100%;\n  padding: 1rem 1rem 1rem 1.2rem;\n  background: transparent;\n  border: none;\n  border-left: 2px solid transparent;\n  outline: none;\n  font-family: 'Roboto';\n  text-align: left;\n  cursor: pointer;\n  transition: background-color .15s; }\n  .ms-item:hover {\n    background: rgba(255, 255, 255, 0.03); }\n  .ms-item.selected {\n    background: rgba(233, 149, 42, 0.08);\n    border-left-color: #e9952a; }\n    .ms-item.selected .ms-item-title {\n      color: #ffffff; }\n\n.ms-hatch {\n  background-color: #15171a;\n  background-image: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0, rgba(255, 255, 255, 0.04) 6px, transparent 6px, transparent 12px); }\n\nimg.v6-nologo {\n  display: block;\n  width: 3rem;\n  height: auto;\n  opacity: 0.35;\n  filter: grayscale(1) brightness(1.5); }\n  .ms-item-image > img.v6-nologo {\n    width: 2.6rem;\n    height: auto;\n    object-fit: contain; }\n  .ms-preview-none > img.v6-nologo {\n    width: 6rem; }\n\n.ms-nopreview-tag {\n  margin-top: 1.4rem;\n  padding: 0.4rem 0.8rem;\n  border: 1px solid rgba(255, 255, 255, 0.08);\n  border-radius: 0.2rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.2rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #8b9194; }\n\n.ms-item-image {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  flex: 0 0 12.8rem;\n  height: 7.2rem;\n  overflow: hidden;\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  border-radius: 0.2rem; }\n  .ms-item-image img {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover; }\n  .ms-item-image .icon {\n    width: 2.4rem;\n    height: 2.4rem;\n    color: #8b9194; }\n\n.ms-item-text {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  margin-left: 1.6rem; }\n\n.ms-item-title {\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-weight: 500;\n  font-size: 1.8rem;\n  color: #d9d6cf; }\n\n.ms-item-meta {\n  margin-top: 0.4rem;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-size: 1.3rem;\n  color: #8b9194; }\n\n.ms-source {\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.15rem;\n  letter-spacing: 0.15rem;\n  text-transform: uppercase;\n  color: #d9d6cf; }\n  .ms-source.workshop {\n    color: #e9952a; }\n\n.ms-workshop-link {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  margin-top: 1.6rem;\n  padding-top: 1.6rem;\n  border-top: 1px solid rgba(255, 255, 255, 0.08);\n  font-size: 1.5rem;\n  color: #8b9194; }\n  .ms-workshop-link .icon {\n    width: 1.4rem;\n    height: 1.4rem; }\n  .ms-workshop-link > wars-icon:first-child {\n    margin-right: 1rem; }\n  .ms-workshop-link > wars-icon:last-child {\n    margin-left: auto; }\n\n.ms-main {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-width: 0; }\n\n.ms-top {\n  display: flex;\n  flex-direction: row;\n  flex: 1;\n  min-height: 0; }\n\n.ms-info {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-width: 30rem;\n  min-height: 0;\n  margin-right: 4rem; }\n\n.ms-info-header {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  justify-content: space-between;\n  flex-shrink: 0; }\n\n.ms-nav {\n  display: flex; }\n  .ms-nav .lb-btn {\n    width: 3.6rem;\n    padding: 0;\n    margin-left: 0.8rem; }\n    .ms-nav .lb-btn .icon {\n      margin: 0; }\n\n.ms-tags {\n  display: flex;\n  flex-wrap: wrap;\n  flex-shrink: 0;\n  margin-top: 1.4rem; }\n\n.ms-tag {\n  margin-right: 0.8rem;\n  padding: 0.4rem 1rem;\n  border: 1px solid rgba(255, 255, 255, 0.22);\n  border-radius: 0.2rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.2rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #d9d6cf; }\n  .ms-tag.workshop {\n    border-color: rgba(233, 149, 42, 0.6);\n    color: #e9952a; }\n\n.ms-tag-plain {\n  border-color: transparent;\n  font-family: 'Roboto';\n  font-weight: 400;\n  font-size: 1.4rem;\n  letter-spacing: 0.05rem;\n  text-transform: none;\n  color: #8b9194; }\n\n.ms-briefing-label {\n  display: block;\n  flex-shrink: 0;\n  margin-top: 3rem; }\n\n.ms-briefing {\n  min-height: 0;\n  margin: 1rem 0 0;\n  overflow-y: auto;\n  font-size: 1.7rem;\n  line-height: 1.6;\n  color: #d9d6cf; }\n\n.ms-preview {\n  position: relative;\n  flex: 0 0 auto;\n  align-self: flex-start;\n  width: 64rem;\n  max-width: 50%;\n  margin: 0.6rem;\n  background: #121416; }\n  .ms-preview::before {\n    content: \"\";\n    display: block;\n    padding-top: 56.25%; }\n  .ms-preview img {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    object-fit: cover; }\n\n.ms-preview-none {\n  position: absolute;\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  font-size: 1.4rem;\n  color: #8b9194; }\n  .ms-preview-none .icon {\n    width: 3.2rem;\n    height: 3.2rem;\n    margin-bottom: 1rem; }\n\n.ms-launch {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  flex-shrink: 0;\n  margin-top: 2.4rem;\n  padding-top: 2.4rem;\n  border-top: 1px solid rgba(255, 255, 255, 0.08); }\n  .ms-launch .lb-label {\n    margin-right: 1.6rem; }\n  .ms-launch .lb-segmented button:first-child {\n    margin-left: 0; }\n\n.ms-launch-hint {\n  flex: 1;\n  min-width: 0;\n  margin: 0 2.4rem;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  text-align: right;\n  font-size: 1.5rem;\n  color: #8b9194; }\n\n.lb-btn-launch.ms-launch-btn {\n  height: 6rem;\n  padding: 0 3.6rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 2rem;\n  letter-spacing: 0.5rem;\n  text-transform: uppercase; }\n\n@media (max-width: 1400px) {\n  .ms-list {\n    flex-basis: 34rem;\n    margin-right: 3rem; }\n  .ms-item-image {\n    flex-basis: 9.6rem;\n    height: 5.4rem; }\n  .ms-info {\n    margin-right: 2.4rem; } }\n\n@media (max-width: 1180px) {\n  .ms-list {\n    flex-basis: 30rem;\n    margin-right: 2.4rem; }\n  .ms-item-image {\n    flex-basis: 8rem;\n    height: 4.5rem; }\n  .ms-info {\n    min-width: 0; }\n  .ms-launch-hint {\n    visibility: hidden; }\n  .lb-btn-launch.ms-launch-btn {\n    padding: 0 2.4rem;\n    letter-spacing: 0.3rem; } }\n\n@media (max-height: 820px) {\n  .ms-briefing-label {\n    margin-top: 2rem; }\n  .ms-briefing {\n    font-size: 1.6rem; }\n  .lb-btn-launch.ms-launch-btn {\n    height: 5.2rem; } }\n\n.of-thumb {\n  flex: 0 0 6.4rem;\n  height: 3.6rem; }\n  .of-thumb .icon {\n    width: 1.6rem;\n    height: 1.6rem; }\n  .hm-host-again .of-thumb {\n    flex-basis: 9.6rem;\n    height: 5.4rem; }\n\n@media (max-width: 1180px) {\n  .pg-page .pg-cards .pg-card {\n    height: auto;\n    min-height: 19rem; } }\n\n.st-page {\n  flex-direction: row;\n  align-items: stretch; }\n\n.st-nav {\n  flex: 0 0 42rem;\n  display: flex;\n  flex-direction: column;\n  margin-right: 6.4rem; }\n\n.st-nav-title {\n  display: flex;\n  align-items: center;\n  height: 3.2rem;\n  margin: 0 0 1.2rem;\n  margin: 0;\n  font-family: \"Roboto\";\n  font-weight: 500;\n  font-size: 1.9rem;\n  letter-spacing: 0;\n  text-transform: none;\n  color: #ece9e2; }\n\n.st-categories {\n  margin: 0;\n  padding: 0;\n  list-style: none;\n  border-top: 1px solid rgba(255, 255, 255, 0.08); }\n\n.st-category {\n  display: flex;\n  align-items: center;\n  width: 100%;\n  height: 8rem;\n  padding: 0 1.6rem 0 1.8rem;\n  background: transparent;\n  border: none;\n  border-left: 2px solid transparent;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.06);\n  outline: none;\n  text-align: left;\n  color: inherit;\n  font-family: 'Roboto';\n  cursor: pointer;\n  transition: background-color .15s; }\n  .st-category wars-icon {\n    display: flex;\n    flex-shrink: 0;\n    margin-right: 1.4rem; }\n  .st-category .icon {\n    width: 2rem;\n    height: 2rem;\n    color: #8b9194; }\n  .st-category:hover {\n    background-color: rgba(255, 255, 255, 0.035); }\n  .st-category.active {\n    background-color: rgba(233, 149, 42, 0.08);\n    border-left-color: #e9952a; }\n    .st-category.active .icon, .st-category.active .st-category-title {\n      color: #e9952a; }\n\n.st-category-text {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-width: 0; }\n\n.st-category-title {\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.7rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #d9d6cf; }\n\n.st-category-desc {\n  margin-top: 0.4rem;\n  overflow: hidden;\n  font-size: 1.4rem;\n  color: #8b9194;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n\n.st-dot {\n  flex-shrink: 0;\n  width: 0.8rem;\n  height: 0.8rem;\n  margin-left: 1.2rem;\n  border-radius: 50%;\n  background: #e9952a; }\n\n.st-main {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  flex: 0 1 90rem;\n  min-width: 0; }\n\n.st-heading {\n  padding-bottom: 2rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n  .st-heading .pg-title {\n    margin-top: 0;\n    font-size: 3.8rem;\n    line-height: 4.6rem; }\n\n.st-calibration {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  margin-top: 2.4rem;\n  padding: 2.4rem;\n  background: #000000;\n  border: 1px solid rgba(255, 255, 255, 0.08);\n  border-radius: 0.2rem; }\n  .st-calibration p {\n    max-width: 36rem;\n    margin: 0;\n    font-size: 1.5rem;\n    line-height: 1.5;\n    color: #d9d6cf; }\n\n.st-calibration-symbols {\n  display: flex;\n  margin-right: 4rem; }\n\n.st-calibration-logo {\n  flex-shrink: 0;\n  width: 60px;\n  height: 52px;\n  margin-right: 2.8rem;\n  overflow: hidden; }\n  .st-calibration-logo img {\n    display: block;\n    height: 52px; }\n\n.st-tabs {\n  display: flex;\n  flex-direction: row;\n  flex-shrink: 0;\n  margin-top: 1.6rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n\n.st-tab {\n  display: flex;\n  align-items: center;\n  height: 4.8rem;\n  margin: 0 3.6rem -1px 0;\n  padding: 0;\n  background: transparent;\n  border: none;\n  border-bottom: 2px solid transparent;\n  outline: none;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.5rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #8b9194;\n  cursor: pointer;\n  transition: color .15s, border-color .15s; }\n  .st-tab:hover {\n    color: #ffffff; }\n  .st-tab.active {\n    border-bottom-color: #e9952a;\n    color: #ece9e2; }\n  .st-tab .st-dot {\n    margin-left: 1rem; }\n\n.st-tab-count {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  min-width: 2.4rem;\n  height: 2rem;\n  margin-left: 1rem;\n  padding: 0 0.7rem;\n  background: rgba(255, 255, 255, 0.08);\n  border-radius: 1rem;\n  font-family: \"Roboto\";\n  font-variant-numeric: tabular-nums;\n  font-weight: normal;\n  font-size: 1.2rem;\n  letter-spacing: 0;\n  color: #d9d6cf; }\n\n.st-tab-badge {\n  display: flex;\n  align-items: center;\n  height: 2rem;\n  margin-left: 1rem;\n  padding: 0 0.6rem;\n  border: 1px solid rgba(255, 255, 255, 0.18);\n  border-radius: 0.2rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.1rem;\n  letter-spacing: 0.16rem;\n  text-transform: uppercase;\n  color: #8b9194; }\n\n.st-note {\n  display: flex;\n  align-items: flex-start;\n  flex-shrink: 0;\n  margin-top: 1.6rem;\n  padding: 1.4rem 1.6rem;\n  background: rgba(255, 255, 255, 0.03);\n  border: 1px solid rgba(255, 255, 255, 0.08);\n  border-left: 2px solid #8b9194;\n  border-radius: 0.2rem; }\n  .st-note .icon {\n    flex-shrink: 0;\n    width: 1.6rem;\n    height: 1.6rem;\n    margin: 0.3rem 1.2rem 0 0;\n    color: #d9d6cf; }\n  .st-note p {\n    margin: 0;\n    font-size: 1.5rem;\n    line-height: 1.5;\n    color: #d9d6cf; }\n\n.st-note-title {\n  color: #ece9e2; }\n\n.st-hint.st-hint-moved {\n  color: #e9952a; }\n\n.st-rows {\n  flex: 1;\n  min-height: 0;\n  margin-top: 0.8rem;\n  padding: 0 1.2rem 9.6rem 0;\n  overflow-y: auto; }\n\n.st-header {\n  display: flex;\n  align-items: baseline;\n  padding: 2.8rem 0 1rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.1); }\n  .st-header h3 {\n    margin: 0;\n    font-family: \"Roboto\";\n    font-weight: 500;\n    font-size: 1.8rem;\n    letter-spacing: 0;\n    text-transform: none;\n    color: #ece9e2;\n    margin: 0 1.4rem 0 0; }\n\n.st-hint {\n  font-size: 1.4rem;\n  color: #8b9194; }\n\n.st-row {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  min-height: 6.6rem;\n  padding: 1rem 0;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.06); }\n  .st-row.disabled .st-label {\n    opacity: 0.45; }\n\n.st-label {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  margin-right: 3.2rem; }\n  .st-label .st-hint {\n    margin-top: 0.3rem; }\n\n.st-label-text {\n  display: flex;\n  align-items: center;\n  font-size: 1.7rem;\n  color: #ece9e2; }\n\n.st-changed {\n  margin-left: 0.8rem;\n  font-size: 1.4rem;\n  color: #f0a040; }\n\n.st-control {\n  display: flex;\n  align-items: center;\n  justify-content: flex-end;\n  flex: 0 0 34rem; }\n\n.lb-select-wrap.st-select {\n  display: flex;\n  width: 100%; }\n  .lb-select-wrap.st-select .lb-select {\n    width: 100%;\n    height: 4rem;\n    padding: 0 3.4rem 0 1.2rem;\n    background: rgba(255, 255, 255, 0.03);\n    border: 1px solid rgba(255, 255, 255, 0.14);\n    border-radius: 0.2rem; }\n    .lb-select-wrap.st-select .lb-select:focus {\n      border-color: #e9952a; }\n  .lb-select-wrap.st-select .icon {\n    right: 1.2rem; }\n\n.lb-segmented.st-seg {\n  padding: 0.3rem;\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  border-radius: 0.2rem; }\n  .lb-segmented.st-seg button {\n    height: 3.2rem;\n    padding: 0 1.2rem;\n    font-family: 'Roboto Condensed';\n    font-weight: bold;\n    font-size: 1.4rem;\n    letter-spacing: 0.1rem;\n    text-transform: uppercase;\n    border-radius: 0.2rem;\n    white-space: nowrap; }\n    .lb-segmented.st-seg button:first-child {\n      margin-left: 0; }\n\n.st-slider {\n  display: flex;\n  align-items: center;\n  width: 100%; }\n  .st-slider input {\n    flex: 1;\n    min-width: 0;\n    margin: 0;\n    cursor: pointer; }\n    .st-slider input:disabled {\n      opacity: 0.45;\n      cursor: default; }\n\n.st-slider input[type=range] {\n  -webkit-appearance: none;\n  height: 2rem;\n  background: transparent;\n  outline: none; }\n  .st-slider input[type=range]::-webkit-slider-runnable-track {\n    height: 0.4rem;\n    background: rgba(255, 255, 255, 0.16);\n    border-radius: 0.2rem; }\n  .st-slider input[type=range]::-webkit-slider-thumb {\n    -webkit-appearance: none;\n    width: 1.6rem;\n    height: 1.6rem;\n    margin-top: -0.6rem;\n    border-radius: 50%;\n    background: #e9952a; }\n  .st-slider input[type=range]:hover:not(:disabled)::-webkit-slider-thumb, .st-slider input[type=range]:focus::-webkit-slider-thumb {\n    background: #f3a944; }\n\n.st-slider-value {\n  width: 5.6rem;\n  margin-left: 1.4rem;\n  text-align: right;\n  font-family: \"Roboto\";\n  font-variant-numeric: tabular-nums;\n  font-size: 1.5rem;\n  color: #d9d6cf; }\n\n.st-key {\n  min-width: 12rem;\n  height: 3.8rem;\n  padding: 0 1.4rem;\n  background: rgba(255, 255, 255, 0.04);\n  border: 1px solid rgba(255, 255, 255, 0.16);\n  border-radius: 0.2rem;\n  outline: none;\n  font-family: \"Roboto\";\n  font-variant-numeric: tabular-nums;\n  font-size: 1.5rem;\n  color: #ece9e2;\n  text-transform: uppercase;\n  cursor: pointer;\n  transition: border-color .15s, color .15s; }\n  .st-key:hover {\n    border-color: rgba(255, 255, 255, 0.4); }\n  .st-key.listening {\n    background: rgba(233, 149, 42, 0.12);\n    border-color: #e9952a;\n    font-family: 'Roboto';\n    text-transform: none;\n    color: #e9952a; }\n\n.st-action {\n  display: flex;\n  align-items: center; }\n\n.st-mic-level {\n  position: relative;\n  width: 12rem;\n  height: 0.6rem;\n  margin-right: 1.6rem;\n  overflow: hidden;\n  background: rgba(255, 255, 255, 0.12);\n  border-radius: 0.2rem; }\n  .st-mic-level span {\n    position: absolute;\n    top: 0;\n    bottom: 0;\n    left: 0;\n    background: #8fcf98;\n    transition: width .1s; }\n\n.st-bar, .st-saved {\n  position: absolute;\n  left: 0;\n  bottom: 0;\n  display: flex;\n  align-items: center;\n  background: #15171a;\n  border-radius: 0.2rem;\n  animation: st-up .18s ease-out; }\n\n.st-bar {\n  right: 1.2rem;\n  height: 6.8rem;\n  padding: 0 1.2rem 0 2.2rem;\n  border: 1px solid rgba(233, 149, 42, 0.45);\n  box-shadow: 0 1.8rem 4rem rgba(0, 0, 0, 0.6); }\n  .st-bar .st-dot {\n    margin: 0 1.2rem 0 0; }\n  .st-bar .lb-btn {\n    margin-left: 1.2rem; }\n\n.st-bar-title {\n  flex-shrink: 0;\n  margin-right: 1.2rem;\n  font-size: 1.6rem;\n  color: #ece9e2; }\n\n.st-bar-summary {\n  flex: 1;\n  min-width: 0;\n  overflow: hidden;\n  font-size: 1.5rem;\n  color: #8b9194;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n\n.lb-btn.st-apply {\n  background: #e9952a;\n  border-color: #e9952a;\n  color: #15110b; }\n  .lb-btn.st-apply:hover:not(:disabled) {\n    background: #f3a944;\n    border-color: #f3a944;\n    color: #15110b; }\n\n.st-saved {\n  height: 4.8rem;\n  padding: 0 1.8rem;\n  border: 1px solid rgba(143, 207, 152, 0.4);\n  font-size: 1.5rem;\n  color: #8fcf98; }\n  .st-saved .icon {\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-right: 1rem; }\n\n@keyframes st-up {\n  from {\n    opacity: 0;\n    transform: translateY(1.2rem); }\n  to {\n    opacity: 1;\n    transform: none; } }\n\n@media (max-width: 1400px) {\n  .st-nav {\n    flex-basis: 32rem;\n    margin-right: 4rem; }\n  .st-calibration-symbols {\n    margin-right: 2.4rem; }\n  .st-calibration-logo {\n    margin-right: 1.6rem; }\n  .st-category {\n    height: 7rem; }\n  .st-control {\n    flex-basis: 30rem; } }\n\n@media (max-height: 820px) {\n  .st-category {\n    height: 6.4rem; }\n  .st-category-desc {\n    display: none; }\n  .st-heading {\n    padding-bottom: 1.4rem; }\n    .st-heading .pg-title {\n      font-size: 3rem;\n      line-height: 3.8rem; }\n  .st-row {\n    min-height: 5.6rem;\n    padding: 0.6rem 0; } }\n\n#page.page-ingame::before {\n  background: radial-gradient(ellipse at 50% 45%, rgba(11, 12, 13, 0.55), rgba(11, 12, 13, 0.82)); }\n\n.ig-page {\n  align-items: center;\n  overflow-y: auto; }\n\n.ig-card {\n  position: relative;\n  flex-shrink: 0;\n  width: 60rem;\n  margin: 6rem 0 2rem;\n  padding: 3.6rem 4rem 3.2rem;\n  background: rgba(18, 20, 22, 0.96);\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  box-shadow: 0 3rem 8rem rgba(0, 0, 0, 0.65);\n  animation: st-up .18s ease-out; }\n\n.ig-title {\n  margin: 0;\n  font-family: 'Roboto';\n  font-weight: 500;\n  font-size: 3.8rem;\n  line-height: 4.6rem;\n  color: #ffffff; }\n\n.ig-status {\n  margin: 0.6rem 0 0;\n  font-size: 1.6rem;\n  line-height: 1.45;\n  color: #d9d6cf; }\n\n.lb-btn-launch.ig-return {\n  justify-content: flex-start;\n  width: 100%;\n  height: 6.4rem;\n  margin-top: 2.8rem;\n  padding: 0 2.2rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 2rem;\n  letter-spacing: 0.4rem;\n  text-transform: uppercase; }\n  .lb-btn-launch.ig-return .icon {\n    width: 2rem;\n    height: 2rem;\n    margin: 0 1.4rem 0 0; }\n\n.ig-key {\n  display: flex;\n  align-items: center;\n  height: 2.6rem;\n  margin-left: auto;\n  padding: 0 0.8rem;\n  border: 1px solid rgba(21, 17, 11, 0.35);\n  border-radius: 0.2rem;\n  font-family: \"Roboto\";\n  font-weight: normal;\n  font-size: 1.3rem;\n  font-variant-numeric: tabular-nums;\n  letter-spacing: 0; }\n\n.ig-rows {\n  margin-top: 2rem;\n  border-top: 1px solid rgba(255, 255, 255, 0.08); }\n\n.ig-row {\n  display: flex;\n  align-items: center;\n  height: 6.4rem;\n  padding: 0 0.8rem 0 0.4rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.06);\n  color: #ece9e2;\n  transition: background-color .15s; }\n  .ig-row:hover {\n    background-color: rgba(255, 255, 255, 0.04); }\n  .ig-row > .icon, .ig-row > wars-icon .icon {\n    width: 1.4rem;\n    height: 1.4rem;\n    color: #8b9194; }\n\n.ig-row-icon {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  flex-shrink: 0;\n  width: 3.6rem;\n  height: 3.6rem;\n  margin-right: 1.6rem;\n  background: rgba(255, 255, 255, 0.05);\n  border-radius: 0.2rem; }\n  .ig-row-icon .icon {\n    width: 1.8rem;\n    height: 1.8rem;\n    color: #d9d6cf; }\n\n.ig-row-text {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-width: 0; }\n\n.ig-row-title {\n  display: flex;\n  align-items: center;\n  font-size: 1.7rem;\n  color: #ece9e2; }\n\n.ig-dev {\n  margin-left: 0.8rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.1rem;\n  letter-spacing: 0.16rem;\n  text-transform: uppercase;\n  color: #8b9194; }\n\n.ig-row-desc {\n  margin-top: 0.3rem;\n  font-size: 1.4rem;\n  color: #8b9194; }\n\n.ig-section-title {\n  margin: 0;\n  font-family: \"Roboto\";\n  font-weight: 500;\n  font-size: 1.6rem;\n  letter-spacing: 0;\n  text-transform: none;\n  color: #ece9e2;\n  margin: 2.6rem 0 1.2rem; }\n\n.ig-leave {\n  display: flex;\n  flex-direction: row; }\n\n.ig-leave-btn {\n  display: flex;\n  flex-direction: column;\n  align-items: flex-start;\n  justify-content: center;\n  flex: 1;\n  min-width: 0;\n  min-height: 7.6rem;\n  padding: 1.2rem 1.6rem;\n  background: transparent;\n  border: 1px solid rgba(255, 255, 255, 0.16);\n  border-radius: 0.2rem;\n  outline: none;\n  text-align: left;\n  color: #ece9e2;\n  cursor: pointer;\n  transition: background-color .15s, border-color .15s, color .15s; }\n  .ig-leave-btn + .ig-leave-btn {\n    margin-left: 1.2rem; }\n  .ig-leave-btn:hover {\n    border-color: rgba(255, 255, 255, 0.4);\n    color: #ffffff; }\n  .ig-leave-btn.ig-danger {\n    border-color: rgba(224, 100, 92, 0.45);\n    color: #e0645c; }\n    .ig-leave-btn.ig-danger .ig-leave-desc {\n      color: #b98580; }\n    .ig-leave-btn.ig-danger:hover {\n      background: rgba(224, 100, 92, 0.1);\n      border-color: #e0645c; }\n\n.ig-leave-title {\n  display: flex;\n  align-items: center;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.5rem;\n  letter-spacing: 0.12rem;\n  text-transform: uppercase;\n  white-space: nowrap; }\n  .ig-leave-title .icon {\n    width: 1.5rem;\n    height: 1.5rem;\n    margin-right: 0.8rem; }\n\n.ig-leave-desc {\n  margin-top: 0.5rem;\n  font-family: 'Roboto';\n  font-size: 1.3rem;\n  line-height: 1.35;\n  color: #8b9194; }\n\n.ig-confirm {\n  padding: 1.8rem 1.8rem 1.6rem;\n  background: rgba(224, 100, 92, 0.08);\n  border: 1px solid rgba(224, 100, 92, 0.45);\n  border-radius: 0.2rem;\n  animation: st-up .18s ease-out; }\n\n.ig-confirm-question {\n  margin: 0;\n  font-size: 1.6rem;\n  line-height: 1.45;\n  color: #ffffff; }\n\n.ig-confirm-text {\n  margin: 0.4rem 0 0;\n  font-size: 1.4rem;\n  line-height: 1.45;\n  color: #d9d6cf; }\n\n.ig-confirm-buttons {\n  display: flex;\n  justify-content: flex-end;\n  margin-top: 1.6rem; }\n  .ig-confirm-buttons .lb-btn + .lb-btn {\n    margin-left: 1rem; }\n\n.lb-btn.ig-danger-solid {\n  background: #c9473f;\n  border-color: #c9473f;\n  color: #ffffff; }\n  .lb-btn.ig-danger-solid:hover:not(:disabled) {\n    background: #dd5a51;\n    border-color: #dd5a51;\n    color: #ffffff; }\n\n@media (max-height: 820px) {\n  .ig-card {\n    margin-top: 2rem;\n    padding: 2.8rem 3.2rem 2.6rem; }\n  .ig-title {\n    font-size: 3.2rem;\n    line-height: 4rem; }\n  .lb-btn-launch.ig-return {\n    height: 5.6rem;\n    margin-top: 2rem; }\n  .ig-row {\n    height: 5.6rem; }\n  .ig-section-title {\n    margin-top: 2rem; } }\n\n@keyframes ws-spin {\n  to {\n    transform: rotate(360deg); } }\n\n.ws-spin .icon {\n  animation: ws-spin 1s linear infinite; }\n\n.ws-mono {\n  font-family: monospace;\n  letter-spacing: 0; }\n\n.ws-ok {\n  color: #8fcf98; }\n\n.ws-warn {\n  color: #f3a944; }\n\n.ws-error {\n  color: #e0645c; }\n\n.ws-icon-after .icon, .lb-btn .ws-icon-after .icon {\n  margin: 0 0 0 0.8rem; }\n\n.ws-alert {\n  display: flex;\n  align-items: flex-start;\n  flex-shrink: 0;\n  padding: 1.4rem 1.6rem;\n  border-radius: 0.2rem;\n  font-size: 1.5rem;\n  line-height: 1.45;\n  color: #d9d6cf; }\n  .ws-alert > wars-icon .icon {\n    flex-shrink: 0;\n    width: 1.8rem;\n    height: 1.8rem;\n    margin: 0.1rem 1.2rem 0 0; }\n  .ws-alert p {\n    margin: 0; }\n  .ws-alert a {\n    color: #e9952a; }\n    .ws-alert a:hover {\n      color: #f3a944; }\n\n.ws-alert-warn {\n  background: rgba(233, 149, 42, 0.08);\n  border: 1px solid rgba(233, 149, 42, 0.4); }\n  .ws-alert-warn > wars-icon .icon {\n    color: #f3a944; }\n\n.ws-alert-error {\n  margin-top: 2.4rem;\n  background: rgba(224, 100, 92, 0.08);\n  border: 1px solid rgba(224, 100, 92, 0.45); }\n  .ws-alert-error > wars-icon .icon {\n    color: #e0645c; }\n\n.ws-alert-title {\n  color: #ffffff; }\n\n.ws-progress-label {\n  display: flex;\n  justify-content: space-between;\n  margin-top: 2.2rem;\n  font-size: 1.5rem;\n  color: #d9d6cf; }\n\n.ws-progress {\n  height: 0.4rem;\n  margin-top: 1rem;\n  overflow: hidden;\n  border-radius: 0.2rem;\n  background: rgba(255, 255, 255, 0.08); }\n  .ws-progress > div {\n    height: 100%;\n    background: #e9952a;\n    transition: width .3s; }\n\n.ws-facts {\n  margin: 1.8rem 0 0;\n  border-top: 1px solid rgba(255, 255, 255, 0.08); }\n  .ws-facts > div {\n    display: flex;\n    align-items: baseline;\n    min-height: 4rem;\n    padding: 0.8rem 0;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.06);\n    font-size: 1.5rem; }\n  .ws-facts dt {\n    flex: 0 0 13rem;\n    font-family: 'Roboto Condensed';\n    font-weight: bold;\n    font-size: 1.25rem;\n    letter-spacing: 0.16rem;\n    text-transform: uppercase;\n    color: #8b9194; }\n  .ws-facts dd {\n    min-width: 0;\n    margin: 0;\n    overflow: hidden;\n    text-overflow: ellipsis;\n    color: #d9d6cf; }\n\n.ws-dialog-backdrop {\n  position: fixed;\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  z-index: 50;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  padding: 4rem 2.4rem;\n  background: rgba(4, 5, 6, 0.66); }\n\n.ws-dialog {\n  position: relative;\n  width: 64rem;\n  max-width: 100%;\n  max-height: 100%;\n  padding: 2.8rem 2.8rem 2.4rem;\n  overflow-x: hidden;\n  overflow-y: auto;\n  background: #121416;\n  border: 1px solid rgba(255, 255, 255, 0.12);\n  border-radius: 0.2rem;\n  box-shadow: 0 3rem 8rem rgba(0, 0, 0, 0.7);\n  color: #ece9e2; }\n\n.ws-dialog-wide {\n  width: 88rem; }\n\n.ws-dialog-title {\n  margin: 0;\n  font-family: 'Roboto';\n  font-weight: 500;\n  font-size: 2.6rem;\n  line-height: 1.25;\n  color: #ffffff;\n  word-break: break-word; }\n\n.ws-dialog-message {\n  display: flex;\n  align-items: flex-start;\n  margin: 1.4rem 0 0;\n  font-size: 1.6rem;\n  line-height: 1.45; }\n  .ws-dialog-message .icon {\n    flex-shrink: 0;\n    width: 1.6rem;\n    height: 1.6rem;\n    margin: 0.3rem 1rem 0 0; }\n\n.ws-dialog .ws-alert {\n  margin-top: 1.4rem; }\n\n.ws-dialog-section {\n  margin: 2.2rem 0 0.8rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.3rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #8b9194; }\n\n.ws-dialog-hint {\n  margin: 0.8rem 0;\n  font-size: 1.35rem;\n  line-height: 1.45;\n  color: #8b9194; }\n  .ws-dialog-hint.ws-warn {\n    color: #f3a944; }\n\n.ws-dialog-note {\n  margin: 1.6rem 0 0;\n  font-size: 1.4rem;\n  line-height: 1.5;\n  color: #8b9194; }\n\n.ws-dialog-actions {\n  display: flex;\n  justify-content: flex-end;\n  margin-top: 2.2rem; }\n  .ws-dialog-actions .lb-btn + .lb-btn {\n    margin-left: 1rem; }\n\n.lb-btn-launch.ws-dialog-launch {\n  padding: 0 2.4rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.5rem;\n  letter-spacing: 0.24rem;\n  text-transform: uppercase; }\n\n.ws-table {\n  width: 100%;\n  border-collapse: collapse;\n  table-layout: fixed;\n  font-size: 1.4rem;\n  color: #8b9194; }\n  .ws-table th {\n    padding: 0.8rem 1.2rem 0.8rem 0;\n    border-top: 1px solid rgba(255, 255, 255, 0.08);\n    border-bottom: 1px solid rgba(255, 255, 255, 0.06);\n    font-family: 'Roboto Condensed';\n    font-weight: bold;\n    font-size: 1.2rem;\n    letter-spacing: 0.16rem;\n    text-transform: uppercase;\n    color: #8b9194;\n    text-align: left; }\n  .ws-table td {\n    padding: 0.9rem 1.2rem 0.9rem 0;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.06);\n    overflow: hidden;\n    white-space: nowrap;\n    text-overflow: ellipsis; }\n  .ws-table td:last-child, .ws-table th:last-child {\n    padding-right: 0; }\n  .ws-table tbody tr:first-child td {\n    border-top: 1px solid rgba(255, 255, 255, 0.08); }\n  .ws-table thead + tbody tr:first-child td {\n    border-top: none; }\n\n.ws-table-details th:first-child, .ws-table-details td:first-child {\n  width: 13rem; }\n\n.ws-table-details th:last-child, .ws-table-details td:last-child {\n  width: 10rem; }\n\n.ws-table-details tr.changed .ws-table-new {\n  color: #ece9e2; }\n\n.ws-table-details tr.changed .ws-table-status {\n  color: #f3a944; }\n\n.ws-table-label {\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.3rem;\n  letter-spacing: 0.16rem;\n  text-transform: uppercase;\n  color: #d9d6cf; }\n\n.ws-table-status {\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.2rem;\n  letter-spacing: 0.16rem;\n  text-transform: uppercase;\n  text-align: right; }\n\n.ws-files {\n  max-height: 24rem;\n  overflow-y: auto; }\n\n.ws-table-files td {\n  padding-top: 0.8rem;\n  padding-bottom: 0.8rem; }\n\n.ws-table-files .ws-table-path {\n  font-size: 1.3rem; }\n\n.ws-table-files .ws-table-size {\n  width: 9rem;\n  font-size: 1.3rem;\n  text-align: right; }\n\n.ws-table-files td.ws-table-status {\n  width: 15rem; }\n\n.ws-table-files .ws-file-added .ws-table-status {\n  color: #8fcf98; }\n\n.ws-table-files .ws-file-changed .ws-table-status {\n  color: #f3a944; }\n\n.ws-table-files .ws-file-removed .ws-table-status {\n  color: #e0645c; }\n\n.ws-table-files .ws-file-upload .ws-table-status {\n  color: #d9d6cf; }\n\n.ws-table-files tr:not(.ws-file-same) .ws-table-path {\n  color: #ece9e2; }\n\n.ws-changenote {\n  margin-top: 2.2rem; }\n\n.wp-page {\n  flex-direction: row; }\n\n.wp-list {\n  display: flex;\n  flex-direction: column;\n  flex: 0 0 44rem;\n  min-height: 0;\n  margin-right: 6.4rem; }\n\n.wp-back {\n  display: inline-flex;\n  align-items: center;\n  align-self: flex-start;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.2rem;\n  letter-spacing: 0.25rem;\n  text-transform: uppercase;\n  color: #a3a7a9; }\n  .wp-back .icon {\n    width: 1.2rem;\n    height: 1.2rem;\n    margin-right: 0.6rem; }\n  .wp-back:hover {\n    color: #ece9e2; }\n\n.wp-list-title {\n  margin: 0;\n  font-family: \"Roboto\";\n  font-weight: 500;\n  font-size: 1.9rem;\n  letter-spacing: 0;\n  text-transform: none;\n  color: #ece9e2;\n  margin: 1.8rem 0 1.2rem; }\n\n.wp-items {\n  flex: 1;\n  min-height: 0;\n  overflow-x: hidden;\n  overflow-y: auto;\n  border-top: 1px solid rgba(255, 255, 255, 0.08); }\n\n.wp-item {\n  display: flex;\n  align-items: center;\n  width: 100%;\n  min-height: 7.6rem;\n  padding: 1.4rem 1.6rem 1.4rem 1.8rem;\n  background: transparent;\n  border: none;\n  border-left: 2px solid transparent;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.06);\n  outline: none;\n  font-family: 'Roboto';\n  text-align: left;\n  color: #d9d6cf;\n  cursor: pointer;\n  transition: background-color .15s; }\n  .wp-item:hover:not(:disabled) {\n    background: rgba(255, 255, 255, 0.03); }\n  .wp-item:disabled {\n    cursor: default; }\n  .wp-item.selected {\n    background: rgba(233, 149, 42, 0.08);\n    border-left-color: #e9952a; }\n    .wp-item.selected .wp-item-title {\n      color: #ffffff; }\n\n.wp-item-new {\n  min-height: 6.4rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.5rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase; }\n  .wp-item-new .icon {\n    width: 1.6rem;\n    height: 1.6rem;\n    margin-right: 1.2rem; }\n  .wp-item-new.selected {\n    color: #ffffff; }\n\n.wp-item-text {\n  display: flex;\n  flex-direction: column;\n  min-width: 0; }\n\n.wp-item-title {\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-weight: 500;\n  font-size: 1.7rem;\n  color: #ece9e2; }\n\n.wp-item-meta {\n  margin-top: 0.4rem;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-size: 1.3rem;\n  color: #8b9194; }\n\n.wp-item-warning {\n  display: flex;\n  align-items: center;\n  margin-top: 0.4rem;\n  font-size: 1.3rem;\n  color: #f3a944; }\n  .wp-item-warning .icon {\n    flex-shrink: 0;\n    width: 1.2rem;\n    height: 1.2rem;\n    margin-right: 0.6rem; }\n\n.wp-items-status {\n  display: flex;\n  align-items: center;\n  margin: 0;\n  padding: 1.6rem 1.8rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.06);\n  font-size: 1.4rem;\n  line-height: 1.45;\n  color: #8b9194; }\n  .wp-items-status .icon {\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-right: 1rem; }\n  .wp-items-status.ws-error {\n    color: #e0645c; }\n\n.wp-main {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  min-width: 0; }\n\n.wp-heading {\n  display: flex;\n  align-items: flex-end;\n  justify-content: space-between;\n  flex-shrink: 0;\n  padding-bottom: 2rem;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.08); }\n  .wp-heading > div {\n    min-width: 0; }\n  .wp-heading .pg-title {\n    overflow: hidden;\n    white-space: nowrap;\n    text-overflow: ellipsis; }\n\n.wp-item-link {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  height: 4rem;\n  margin-left: 2rem;\n  font-size: 1.5rem;\n  color: #e9952a; }\n  .wp-item-link .ws-mono {\n    margin-left: 0.6rem;\n    font-size: 1.4rem; }\n  .wp-item-link .icon {\n    width: 1.2rem;\n    height: 1.2rem;\n    margin-left: 0.8rem; }\n  .wp-item-link:hover {\n    color: #f3a944; }\n\n.wp-body {\n  display: flex;\n  flex-direction: row;\n  flex: 1;\n  min-height: 0;\n  margin-bottom: 2rem;\n  padding-top: 2.4rem;\n  overflow-x: hidden;\n  overflow-y: auto; }\n\n.wp-fields {\n  display: flex;\n  flex-direction: column;\n  flex: 0 1 70rem;\n  min-width: 0;\n  margin-right: 5.6rem; }\n  .wp-fields > * + * {\n    margin-top: 2.2rem; }\n\n.wp-fieldset {\n  min-width: 0;\n  margin: 2.2rem 0 0;\n  padding: 0;\n  border: none; }\n  .wp-fieldset > * + * {\n    margin-top: 2.2rem; }\n  .wp-fieldset:disabled {\n    opacity: 0.5; }\n\n.wp-field {\n  display: flex;\n  flex-direction: column; }\n\n.wp-label {\n  display: flex;\n  justify-content: space-between;\n  margin-bottom: 0.8rem;\n  font-size: 1.5rem;\n  color: #8b9194; }\n\n.wp-label-note {\n  margin-left: 0.4rem;\n  margin-right: auto;\n  font-family: 'Roboto';\n  font-weight: normal;\n  letter-spacing: 0;\n  text-transform: none; }\n\n.wp-count {\n  font-variant-numeric: tabular-nums;\n  font-weight: normal;\n  font-size: 1.2rem;\n  letter-spacing: 0; }\n\n.wp-input, .wp-select select {\n  width: 100%;\n  height: 4.2rem;\n  padding: 0 1.2rem;\n  background: rgba(11, 12, 13, 0.4);\n  border: 1px solid rgba(255, 255, 255, 0.2);\n  border-radius: 0.2rem;\n  outline: none;\n  font-family: 'Roboto';\n  font-size: 1.6rem;\n  color: #ece9e2; }\n  .wp-input::placeholder, .wp-select select::placeholder {\n    color: #8b9194; }\n  .wp-input:focus, .wp-select select:focus {\n    border-color: #e9952a; }\n  .wp-input:disabled, .wp-select select:disabled {\n    color: #8b9194; }\n\n.wp-textarea {\n  height: 13.2rem;\n  padding: 1rem 1.2rem;\n  resize: none;\n  line-height: 1.45; }\n\n.wp-select {\n  position: relative;\n  display: flex; }\n  .wp-select select {\n    -webkit-appearance: none;\n    padding-right: 3.4rem;\n    cursor: pointer; }\n    .wp-select select:disabled {\n      cursor: default; }\n    .wp-select select option {\n      background: #121416;\n      color: #ece9e2; }\n  .wp-select .icon {\n    position: absolute;\n    top: 1.3rem;\n    right: 1.2rem;\n    width: 1.6rem;\n    height: 1.6rem;\n    color: #8b9194;\n    pointer-events: none; }\n\n.wp-static {\n  display: flex;\n  align-items: center;\n  height: 4.2rem;\n  padding: 0 1.2rem;\n  background: rgba(255, 255, 255, 0.03);\n  border: 1px solid rgba(255, 255, 255, 0.08);\n  border-radius: 0.2rem;\n  font-size: 1.5rem;\n  color: #ece9e2; }\n\n.wp-hint {\n  margin-top: 0.8rem;\n  font-size: 1.4rem;\n  line-height: 1.45;\n  color: #8b9194; }\n\n.wp-visibility {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center; }\n  .wp-visibility .wp-hint {\n    margin: 0 0 0 1.6rem; }\n\n.lb-segmented.wp-segmented {\n  padding: 0.3rem;\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  border-radius: 0.2rem; }\n  .lb-segmented.wp-segmented button {\n    height: 3.4rem;\n    padding: 0 1.4rem;\n    font-family: 'Roboto Condensed';\n    font-weight: bold;\n    font-size: 1.35rem;\n    letter-spacing: 0.12rem;\n    text-transform: uppercase; }\n    .lb-segmented.wp-segmented button:first-child {\n      margin-left: 0; }\n\n.wp-link-row {\n  display: flex;\n  align-items: center;\n  margin-top: 1.2rem; }\n\n.wp-link-progress {\n  display: flex;\n  align-items: center;\n  margin-left: 1.4rem;\n  font-size: 1.4rem;\n  color: #f3a944; }\n  .wp-link-progress .ws-mono {\n    margin-left: 0.6rem; }\n  .wp-link-progress .icon {\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-right: 0.8rem; }\n\n.ws-alert .ws-error {\n  margin-top: 1rem; }\n\n.wp-preview-column {\n  display: flex;\n  flex-direction: column;\n  flex: 0 1 48rem;\n  min-width: 28rem; }\n  .wp-preview-column.disabled {\n    opacity: 0.5; }\n  .wp-preview-column .ws-error {\n    margin: 1rem 0 0;\n    font-size: 1.4rem;\n    line-height: 1.45; }\n\n.wp-preview {\n  position: relative;\n  width: 100%;\n  padding-top: 56.25%;\n  overflow: hidden;\n  border-radius: 0.2rem; }\n  .wp-preview img {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    object-fit: cover; }\n\n.wp-preview-tag {\n  position: absolute;\n  top: 1.2rem;\n  left: 1.2rem;\n  max-width: calc(100% - 2.4rem);\n  padding: 0.4rem 0.9rem;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  background: rgba(9, 10, 11, 0.82);\n  border: 1px solid rgba(255, 255, 255, 0.2);\n  border-radius: 0.2rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.15rem;\n  letter-spacing: 0.12rem;\n  text-transform: uppercase;\n  color: #d9d6cf; }\n\nbutton.wp-preview-none {\n  display: block;\n  text-align: center;\n  border: 1px dashed rgba(255, 255, 255, 0.22);\n  outline: none;\n  font-family: 'Roboto';\n  font-size: 1.4rem;\n  color: #d9d6cf;\n  cursor: pointer; }\n  button.wp-preview-none:hover:not(:disabled) {\n    border-color: #e9952a; }\n  button.wp-preview-none:disabled {\n    cursor: default; }\n  button.wp-preview-none > * {\n    position: absolute;\n    left: 0;\n    right: 0; }\n  button.wp-preview-none > wars-icon {\n    top: calc(50% - 4.6rem); }\n  button.wp-preview-none .icon {\n    display: block;\n    width: 3.4rem;\n    height: 3.4rem;\n    margin: 0 auto; }\n  button.wp-preview-none .wp-preview-none-title {\n    top: calc(50% - 0.4rem);\n    font-size: 1.6rem;\n    color: #ece9e2; }\n  button.wp-preview-none > span:last-child {\n    top: calc(50% + 2.4rem); }\n\n.wp-minimap {\n  display: flex;\n  flex-direction: column;\n  margin-top: 1.8rem; }\n\n.wp-minimap-row {\n  display: flex;\n  align-items: flex-start; }\n\n.wp-minimap-image {\n  position: relative;\n  flex-shrink: 0;\n  -webkit-user-select: none;\n  user-select: none;\n  width: 17.6rem;\n  height: 17.6rem;\n  margin: 0.4rem 2rem 0.4rem 0.4rem;\n  border: 1px solid rgba(255, 255, 255, 0.08);\n  border-radius: 0.2rem; }\n  .wp-minimap-image > div {\n    height: 100%; }\n  .wp-minimap-image img {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    border-radius: 0.2rem;\n    -webkit-user-drag: none;\n    pointer-events: none; }\n  .wp-minimap-image .lb-corner {\n    width: 1.2rem;\n    height: 1.2rem; }\n\n.wp-minimap-spawn {\n  position: absolute;\n  z-index: 1;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  width: 1.8rem;\n  height: 1.8rem;\n  margin: -0.9rem 0 0 -0.9rem;\n  background: rgba(9, 10, 11, 0.85);\n  border: 1.5px solid #e9952a;\n  border-radius: 50%;\n  font-family: monospace;\n  font-size: 1rem;\n  color: #ece9e2; }\n\n.wp-minimap-none {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  height: 100%;\n  padding: 0 1.8rem;\n  border: 1px dashed rgba(255, 255, 255, 0.16);\n  border-radius: 0.2rem;\n  text-align: center;\n  font-size: 1.3rem;\n  line-height: 1.4;\n  color: #8b9194; }\n  .wp-minimap-none .icon {\n    display: block;\n    width: 2.6rem;\n    height: 2.6rem;\n    margin-bottom: 1rem; }\n\n.wp-minimap-info {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  padding-top: 0.4rem; }\n\n.wp-minimap-status {\n  display: flex;\n  align-items: flex-start;\n  margin: 0;\n  font-size: 1.4rem;\n  line-height: 1.45; }\n  .wp-minimap-status .icon {\n    flex-shrink: 0;\n    width: 1.4rem;\n    height: 1.4rem;\n    margin: 0.3rem 0.8rem 0 0; }\n  .wp-minimap-status.lb-muted {\n    color: #8b9194; }\n\n.wp-minimap-facts {\n  margin: 1rem 0 0; }\n  .wp-minimap-facts > div + div {\n    margin-top: 1rem; }\n  .wp-minimap-facts dt {\n    font-family: 'Roboto Condensed';\n    font-weight: bold;\n    font-size: 1.2rem;\n    letter-spacing: 0.14rem;\n    text-transform: uppercase;\n    color: #8b9194; }\n  .wp-minimap-facts dd {\n    margin: 0.2rem 0 0;\n    font-size: 1.3rem;\n    color: #d9d6cf;\n    word-break: break-all; }\n  .wp-minimap-facts dd.ws-error {\n    margin: 0.2rem 0 0;\n    font-size: 1.3rem;\n    color: #e0645c; }\n\n.lb-btn.wp-minimap-generate {\n  align-self: flex-start;\n  margin-top: 1.4rem; }\n  .lb-btn.wp-minimap-generate .icon {\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-right: 0.8rem; }\n\n.wp-minimap-margin {\n  margin-top: 2rem; }\n  .wp-minimap-margin .st-slider {\n    max-width: 100%; }\n\n.wp-minimap-compare {\n  display: flex;\n  margin-top: 2rem; }\n\n.wp-minimap-compare-item {\n  display: flex;\n  flex-direction: column; }\n  .wp-minimap-compare-item + .wp-minimap-compare-item {\n    margin-left: 3.2rem; }\n  .wp-minimap-compare-item .wp-minimap-image {\n    width: 38rem;\n    height: 38rem;\n    margin: 0.4rem; }\n  @media (max-height: 820px) {\n    .wp-minimap-compare-item .wp-minimap-image {\n      width: 30rem;\n      height: 30rem; } }\n\n.wp-preview-actions {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  margin-top: 1rem; }\n  .wp-preview-actions .lb-text-btn {\n    margin-left: 1.4rem; }\n  .wp-preview-actions .wp-hint {\n    margin: 0 0 0 1.4rem; }\n\n.wp-footer {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  margin-top: auto;\n  padding-top: 2rem;\n  border-top: 1px solid rgba(255, 255, 255, 0.08); }\n  .wp-footer .lb-btn {\n    flex-shrink: 0;\n    height: 5.2rem;\n    margin-left: 1.4rem; }\n\n.wp-summary {\n  display: flex;\n  align-items: flex-start;\n  flex: 1;\n  min-width: 0;\n  font-size: 1.5rem;\n  line-height: 1.45; }\n  .wp-summary .icon {\n    flex-shrink: 0;\n    width: 1.6rem;\n    height: 1.6rem;\n    margin: 0.2rem 1.2rem 0 0; }\n  .wp-summary.ws-info {\n    color: #d9d6cf; }\n  .wp-summary.ws-warn {\n    color: #f3a944; }\n\n.lb-btn-launch.wp-review-btn {\n  padding: 0 2.8rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.7rem;\n  letter-spacing: 0.27rem;\n  text-transform: uppercase; }\n  .lb-btn-launch.wp-review-btn .icon {\n    width: 1.6rem;\n    height: 1.6rem;\n    margin-left: 1rem; }\n\n.wb-heading {\n  display: flex;\n  align-items: flex-end;\n  justify-content: space-between;\n  flex-shrink: 0; }\n\n.lb-btn.wb-publish {\n  height: 4.8rem;\n  padding: 0 2.2rem; }\n\n.st-tabs.wb-tabs {\n  margin-top: 2.4rem; }\n\n.wb-toolbar {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  margin-top: 2rem; }\n\n.br-search.wb-search {\n  width: 44rem; }\n  .br-search.wb-search.disabled {\n    opacity: 0.5; }\n  .br-search.wb-search .wb-search-clear {\n    margin-left: 0.6rem; }\n    .br-search.wb-search .wb-search-clear .icon {\n      margin: 0; }\n\n.wb-search-active {\n  margin-left: 1.6rem;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-size: 1.4rem;\n  color: #8b9194; }\n\n.wb-search-text {\n  color: #ece9e2; }\n\n.wb-toolbar .br-sort {\n  flex-shrink: 0;\n  padding-left: 2rem; }\n\n.wb-status {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  min-height: 2rem;\n  margin: 1.6rem 0 0;\n  font-size: 1.4rem;\n  color: #8b9194; }\n  .wb-status > span {\n    display: flex;\n    align-items: center; }\n  .wb-status .icon {\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-right: 1rem; }\n\n.wb-results {\n  flex: 1;\n  min-height: 0;\n  margin-top: 1.4rem;\n  overflow-x: hidden;\n  overflow-y: auto; }\n\n.wb-grid {\n  display: flex;\n  flex-wrap: wrap;\n  margin: 0 -1rem;\n  padding: 0;\n  list-style: none; }\n\n.wb-card {\n  display: flex;\n  flex-direction: column;\n  width: calc(25% - 2rem);\n  margin: 0 1rem 2rem;\n  overflow: hidden;\n  background: #121416;\n  border: 1px solid rgba(255, 255, 255, 0.08);\n  cursor: pointer;\n  transition: border-color .15s, background-color .15s; }\n  .wb-card:hover {\n    background: rgba(11, 12, 13, 0.75);\n    border-color: rgba(255, 255, 255, 0.2); }\n\n.wb-thumb {\n  position: relative;\n  flex-shrink: 0;\n  padding-top: 56.25%;\n  overflow: hidden; }\n  .wb-thumb img {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    object-fit: cover; }\n  .wb-thumb > wars-icon {\n    position: absolute;\n    top: 0;\n    left: 0;\n    right: 0;\n    bottom: 0; }\n  .wb-thumb > wars-icon .icon {\n    position: absolute;\n    top: calc(50% - 1.2rem);\n    left: calc(50% - 1.2rem);\n    width: 2.4rem;\n    height: 2.4rem;\n    color: #8b9194; }\n\n.wb-badge {\n  position: absolute;\n  top: 1rem;\n  left: 1rem;\n  display: flex;\n  align-items: center;\n  height: 2.4rem;\n  padding: 0 0.9rem;\n  background: rgba(9, 10, 11, 0.85);\n  border: 1px solid rgba(255, 255, 255, 0.14);\n  border-radius: 0.2rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.15rem;\n  letter-spacing: 0.12rem;\n  text-transform: uppercase;\n  color: #d9d6cf; }\n  .wb-badge .icon {\n    width: 1.2rem;\n    height: 1.2rem;\n    margin-right: 0.6rem; }\n\n.wb-state-installed {\n  color: #8fcf98;\n  border-color: rgba(143, 207, 152, 0.45); }\n\n.wb-state-downloading {\n  color: #f3a944;\n  border-color: rgba(233, 149, 42, 0.6); }\n\n.wb-state-rejected {\n  color: #e0645c;\n  border-color: rgba(224, 100, 92, 0.6); }\n\n.wb-progress {\n  position: absolute;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  height: 0.3rem;\n  background: rgba(0, 0, 0, 0.5); }\n  .wb-progress > span {\n    display: block;\n    height: 100%;\n    background: #e9952a;\n    transition: width .3s; }\n\n.wb-card-body {\n  display: flex;\n  flex-direction: column;\n  flex: 1;\n  padding: 1.4rem 1.6rem 1.6rem; }\n\n.wb-card-title {\n  display: flex;\n  align-items: center;\n  margin: 0;\n  font-family: 'Roboto';\n  font-weight: 500;\n  font-size: 1.8rem;\n  color: #ece9e2; }\n\n.wb-card-title-text {\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n\n.wb-mine {\n  flex-shrink: 0;\n  margin-left: 0.8rem;\n  font-size: 1.4rem;\n  color: #f0a040; }\n\n.wb-filter-label {\n  margin-right: 1rem;\n  font-size: 1.5rem;\n  color: #8b9194; }\n\n.wb-nopreview {\n  position: absolute;\n  right: 1.2rem;\n  bottom: 1.2rem;\n  padding: 0.4rem 0.8rem;\n  background: rgba(11, 12, 13, 0.82);\n  border: 1px solid rgba(255, 255, 255, 0.12);\n  border-radius: 0.2rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.1rem;\n  letter-spacing: 0.15rem;\n  text-transform: uppercase;\n  color: #a3a7a9; }\n\n.wb-thumb > img.v6-nologo {\n  top: 50%;\n  left: 50%;\n  width: 4.8rem;\n  height: auto;\n  transform: translate(-50%, -50%); }\n\n.wb-card-meta {\n  margin: 0.4rem 0 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n  font-size: 1.4rem;\n  color: #8b9194; }\n\n.wb-card-actions {\n  display: flex;\n  margin-top: auto;\n  padding-top: 1.4rem; }\n  .wb-card-actions .lb-btn:first-child {\n    flex: 1; }\n  .wb-card-actions .wb-edit {\n    margin-left: 0.8rem;\n    padding: 0 1.2rem; }\n    .wb-card-actions .wb-edit .icon {\n      margin: 0; }\n\n.wb-footer {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  min-height: 5.6rem;\n  padding-top: 1.6rem;\n  border-top: 1px solid rgba(255, 255, 255, 0.08); }\n\n.wb-footer-text {\n  display: flex;\n  align-items: center;\n  flex: 1;\n  min-width: 0;\n  font-size: 1.5rem;\n  color: #8b9194; }\n  .wb-footer-text .icon {\n    flex-shrink: 0;\n    width: 1.6rem;\n    height: 1.6rem;\n    margin-right: 1rem; }\n  .wb-footer-text a {\n    margin-left: 0.5rem;\n    color: #e9952a; }\n    .wb-footer-text a:hover {\n      color: #f3a944; }\n\n.wb-pagination {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0; }\n  .wb-pagination .lb-btn + .lb-btn, .wb-pagination .wb-page + .lb-btn {\n    margin-left: 0.6rem; }\n  .wb-pagination .lb-btn .icon {\n    width: 1.4rem;\n    height: 1.4rem; }\n\n.wb-page {\n  margin: 0 1.4rem;\n  font-size: 1.4rem;\n  color: #d9d6cf; }\n\n.ws-dialog.wb-details {\n  width: 92rem; }\n\n.wb-details-close {\n  position: absolute;\n  top: 1.4rem;\n  right: 1.4rem; }\n  .wb-details-close:hover:not(:disabled) {\n    border-color: rgba(255, 255, 255, 0.2);\n    color: #ffffff; }\n\n.wb-details-top {\n  display: flex;\n  align-items: flex-start; }\n\n.wb-thumb.wb-details-thumb {\n  flex: 0 0 40rem;\n  padding-top: 22.5rem;\n  border-radius: 0.2rem; }\n\n.wb-details-info {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  margin-left: 2.8rem;\n  padding-right: 3rem; }\n\n.wb-details-state {\n  display: flex;\n  align-items: flex-start;\n  margin: 1.2rem 0 0;\n  font-size: 1.4rem;\n  line-height: 1.45;\n  color: #d9d6cf;\n  border: none; }\n  .wb-details-state .icon {\n    flex-shrink: 0;\n    width: 1.4rem;\n    height: 1.4rem;\n    margin: 0.2rem 0.8rem 0 0; }\n\n.wb-details-actions {\n  display: flex;\n  flex-wrap: wrap;\n  margin-top: 1.8rem; }\n  .wb-details-actions .lb-btn {\n    margin: 0 0.8rem 0.8rem 0; }\n\n.ws-facts.wb-facts {\n  margin-top: 2.4rem; }\n\n.wb-description {\n  max-height: 20rem;\n  margin: 0;\n  overflow-y: auto;\n  font-size: 1.5rem;\n  line-height: 1.55;\n  white-space: pre-line;\n  color: #d9d6cf; }\n\n.wp-item-upload {\n  display: flex;\n  align-items: center;\n  margin-left: auto;\n  font-family: monospace;\n  font-weight: normal;\n  font-size: 1.3rem;\n  letter-spacing: 0;\n  color: #f3a944; }\n  .wp-item-upload .icon {\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-right: 0.6rem; }\n\n.wp-item-uploading {\n  display: flex;\n  align-items: center;\n  margin-top: 0.4rem;\n  font-size: 1.3rem;\n  color: #f3a944; }\n  .wp-item-uploading .icon {\n    flex-shrink: 0;\n    width: 1.2rem;\n    height: 1.2rem;\n    margin-right: 0.6rem; }\n  .wp-item-uploading .ws-mono {\n    margin-left: 0.4rem; }\n\n.wp-upload {\n  display: flex;\n  flex-direction: row;\n  flex-wrap: wrap;\n  align-items: center;\n  flex: 1;\n  min-width: 0;\n  padding: 0.8rem 1.2rem;\n  background: rgba(233, 149, 42, 0.06);\n  border: 1px solid rgba(233, 149, 42, 0.35);\n  border-radius: 0.2rem;\n  outline: none;\n  font-family: 'Roboto';\n  text-align: left;\n  cursor: pointer;\n  transition: background-color .15s, border-color .15s; }\n  .wp-upload:hover {\n    background: rgba(233, 149, 42, 0.12);\n    border-color: #e9952a; }\n    .wp-upload:hover .wp-upload-show {\n      color: #f3a944; }\n  .wp-upload .ws-progress {\n    flex: 1 1 100%;\n    order: 3;\n    margin-top: 0.8rem; }\n\n.wp-upload-text {\n  display: flex;\n  align-items: center;\n  flex: 1;\n  min-width: 0;\n  font-size: 1.5rem;\n  color: #d9d6cf; }\n  .wp-upload-text .icon {\n    flex-shrink: 0;\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-right: 1rem;\n    color: #f3a944; }\n  .wp-upload-text .ws-mono {\n    flex-shrink: 0;\n    margin-left: 1rem;\n    font-size: 1.4rem;\n    color: #ece9e2; }\n\n.wp-upload-label {\n  min-width: 0;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis; }\n\n.wp-upload-title {\n  color: #ffffff; }\n\n.wp-upload-show {\n  flex-shrink: 0;\n  margin-left: 1.6rem;\n  font-family: 'Roboto Condensed';\n  font-weight: bold;\n  font-size: 1.3rem;\n  letter-spacing: 0.2rem;\n  text-transform: uppercase;\n  color: #e9952a; }\n\n.wb-upload {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  flex-shrink: 0;\n  margin-top: 2rem;\n  padding: 1rem 1.4rem;\n  background: rgba(233, 149, 42, 0.06);\n  border: 1px solid rgba(233, 149, 42, 0.35);\n  border-radius: 0.2rem; }\n  .wb-upload .ws-progress {\n    flex: 0 0 24rem;\n    margin: 0 2rem; }\n  .wb-upload .lb-btn {\n    flex-shrink: 0; }\n  .wb-upload .lb-btn + .lb-btn, .wb-upload .lb-btn + .wb-upload-dismiss {\n    margin-left: 0.8rem; }\n\n.wb-upload-failed {\n  background: rgba(224, 100, 92, 0.06);\n  border-color: rgba(224, 100, 92, 0.45); }\n\n.wb-upload-text {\n  display: flex;\n  align-items: center;\n  flex: 1;\n  min-width: 0;\n  font-size: 1.5rem;\n  color: #ece9e2; }\n  .wb-upload-text .icon {\n    flex-shrink: 0;\n    width: 1.4rem;\n    height: 1.4rem;\n    margin-right: 1rem; }\n  .wb-upload-text .ws-mono {\n    margin-left: 1rem;\n    font-size: 1.4rem; }\n\n.wb-upload-dismiss {\n  margin-left: auto; }\n  .wb-upload-dismiss:hover:not(:disabled) {\n    border-color: rgba(255, 255, 255, 0.2);\n    color: #ffffff; }\n\n@media (max-width: 1400px) {\n  .wp-list {\n    flex-basis: 34rem;\n    margin-right: 3.6rem; }\n  .wp-fields {\n    margin-right: 3.6rem; }\n  .wb-card {\n    width: calc(33.333% - 2rem); } }\n\n@media (max-width: 1180px) {\n  .wp-list {\n    flex-basis: 28rem;\n    margin-right: 2.8rem; }\n  .wp-body {\n    flex-direction: column; }\n  .wp-visibility .wp-hint {\n    flex-basis: 100%;\n    margin: 0.8rem 0 0; }\n  .wp-fields {\n    flex: none;\n    margin-right: 0; }\n  .wp-preview-column {\n    flex: none;\n    width: 40rem;\n    max-width: 100%;\n    margin-top: 2.4rem; }\n  .wb-search-active {\n    display: none; }\n  .ws-dialog.wb-details .wb-thumb.wb-details-thumb {\n    flex-basis: 30rem;\n    padding-top: 16.9rem; } }\n\n@media (max-height: 820px) {\n  .ws-files {\n    max-height: 15rem; }\n  .wp-textarea {\n    height: 9.6rem; }\n  .wp-items .wp-item {\n    min-height: 6.4rem;\n    padding-top: 1rem;\n    padding-bottom: 1rem; } }\n\n*, *::before, *::after {\n  box-sizing: border-box; }\n\nbody, html {\n  height: 100%;\n  min-width: 1024px;\n  font-size: 10px;\n  font-size: max(10px, min(100vw / 192, 100vh / 108));\n  line-height: 1;\n  overflow: hidden; }\n\na {\n  text-decoration: none; }\n\nhtml {\n  -webkit-user-select: none;\n  user-select: none;\n  cursor: default; }\n\ninput, textarea, .selectable {\n  -webkit-user-select: text;\n  user-select: text; }\n\ninput:not([type]), input[type=text], input[type=password], textarea {\n  cursor: text; }\n\nimg, a {\n  -webkit-user-drag: none; }\n\nhtml :focus, html a:focus {\n  outline: none; }\n\nhtml.keyboard-focus :focus {\n  outline: 1px solid #e9952a;\n  outline-offset: 2px; }\n\nbody {\n  background: black;\n  background-color: transparent;\n  /*background: url(../img/bg1.jpg);\r\n\tbackground-attachment: fixed;\r\n\tbackground-size: cover;*/\n  font-family: 'Open Sans'; }\n\n.flex {\n  display: flex; }\n\n.flex-row {\n  flex-direction: row;\n  display: flex; }\n\nwars-icon {\n  display: inline-flex;\n  flex-shrink: 0; }\n  wars-icon .icon {\n    display: block; }\n\n.linkDisabled {\n  cursor: not-allowed;\n  pointer-events: none;\n  background: #272727; }\n\n/* Scroll BAR*/\n::-webkit-scrollbar {\n  -webkit-border-image: url(" + escape(__webpack_require__(3)) + ") 0 2 0 2;\n  width: 15px;\n  height: 80px;\n  background-image: url(" + escape(__webpack_require__(3)) + ");\n  background-repeat: repeat; }\n\n::-webkit-scrollbar-button:vertical:decrement {\n  background-image: url(" + escape(__webpack_require__(97)) + ");\n  background-repeat: no-repeat;\n  background-position: 0px 0px, 0 0;\n  height: 15px; }\n\n::-webkit-scrollbar-button:vertical:decrement:active {\n  background-image: url(" + escape(__webpack_require__(98)) + ");\n  background-repeat: no-repeat;\n  background-position: 0 0, 0 0;\n  height: 15px; }\n\n::-webkit-scrollbar-button:vertical:increment {\n  background-image: url(" + escape(__webpack_require__(99)) + ");\n  background-repeat: no-repeat;\n  height: 15px;\n  border-top-width: 0;\n  background-position: 0 0, 0 0; }\n\n::-webkit-scrollbar-button:vertical:increment:active {\n  background-image: url(" + escape(__webpack_require__(100)) + ");\n  background-repeat: no-repeat;\n  height: 15px;\n  border-top-width: 0;\n  background-position: 0 0, 0 0; }\n\n::-webkit-scrollbar-track {\n  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.8);\n  background-color: #1a1a1a; }\n\n::-webkit-scrollbar-thumb:vertical {\n  -webkit-border-image: url(" + escape(__webpack_require__(101)) + ") 15 0 15 0;\n  border-color: transparent;\n  border-width: 15px 0;\n  min-height: 68px; }\n\n::-webkit-scrollbar-thumb:vertical:active {\n  -webkit-border-image: url(" + escape(__webpack_require__(102)) + ") 15 0 15 0;\n  border-color: transparent;\n  border-width: 15px 0;\n  min-height: 68px; }\n\n.select-style {\n  border: 1px solid rgba(255, 255, 255, 0.4);\n  overflow: hidden;\n  background: rgba(39, 39, 39, 0.8);\n  outline: none;\n  color: #e9952a;\n  margin: 0.2rem;\n  cursor: pointer;\n  padding: 0.6rem 0.2rem; }\n  .select-style:disabled {\n    color: rgba(255, 255, 255, 0.4); }\n  .select-style::after {\n    content: \">\";\n    transform: rotate(90deg);\n    color: #ffffff;\n    pointer-events: none;\n    position: absolute;\n    right: 0.8rem;\n    top: 0.4em; }\n\n.select-style select {\n  padding: 5px 8px;\n  width: 130%;\n  border: none;\n  box-shadow: none;\n  background: transparent;\n  -webkit-appearance: none; }\n\n#bg-overlay {\n  min-width: 1024px;\n  width: 100%;\n  height: 100%;\n  background: rgba(0, 0, 0, 0.2);\n  position: fixed; }\n\n.chat-line {\n  color: #ffffff;\n  font-size: 1.4rem; }\n  @media (max-width: 1180px) {\n    .chat-line {\n      font-size: 1.2rem; } }\n  .chat-line span:hover {\n    text-decoration: underline; }\n  .chat-line .chat-time:hover {\n    text-decoration: none; }\n  .chat-line section {\n    padding: 0;\n    margin: 0;\n    display: inline;\n    word-wrap: break-word; }\n  .chat-line .chatdropdown {\n    top: 0.3rem;\n    position: absolute;\n    padding: 0;\n    display: inline;\n    text-decoration: none;\n    list-style: none; }\n    @media (max-width: 1180px) {\n      .chat-line .chatdropdown {\n        top: 0.3rem; } }\n    .chat-line .chatdropdown li {\n      float: none; }\n      .chat-line .chatdropdown li a {\n        text-decoration: none;\n        display: block;\n        color: #cfc2ae;\n        font-weight: bold;\n        background-color: rgba(0, 0, 0, 0.6);\n        padding: 1px 1px 1px 1px; }\n      .chat-line .chatdropdown li a:link {\n        color: #cfc2ae; }\n      .chat-line .chatdropdown li a:hover {\n        color: #e9952a; }\n      .chat-line .chatdropdown li a:visited {\n        color: #cfc2ae; }\n      .chat-line .chatdropdown li a:active {\n        color: #cfc2ae; }\n    .chat-line .chatdropdown li:first-child {\n      white-space: nowrap;\n      width: 100%;\n      display: inline;\n      background-color: rgba(0, 0, 0, 0.6); }\n  .chat-line .upwards li:nth-child(n+2) {\n    bottom: 270%; }\n\n.left-float {\n  float: left; }\n\n.right-float {\n  float: right; }\n\n/* ng-Tooltip */\n.tooltip {\n  position: absolute;\n  color: #e9952a;\n  background: #111;\n  border-radius: 0.2rem;\n  padding: 10px 16px;\n  display: inline-block;\n  opacity: 0.9;\n  font-size: 1.1rem;\n  line-height: 1.4rem;\n  font-family: 'Roboto';\n  z-index: 100;\n  max-width: 40rem;\n  pointer-events: none; }\n\n.tooltip.ng-enter {\n  opacity: 0;\n  transition: opacity .3s; }\n\n.tooltip.ng-enter-active {\n  opacity: 0.9; }\n\n.tooltip-icon {\n  cursor: pointer; }\n\nul {\n  margin: 0;\n  padding: 0; }\n  ul.menu {\n    margin: 0;\n    padding: 0;\n    list-style-type: none; }\n    ul.menu li {\n      margin: 0;\n      padding: 0; }\n  ul.submenu li {\n    margin-bottom: 1rem;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.1);\n    padding-bottom: 1rem;\n    margin-bottom: 1rem; }\n    ul.submenu li:last-of-type {\n      margin-bottom: 0;\n      border-bottom: 0;\n      padding-bottom: 0; }\n  ul.submenu a {\n    display: block;\n    color: #e9952a;\n    border-left: 0.4rem solid #e9952a;\n    font-size: 2.8rem;\n    font-family: 'Roboto Condensed';\n    text-transform: uppercase;\n    line-height: 1.2;\n    padding: 1.6rem 2.4rem;\n    opacity: 0.8;\n    transition: all .2s; }\n    @media (max-width: 1180px) {\n      ul.submenu a {\n        font-size: 2.0rem; } }\n    @media (max-width: 1024px) {\n      ul.submenu a {\n        font-size: 1.2rem; } }\n    ul.submenu a p {\n      color: #cfc2ae;\n      font-size: 1.8rem;\n      line-height: 1.5;\n      margin: 0;\n      font-family: 'Open Sans';\n      text-transform: none;\n      transition: all .3s; }\n      @media (max-width: 1180px) {\n        ul.submenu a p {\n          font-size: 1.2rem; } }\n      @media (max-width: 1024px) {\n        ul.submenu a p {\n          font-size: 1.0rem; } }\n    ul.submenu a:hover {\n      background: #272727;\n      border-left: 1rem solid #e9952a;\n      opacity: 1; }\n      ul.submenu a:hover p {\n        color: #ffffff; }\n\n#content {\n  margin: 2rem auto 0;\n  width: 100%;\n  max-width: 1200px;\n  position: relative;\n  height: calc(100% - 12rem);\n  overflow: hidden; }\n\n#content-loadgame main {\n  height: 100%; }\n\n#content-loadgame .gamesinprogress {\n  float: right;\n  color: rgba(255, 255, 255, 0.8);\n  font-size: 1.8rem; }\n\n#content-loadgame .box-footer {\n  padding: 0 2rem;\n  height: 50px;\n  background-color: #272727;\n  display: flex;\n  align-items: center;\n  justify-content: center; }\n  #content-loadgame .box-footer .left-float {\n    margin-right: auto; }\n  #content-loadgame .box-footer .right-float {\n    margin-left: auto; }\n\n.content {\n  display: inline-block;\n  width: calc(1200px - 48rem);\n  height: 100%;\n  position: absolute;\n  top: 0;\n  left: 0;\n  z-index: 10;\n  overflow-y: auto;\n  overflow-x: hidden; }\n  @media (max-width: 1180px) {\n    .content {\n      width: calc(1200px - 51rem);\n      overflow-y: auto; } }\n  @media (max-width: 1024px) {\n    .content {\n      width: calc(1200px - 65rem); } }\n\n.content-full {\n  display: inline-block;\n  width: calc(1200px);\n  position: absolute;\n  top: 0;\n  left: 0; }\n\n.content-all.ng-enter {\n  -webkit-transition: opacity 0.18s ease-in 0.2s;\n  opacity: 0; }\n\n.content-all.ng-enter-active {\n  opacity: 1; }\n\n.content-all.ng-leave {\n  -webkit-transition: opacity 0.18s ease-out;\n  opacity: 1; }\n\n.content-all.ng-leave-active {\n  opacity: 0; }\n\n#chat-menu h1 {\n  color: #e9952a; }\n  #chat-menu h1 span {\n    float: right;\n    font-size: 1.4rem;\n    padding-top: 0.5rem; }\n    @media (max-width: 1180px) {\n      #chat-menu h1 span {\n        font-size: 1.0rem; } }\n\n#content-news {\n  display: block;\n  overflow-y: auto;\n  height: 100%; }\n  #content-news h1 {\n    color: #e9952a; }\n  #content-news section.post {\n    font-size: 1.4rem;\n    line-height: 2rem;\n    color: rgba(255, 255, 255, 0.8);\n    margin-bottom: 4rem; }\n    @media (max-width: 1180px) {\n      #content-news section.post {\n        font-size: 1.0rem; } }\n    #content-news section.post a {\n      color: #e9952a;\n      transition: all .2s; }\n      #content-news section.post a:hover {\n        color: #ffffff; }\n    #content-news section.post img {\n      max-width: 100%; }\n\n#content-news ul {\n  list-style-type: disc;\n  margin-left: 2em; }\n\nmain, .box {\n  display: block;\n  position: relative;\n  background: rgba(39, 39, 39, 0.95);\n  font-size: 2rem;\n  padding: 2rem;\n  color: #ffffff; }\n  main.nobg, .box.nobg {\n    background: transparent; }\n  main.rounded, .box.rounded {\n    border-radius: 25px;\n    overflow: hidden; }\n  @media (max-width: 1180px) {\n    main, .box {\n      font-size: 1.0rem; } }\n  main h1, .box h1 {\n    font-size: 2.4rem;\n    font-family: 'Roboto Condensed';\n    font-weight: 400;\n    line-height: 2.4rem;\n    padding: 1rem 2rem;\n    margin: -2rem -2rem 2rem;\n    background: rgba(39, 39, 39, 0.95);\n    border-bottom: 0.4rem solid rgba(255, 255, 255, 0.2);\n    color: rgba(255, 255, 255, 0.8);\n    text-transform: uppercase; }\n    @media (max-width: 1180px) {\n      main h1, .box h1 {\n        font-size: 1.4rem; } }\n  main .box-header, .box .box-header {\n    margin: -2rem -2rem 2rem;\n    font-size: 2rem;\n    line-height: 3.6rem;\n    padding: 0 2rem;\n    color: #e9952a;\n    text-transform: uppercase;\n    background: rgba(39, 39, 39, 0.8);\n    border-bottom: 0.4rem solid rgba(255, 255, 255, 0.2);\n    font-family: 'Roboto Condensed'; }\n    @media (max-width: 1180px) {\n      main .box-header, .box .box-header {\n        font-size: 1.1rem; } }\n  main .box-footer, .box .box-footer {\n    position: absolute;\n    bottom: 0;\n    left: 0;\n    right: 0;\n    padding: 0 2rem 2rem; }\n  main.box-right, .box.box-right {\n    float: right;\n    width: 46rem; }\n\n.player-meta {\n  display: none; }\n\n#chat-global {\n  display: none; }\n\n.actions {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  justify-content: center;\n  align-items: center;\n  height: 50px; }\n  .actions .action {\n    margin-right: 25px; }\n    .actions .action.btn {\n      height: 100%; }\n  .actions .left {\n    flex-direction: row; }\n  .actions .right {\n    flex-direction: row; }\n\na.btn {\n  background: #cfc2ae;\n  color: #000000;\n  display: inline-block;\n  padding: 0 2rem;\n  height: 3.4rem;\n  margin-right: 1rem;\n  font-family: 'Roboto Condensed';\n  font-size: 2.2rem;\n  font-weight: 400;\n  letter-spacing: 0.08rem;\n  line-height: 3.4rem;\n  text-transform: uppercase;\n  opacity: 0.8;\n  transition: all .2s;\n  border-radius: 8px;\n  font-weight: bold;\n  display: flex;\n  justify-content: center;\n  align-items: center; }\n  @media (max-width: 1180px) {\n    a.btn {\n      font-size: 1.4rem;\n      height: 2.0rem;\n      line-height: 2.2rem;\n      padding: 0 0.5rem;\n      margin-right: 0.5rem; } }\n  a.btn:last-of-type {\n    margin-right: 0; }\n  a.btn:hover {\n    opacity: 1;\n    background: #856e46;\n    color: #ffffff;\n    transform: scale(1.05); }\n  a.btn.btn-small {\n    font-size: 1.6rem;\n    letter-spacing: 0.05rem;\n    line-height: 2.6rem;\n    height: 2.6rem; }\n    @media (max-width: 1180px) {\n      a.btn.btn-small {\n        font-size: 0.7rem; } }\n    @media (max-width: 1180px) {\n      a.btn.btn-small {\n        font-size: 1.2rem;\n        letter-spacing: 0.05rem;\n        line-height: 2.2rem;\n        height: 2.2rem; } }\n  a.btn.btn-highlight {\n    background: #e9952a;\n    color: #000000;\n    opacity: 1; }\n    a.btn.btn-highlight:hover {\n      background: #cfc2ae; }\n    a.btn.btn-highlight.linkDisabled {\n      background: #9e9e9e; }\n\na.disabled {\n  background: #cfc2ae !important;\n  opacity: 0.15 !important;\n  color: #000000 !important;\n  cursor: default;\n  text-decoration: none; }\n  a.disabled:hover {\n    background: #cfc2ae !important;\n    color: #000000; }\n\n.dev-warning {\n  color: white;\n  background-color: red;\n  margin: 0;\n  padding: 5px; }\n\n.chat, #chat, #chat-menu {\n  background: rgba(39, 39, 39, 0.8);\n  position: relative;\n  border-radius: 25px;\n  padding: 20px;\n  overflow: hidden; }\n  .chat .box-header span.active, #chat .box-header span.active, #chat-menu .box-header span.active {\n    cursor: pointer; }\n  .chat .box-header span.disabled, #chat .box-header span.disabled, #chat-menu .box-header span.disabled {\n    color: rgba(255, 255, 255, 0.4); }\n  .chat .box-header span.inactive, #chat .box-header span.inactive, #chat-menu .box-header span.inactive {\n    color: rgba(255, 255, 255, 0.4);\n    font-weight: 300;\n    cursor: pointer; }\n    .chat .box-header span.inactive:hover, #chat .box-header span.inactive:hover, #chat-menu .box-header span.inactive:hover {\n      color: #f3a944; }\n  .chat .chat-messages, #chat .chat-messages, #chat-menu .chat-messages {\n    height: calc(100% - 10rem);\n    overflow-y: auto;\n    overflow-x: hidden; }\n    @media (max-width: 1180px) {\n      .chat .chat-messages, #chat .chat-messages, #chat-menu .chat-messages {\n        height: calc(100% - 6rem); } }\n    .chat .chat-messages p, #chat .chat-messages p, #chat-menu .chat-messages p {\n      font-size: 1.4rem;\n      color: #cdcdcd; }\n      @media (max-width: 1180px) {\n        .chat .chat-messages p, #chat .chat-messages p, #chat-menu .chat-messages p {\n          font-size: 1.0rem; } }\n      .chat .chat-messages p span, #chat .chat-messages p span, #chat-menu .chat-messages p span {\n        color: #e9952a; }\n  .chat .chat-form, #chat .chat-form, #chat-menu .chat-form {\n    display: inline; }\n  .chat .chat-controls, #chat .chat-controls, #chat-menu .chat-controls {\n    position: absolute;\n    bottom: 2rem;\n    left: 2rem;\n    right: 2rem;\n    display: flex; }\n    @media (max-width: 1180px) {\n      .chat .chat-controls, #chat .chat-controls, #chat-menu .chat-controls {\n        left: 0.7rem;\n        bottom: 0.1rem;\n        right: 0.7rem; } }\n    .chat .chat-controls .chat-form, #chat .chat-controls .chat-form, #chat-menu .chat-controls .chat-form {\n      flex: 1; }\n    .chat .chat-controls input, #chat .chat-controls input, #chat-menu .chat-controls input {\n      display: inline-block;\n      width: 100%;\n      height: 3.4rem;\n      vertical-align: top;\n      line-height: 2rem;\n      background: #272727;\n      color: #ffffff;\n      font-size: 1.4rem;\n      border: 1px solid rgba(255, 255, 255, 0.4);\n      transition: all .2s;\n      padding: 0.6rem 1rem;\n      border-bottom-left-radius: 8px; }\n      @media (max-width: 1180px) {\n        .chat .chat-controls input, #chat .chat-controls input, #chat-menu .chat-controls input {\n          font-size: 1.0rem;\n          line-height: 1rem;\n          padding: 0.2rem 0.7rem;\n          height: 1.8rem;\n          vertical-align: bottom; } }\n      .chat .chat-controls input:focus, .chat .chat-controls input:hover, #chat .chat-controls input:focus, #chat .chat-controls input:hover, #chat-menu .chat-controls input:focus, #chat-menu .chat-controls input:hover {\n        border-color: #cfc2ae;\n        outline: 0; }\n    .chat .chat-controls .chat-send, #chat .chat-controls .chat-send, #chat-menu .chat-controls .chat-send {\n      border-top-right-radius: 0;\n      border-top-left-radius: 0;\n      border-bottom-left-radius: 0;\n      float: right; }\n      @media (max-width: 1180px) {\n        .chat .chat-controls .chat-send, #chat .chat-controls .chat-send, #chat-menu .chat-controls .chat-send {\n          font-size: 1.0rem; } }\n  #content .chat, #content #chat, #content #chat-menu {\n    height: 100%; }\n\n#savedgameslist {\n  display: block;\n  height: calc(100% - 10.4rem);\n  overflow-y: auto; }\n  #savedgameslist ul.savedgames li.savedgame {\n    display: block;\n    cursor: hand;\n    font-size: 0;\n    padding: 0.9rem;\n    background: rgba(39, 39, 39, 0.8);\n    overflow: hidden;\n    margin-bottom: 0.6rem; }\n    #savedgameslist ul.savedgames li.savedgame:last-of-type {\n      margin-bottom: 0; }\n    #savedgameslist ul.savedgames li.savedgame div, #savedgameslist ul.savedgames li.savedgame a {\n      padding: 0 1rem;\n      line-height: 3.2rem;\n      font-size: 1.8rem;\n      display: inline-block;\n      vertical-align: top;\n      color: #cdcdcd;\n      text-overflow: ellipsis;\n      white-space: nowrap;\n      overflow: hidden; }\n      @media (max-width: 1180px) {\n        #savedgameslist ul.savedgames li.savedgame div, #savedgameslist ul.savedgames li.savedgame a {\n          font-size: 1.0rem; } }\n    #savedgameslist ul.savedgames li.savedgame .savedgame-name {\n      width: 100%;\n      margin-right: 2rem; }\n  #savedgameslist ul.savedgames li.selectedSavedGame {\n    background: #e9952a; }\n\n.noselect {\n  -webkit-touch-callout: none;\n  -webkit-user-select: none;\n  -khtml-user-select: none;\n  -moz-user-select: none;\n  -ms-user-select: none;\n  user-select: none;\n  cursor: default; }\n\n.inner {\n  position: relative;\n  height: auto;\n  padding: 0;\n  display: inline; }\n\n.table-chart {\n  width: 100%;\n  padding: 20px;\n  background-color: rgba(39, 39, 39, 0.6); }\n  .table-chart th, .table-chart td {\n    line-height: 1.5;\n    text-align: center; }\n", ""]);
 
 // exports
 
 
 /***/ }),
-/* 40 */
+/* 39 */
 /***/ (function(module, exports) {
 
 module.exports = function escape(url) {
@@ -86192,7 +88883,7 @@ module.exports = function escape(url) {
 
 
 /***/ }),
-/* 41 */
+/* 40 */
 /***/ (function(module, exports) {
 
 /*
@@ -86274,385 +88965,379 @@ function toComment(sourceMap) {
 
 
 /***/ }),
-/* 42 */
+/* 41 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300.woff2";
 
 /***/ }),
-/* 43 */
+/* 42 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300.woff";
 
 /***/ }),
-/* 44 */
+/* 43 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-regular.woff2";
 
 /***/ }),
-/* 45 */
+/* 44 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-regular.woff";
 
 /***/ }),
-/* 46 */
+/* 45 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300italic.woff2";
 
 /***/ }),
-/* 47 */
+/* 46 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300italic.woff";
 
 /***/ }),
-/* 48 */
+/* 47 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-italic.woff2";
 
 /***/ }),
-/* 49 */
+/* 48 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-italic.woff";
 
 /***/ }),
-/* 50 */
+/* 49 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-600.woff2";
 
 /***/ }),
-/* 51 */
+/* 50 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-600.woff";
 
 /***/ }),
-/* 52 */
+/* 51 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700.woff2";
 
 /***/ }),
-/* 53 */
+/* 52 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700.woff";
 
 /***/ }),
-/* 54 */
+/* 53 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700italic.woff2";
 
 /***/ }),
-/* 55 */
+/* 54 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700italic.woff";
 
 /***/ }),
-/* 56 */
+/* 55 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-600italic.woff2";
 
 /***/ }),
-/* 57 */
+/* 56 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-600italic.woff";
 
 /***/ }),
-/* 58 */
+/* 57 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-800.woff2";
 
 /***/ }),
-/* 59 */
+/* 58 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-800.woff";
 
 /***/ }),
-/* 60 */
+/* 59 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-800italic.woff2";
 
 /***/ }),
-/* 61 */
+/* 60 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/open-sans-v17-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-800italic.woff";
 
 /***/ }),
-/* 62 */
+/* 61 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300.woff2";
 
 /***/ }),
-/* 63 */
+/* 62 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300.woff";
 
 /***/ }),
-/* 64 */
+/* 63 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-regular.woff2";
 
 /***/ }),
-/* 65 */
+/* 64 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-regular.woff";
 
 /***/ }),
-/* 66 */
+/* 65 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300italic.woff2";
 
 /***/ }),
-/* 67 */
+/* 66 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300italic.woff";
 
 /***/ }),
-/* 68 */
+/* 67 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-italic.woff2";
 
 /***/ }),
-/* 69 */
+/* 68 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-italic.woff";
 
 /***/ }),
-/* 70 */
+/* 69 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700.woff2";
 
 /***/ }),
-/* 71 */
+/* 70 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700.woff";
 
 /***/ }),
-/* 72 */
+/* 71 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700italic.woff2";
 
 /***/ }),
-/* 73 */
+/* 72 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-condensed-v18-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700italic.woff";
 
 /***/ }),
-/* 74 */
+/* 73 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-100.woff2";
 
 /***/ }),
-/* 75 */
+/* 74 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-100.woff";
 
 /***/ }),
-/* 76 */
+/* 75 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300.woff2";
 
 /***/ }),
-/* 77 */
+/* 76 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300.woff";
 
 /***/ }),
-/* 78 */
+/* 77 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-100italic.woff2";
 
 /***/ }),
-/* 79 */
+/* 78 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-100italic.woff";
 
 /***/ }),
-/* 80 */
+/* 79 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300italic.woff2";
 
 /***/ }),
-/* 81 */
+/* 80 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-300italic.woff";
 
 /***/ }),
-/* 82 */
+/* 81 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-500.woff2";
 
 /***/ }),
-/* 83 */
+/* 82 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-500.woff";
 
 /***/ }),
-/* 84 */
+/* 83 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-regular.woff2";
 
 /***/ }),
-/* 85 */
+/* 84 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-regular.woff";
 
 /***/ }),
-/* 86 */
+/* 85 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-500italic.woff2";
 
 /***/ }),
-/* 87 */
+/* 86 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-500italic.woff";
 
 /***/ }),
-/* 88 */
+/* 87 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-italic.woff2";
 
 /***/ }),
-/* 89 */
+/* 88 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-italic.woff";
 
 /***/ }),
-/* 90 */
+/* 89 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700.woff2";
 
 /***/ }),
-/* 91 */
+/* 90 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700.woff";
 
 /***/ }),
-/* 92 */
+/* 91 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-900.woff2";
 
 /***/ }),
-/* 93 */
+/* 92 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-900.woff";
 
 /***/ }),
-/* 94 */
+/* 93 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-900italic.woff2";
 
 /***/ }),
-/* 95 */
+/* 94 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-900italic.woff";
 
 /***/ }),
-/* 96 */
+/* 95 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700italic.woff2";
 
 /***/ }),
-/* 97 */
+/* 96 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "fonts/roboto-v20-vietnamese_latin-ext_latin_greek-ext_greek_cyrillic-ext_cyrillic-700italic.woff";
 
 /***/ }),
-/* 98 */
+/* 97 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "51fc61a3c26507d3d2ba8f4a7629c1af.jpg";
 
 /***/ }),
-/* 99 */
+/* 98 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "98e67ec4a39a3bd20a4b668927d9235f.jpg";
 
 /***/ }),
-/* 100 */
+/* 99 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "632ee092217203c5d86a7690148ef9bc.jpg";
 
 /***/ }),
-/* 101 */
+/* 100 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "80a782ed445393ebac967ef5b228f941.jpg";
 
 /***/ }),
-/* 102 */
+/* 101 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "aa9d22779d58dddb38ed7225dfe7de9b.jpg";
 
 /***/ }),
-/* 103 */
+/* 102 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "6f05f7f70d2322abe381a419b8af739f.jpg";
 
 /***/ }),
-/* 104 */
-/***/ (function(module, exports, __webpack_require__) {
-
-module.exports = __webpack_require__.p + "92308998fb4029a01d255feb67c95da7.jpg";
-
-/***/ }),
-/* 105 */
+/* 103 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /*
@@ -86689,7 +89374,7 @@ var stylesInDom = {},
 	singletonElement = null,
 	singletonCounter = 0,
 	styleElementsInsertedAtTop = [],
-	fixUrls = __webpack_require__(106);
+	fixUrls = __webpack_require__(104);
 
 module.exports = function(list, options) {
 	if(typeof DEBUG !== "undefined" && DEBUG) {
@@ -86948,7 +89633,7 @@ function updateLink(linkElement, options, obj) {
 
 
 /***/ }),
-/* 106 */
+/* 104 */
 /***/ (function(module, exports) {
 
 
@@ -87043,7 +89728,7 @@ module.exports = function (css) {
 
 
 /***/ }),
-/* 107 */
+/* 105 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -87099,6 +89784,10 @@ function AppController($scope, $location, gameservice, gamelobbymanager, chatlob
         gameservice.usersteamid = steamid;
     });
     
+    $scope.$on('user:name', function(event, playername) {
+        $scope.playername = playername;
+    });
+    
     $scope.$on('user:inputlanguage', function(event, localename) {
         $scope.inputlanguage = localename;
     });
@@ -87121,6 +89810,12 @@ function AppController($scope, $location, gameservice, gamelobbymanager, chatlob
                 }
             }
         }
+    });
+
+    // Back from generating the minimap of a map: the publish page shows it for approval.
+    // The time makes it a new route, so the page loads again when it is already shown.
+    $scope.$on('workshop:minimapgenerated', function(event, mapname) {
+        $location.url('/WorkshopPublish?map=' + encodeURIComponent(mapname) + '&minimap=1&t=' + Date.now());
     });
     
     $scope.$on('menu:host_numplayers', function(event, numplayers) {
@@ -87170,20 +89865,23 @@ __WEBPACK_IMPORTED_MODULE_0_angular___default.a.module('app')
 
 
 /***/ }),
-/* 108 */
+/* 106 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var AppSettings = {
+    // Shows the Workshop parts of the menu (header button, mission filters and sources, Workshop maps).
+    // On in the Workshop branch, off in the main menu update until the Workshop integration is merged.
+    WORKSHOP_ENABLED: true,
 };
 
 module.exports = AppSettings;
 
 
 /***/ }),
-/* 109 */
+/* 107 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -87197,57 +89895,53 @@ function OnConfig($locationProvider, $compileProvider, $translateProvider, $rout
 
     $routeProvider
     .when('/', {
-        template: __webpack_require__(110),
+        template: __webpack_require__(108),
         controller: 'HomeController',
         resolve: {
         }
     })
+    // V6 has no separate online page: the lobby browser is the online page
     .when('/Multiplayer', {
-        template: __webpack_require__(111),
-        controller: 'MultiplayerController',
-        resolve: {
-            testGameLobbyActive: ['$q', '$location', 'gamelobbymanager', function($q, $location, gamelobbymanager) {
-                var deferred = $q.defer();
-                deferred.resolve();
-                if (gamelobbymanager.state !== 'none') {
-                    $location.path('/Gamelobby');
-                }
-                return deferred.promise;
-            }]
-        }
+        redirectTo: '/OnlineGames'
     })
     .when('/Singleplayer', {
-        template: __webpack_require__(112),
+        template: __webpack_require__(109),
         controller: 'SingleplayerController',
         resolve: {
         }
     })
     .when('/LoadGame', {
-        template: __webpack_require__(113),
+        template: __webpack_require__(110),
         controller: 'LoadGameController',
         resolve: {
         }
     })
     .when('/Settings', {
-        template: __webpack_require__(114),
+        template: __webpack_require__(111),
         controller: 'SettingsController',
         resolve: {
         }
     })
     .when('/Missions', {
-        template: __webpack_require__(115),
+        template: __webpack_require__(112),
         controller: 'MissionsController',
         resolve: {
         }
     })
     .when('/Workshop', {
-        template: __webpack_require__(116),
+        template: __webpack_require__(113),
+        controller: 'WorkshopBrowseController',
+        resolve: {
+        }
+    })
+    .when('/WorkshopPublish', {
+        template: __webpack_require__(114),
         controller: 'WorkshopController',
         resolve: {
         }
     })
     .when('/OnlineGames', {
-        template: __webpack_require__(117),
+        template: __webpack_require__(115),
         controller: 'OnlineGamesController',
         resolve: {
             testGameLobbyActive: ['$q', '$location', 'gamelobbymanager', function($q, $location, gamelobbymanager) {
@@ -87261,19 +89955,19 @@ function OnConfig($locationProvider, $compileProvider, $translateProvider, $rout
         }
     })
     .when('/Gamelobby', {
-        template: __webpack_require__(118),
+        template: __webpack_require__(116),
         controller: 'GamelobbyController',
         resolve: {
         }
     })
     .when('/InGame', {
-        template: __webpack_require__(119),
+        template: __webpack_require__(117),
         controller: 'InGameController',
         resolve: {
         }
     })
     .when('/Profile', {
-        template: __webpack_require__(120),
+        template: __webpack_require__(118),
         controller: 'ProfileController',
         resolve: {
         }
@@ -87307,73 +90001,73 @@ module.exports = OnConfig;
 
 
 /***/ }),
+/* 108 */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = "<div class=\"pg-page pg-home\">\r\n\t<!-- V6 home: one question first, \"can I play right now?\" -->\r\n\t<div class=\"hm-grid\">\r\n\r\n\t\t<!-- Quick join: the fullest open lobby, the one thing that stands out on the page -->\r\n\t\t<section class=\"hm-join\" aria-labelledby=\"hm-join-title\">\r\n\t\t\t<figure class=\"hm-join-map\">\r\n\t\t\t\t<img ng-if=\"heroMap()\" ng-src=\"{{ heroMap() }}.vtf\" alt=\"\" />\r\n\t\t\t\t<span class=\"hm-nomap\" ng-if=\"!heroMap()\"><img src=\"" + __webpack_require__(1) + "\" alt=\"\" /></span>\r\n\t\t\t\t<span class=\"hm-bracket hm-bracket-tl\"></span>\r\n\t\t\t\t<span class=\"hm-bracket hm-bracket-tr\"></span>\r\n\t\t\t\t<span class=\"hm-bracket hm-bracket-bl\"></span>\r\n\t\t\t\t<span class=\"hm-bracket hm-bracket-br\"></span>\r\n\t\t\t</figure>\r\n\r\n\t\t\t<div class=\"hm-join-body\" ng-if=\"best\">\r\n\t\t\t\t<h1 id=\"hm-join-title\" class=\"hm-join-title\">{{ 'HM_JoinNow' | translate }}</h1>\r\n\t\t\t\t<p class=\"hm-join-need\">{{ best.open === 1 ? ('HM_NeedOne' | translate) : ('HM_NeedMore' | translate:{count: best.open}) }}</p>\r\n\r\n\t\t\t\t<div class=\"hm-join-lobby\">\r\n\t\t\t\t\t<span class=\"hm-join-name\">{{ best.name }}</span>\r\n\t\t\t\t\t<span class=\"hm-join-mode\">{{ 'HM_ModeOnMap' | translate:{mode: best.modeTitle, map: best.map} }}</span>\r\n\t\t\t\t</div>\r\n\t\t\t\t<div class=\"hm-join-players\">\r\n\t\t\t\t\t<span class=\"hm-pips\"><span class=\"hm-pip\" ng-repeat=\"slot in best.slots track by $index\" ng-class=\"{taken: slot}\"></span></span>\r\n\t\t\t\t\t<span class=\"hm-join-count\">{{ 'HM_PlayersOf' | translate:{taken: best.taken, total: best.total} }}</span>\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<div class=\"hm-join-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn hm-btn-primary\" ng-click=\"joinlobby(best.steamid)\">{{ 'HM_JoinLobby' | translate }}<wars-icon name=\"arrow-right\"></wars-icon></button>\r\n\t\t\t\t\t<a href=\"#!/OnlineGames\" class=\"hm-link\">{{ 'HM_FindAnother' | translate }}</a>\r\n\t\t\t\t\t<a href=\"#!/Gamelobby\" class=\"hm-link\">{{ 'HM_CreateLobby' | translate }}</a>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\r\n\t\t\t<!-- Nobody is waiting: hosting is the quickest way to a game, the last game first when there is one -->\r\n\t\t\t<div class=\"hm-join-body\" ng-if=\"!best\">\r\n\t\t\t\t<h1 id=\"hm-join-title\" class=\"hm-join-title\">{{ 'HM_StartGame' | translate }}</h1>\r\n\t\t\t\t<p class=\"hm-join-need\">{{ (loaded ? 'OL_NoWaiting' : 'OL_Loading') | translate }}</p>\r\n\r\n\t\t\t\t<div class=\"hm-join-lobby\" ng-if=\"lastGame\">\r\n\t\t\t\t\t<span class=\"hm-join-label\">{{ 'HM_YourLastGame' | translate }}</span>\r\n\t\t\t\t\t<span class=\"hm-join-name\">{{ 'HM_ModeOnMap' | translate:{mode: lastGameTitle, map: lastGame.map} }}</span>\r\n\t\t\t\t\t<span class=\"hm-join-mode\">\r\n\t\t\t\t\t\t{{ lastGameType | translate }},\r\n\t\t\t\t\t\t<span ng-if=\"!lastGame.nummodifiers\">{{ 'HM_NoModifiers' | translate }}</span>\r\n\t\t\t\t\t\t<span ng-if=\"lastGame.nummodifiers\">{{ lastGame.nummodifiers }} {{ 'HM_Modifiers' | translate }}</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t</div>\r\n\t\t\t\t<div class=\"hm-grow\"></div>\r\n\r\n\t\t\t\t<div class=\"hm-join-actions\" ng-if=\"lastGame\">\r\n\t\t\t\t\t<a ng-href=\"{{ hostAgainUrl }}\" class=\"lb-btn hm-btn-primary\">{{ 'HM_HostAgain' | translate }}<wars-icon name=\"arrow-right\"></wars-icon></a>\r\n\t\t\t\t\t<a href=\"#!/Gamelobby\" class=\"hm-link\">{{ 'HM_NewLobby' | translate }}</a>\r\n\t\t\t\t\t<a href=\"#!/OnlineGames\" class=\"hm-link\">{{ 'HM_BrowseLobbies' | translate }}</a>\r\n\t\t\t\t</div>\r\n\t\t\t\t<div class=\"hm-join-actions\" ng-if=\"!lastGame\">\r\n\t\t\t\t\t<a href=\"#!/Gamelobby\" class=\"lb-btn hm-btn-primary\">{{ 'HM_CreateLobby' | translate }}<wars-icon name=\"arrow-right\"></wars-icon></a>\r\n\t\t\t\t\t<a href=\"#!/OnlineGames\" class=\"hm-link\">{{ 'HM_BrowseLobbies' | translate }}</a>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\t\t</section>\r\n\r\n\t\t<!-- Single player: continue the last mission, and the tutorial -->\r\n\t\t<section class=\"hm-single\" aria-labelledby=\"hm-sp-title\">\r\n\t\t\t<h2 id=\"hm-sp-title\" class=\"hm-heading\">{{ 'HM_SinglePlayer' | translate }}</h2>\r\n\t\t\t<a href class=\"hm-mission\" ng-click=\"openMission()\">\r\n\t\t\t\t<span class=\"hm-mission-shot\" ng-if=\"mission.image\" ng-style=\"{'background-image': 'url(' + mission.image + ')'}\"></span>\r\n\t\t\t\t<span class=\"hm-mission-shot hm-nomap\" ng-if=\"!mission.image\"><img src=\"" + __webpack_require__(1) + "\" alt=\"\" /></span>\r\n\t\t\t\t<span class=\"hm-mission-text\">\r\n\t\t\t\t\t<span class=\"hm-mission-titles\">\r\n\t\t\t\t\t\t<span class=\"hm-mission-title\" ng-if=\"lastMission && mission.title\">{{ 'HM_Continue' | translate:{title: mission.title} }}</span>\r\n\t\t\t\t\t\t<span class=\"hm-mission-title\" ng-if=\"!lastMission || !mission.title\">{{ 'HM_PlayMission' | translate }}</span>\r\n\t\t\t\t\t\t<span class=\"hm-meta\" ng-if=\"lastMission\">{{ 'HM_LastPlayedOn' | translate:{difficulty: (lastMissionDifficulty | translate)} }}</span>\r\n\t\t\t\t\t\t<span class=\"hm-meta\" ng-if=\"!lastMission\">{{ 'HM_PlayMission_Desc' | translate }}</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t\t<wars-icon name=\"arrow-right\"></wars-icon>\r\n\t\t\t\t</span>\r\n\t\t\t</a>\r\n\t\t\t<div class=\"hm-grow\"></div>\r\n\t\t\t<button type=\"button\" class=\"hm-tutorial\" ng-click=\"playtutorial()\" ng-disabled=\"tutorialLoading\">\r\n\t\t\t\t<wars-icon name=\"tutorial\" class=\"hm-tutorial-icon\"></wars-icon>\r\n\t\t\t\t<span class=\"hm-tutorial-text\">\r\n\t\t\t\t\t<span class=\"hm-tutorial-title\">{{ 'HM_Tutorial' | translate }}</span>\r\n\t\t\t\t\t<span class=\"hm-meta\" ng-if=\"!tutorialLoading\">{{ 'HM_Tutorial_Desc' | translate }}</span>\r\n\t\t\t\t\t<span class=\"hm-meta hm-loading\" ng-if=\"tutorialLoading\" role=\"status\">{{ 'HM_TutorialLoading' | translate }}</span>\r\n\t\t\t\t</span>\r\n\t\t\t\t<wars-icon name=\"chevron-right\"></wars-icon>\r\n\t\t\t</button>\r\n\t\t</section>\r\n\r\n\t\t<!-- The other lobbies that need players -->\r\n\t\t<section class=\"hm-waiting\" aria-labelledby=\"hm-wait-title\">\r\n\t\t\t<div class=\"pg-section-header\">\r\n\t\t\t\t<h2 id=\"hm-wait-title\">{{ 'OL_WaitingForPlayersTitle' | translate }}</h2>\r\n\t\t\t\t<a href=\"#!/OnlineGames\" class=\"pg-link\" ng-if=\"lobbies.length\">{{ 'HM_AllLobbiesCount' | translate:{count: lobbies.length} }}</a>\r\n\t\t\t\t<a href=\"#!/OnlineGames\" class=\"pg-link\" ng-if=\"!lobbies.length\">{{ 'HM_BrowseLobbies' | translate }}</a>\r\n\t\t\t</div>\r\n\t\t\t<ul class=\"pg-rows\">\r\n\t\t\t\t<li class=\"pg-row hm-row\" ng-repeat=\"lobby in others track by lobby.steamid\">\r\n\t\t\t\t\t<span class=\"pg-thumb\"><img ng-if=\"lobby.overviewsrc\" ng-src=\"{{ lobby.overviewsrc }}.vtf\" /></span>\r\n\t\t\t\t\t<span class=\"hm-row-name\">{{ lobby.name }}</span>\r\n\t\t\t\t\t<span class=\"hm-row-mode\">{{ 'HM_ModeOnMap' | translate:{mode: lobby.modeTitle, map: lobby.map} }}</span>\r\n\t\t\t\t\t<span class=\"hm-row-count\">{{ lobby.taken }} / {{ lobby.total }}</span>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small lb-btn-outline\" ng-click=\"joinlobby(lobby.steamid)\" aria-label=\"{{ 'GL_Join' | translate }} {{ lobby.name }}\">{{ 'GL_Join' | translate }}</button>\r\n\t\t\t\t</li>\r\n\t\t\t</ul>\r\n\t\t\t<p class=\"pg-empty\" ng-if=\"loaded && best && !others.length\">{{ 'HM_NoOtherLobbies' | translate }}</p>\r\n\t\t\t<p class=\"pg-empty\" ng-if=\"loaded && !best\">{{ 'HM_WaitingEmpty' | translate }}</p>\r\n\t\t</section>\r\n\r\n\t\t<!-- Host again with the settings of the last hosted game (in the large card when nobody is waiting) -->\r\n\t\t<section class=\"hm-host\" aria-labelledby=\"hm-host-title\" ng-if=\"lastGame && best\">\r\n\t\t\t<div class=\"pg-section-header\">\r\n\t\t\t\t<h2 id=\"hm-host-title\">{{ 'HM_HostAgain' | translate }}</h2>\r\n\t\t\t</div>\r\n\t\t\t<div class=\"hm-host-game\">\r\n\t\t\t\t<span class=\"pg-thumb hm-host-thumb\"><img ng-if=\"lastGame.overviewsrc\" ng-src=\"{{ lastGame.overviewsrc }}.vtf\" /></span>\r\n\t\t\t\t<span class=\"hm-host-text\">\r\n\t\t\t\t\t<span class=\"hm-host-title\">{{ 'HM_ModeOnMap' | translate:{mode: lastGameTitle, map: lastGame.map} }}</span>\r\n\t\t\t\t\t<span class=\"hm-meta\">\r\n\t\t\t\t\t\t{{ lastGameType | translate }},\r\n\t\t\t\t\t\t<span ng-if=\"!lastGame.nummodifiers\">{{ 'HM_NoModifiers' | translate }}</span>\r\n\t\t\t\t\t\t<span ng-if=\"lastGame.nummodifiers\">{{ lastGame.nummodifiers }} {{ 'HM_Modifiers' | translate }}</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t</span>\r\n\t\t\t</div>\r\n\t\t\t<a ng-href=\"{{ hostAgainUrl }}\" class=\"lb-btn hm-host-btn\"><wars-icon name=\"refresh\"></wars-icon>{{ 'HM_CreateWithTheseSettings' | translate }}</a>\r\n\t\t</section>\r\n\t</div>\r\n</div>\r\n";
+
+/***/ }),
+/* 109 */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = "<div class=\"pg-page pg-offline\">\r\n\t<header class=\"pg-heading\">\r\n\t\t<h1 class=\"pg-title\">{{ 'OF_Title' | translate }}</h1>\r\n\t\t<p class=\"pg-status\">{{ 'OF_Status' | translate }}</p>\r\n\t</header>\r\n\r\n\t<div class=\"pg-cards\">\r\n\t\t<a href=\"#!/Missions\" class=\"pg-card pg-card-hot hm-mission-card\">\r\n\t\t\t<span class=\"hm-mission-image\" ng-if=\"missionImage\" ng-style=\"{'background-image': 'url(' + missionImage + ')'}\"></span>\r\n\t\t\t<span class=\"hm-mission-shade\"></span>\r\n\t\t\t<span class=\"pg-card-title\">{{ 'SP_Missions' | translate }}</span>\r\n\t\t\t<span class=\"pg-card-text\">{{ 'SP_Missions_Desc' | translate }}</span>\r\n\t\t\t<span class=\"pg-card-footer\">\r\n\t\t\t\t<span>{{ missions.length }} {{ 'OF_MissionsCount' | translate }}</span>\r\n\t\t\t\t<wars-icon name=\"arrow-right\"></wars-icon>\r\n\t\t\t</span>\r\n\t\t</a>\r\n\t\t<a href=\"#!/Gamelobby?lobbytype=offline\" class=\"pg-card\">\r\n\t\t\t<wars-icon name=\"users\" class=\"pg-card-icon\"></wars-icon>\r\n\t\t\t<span class=\"pg-card-title\">{{ 'SP_AISkirmish' | translate }}</span>\r\n\t\t\t<span class=\"pg-card-text\">{{ 'SP_AISkirmish_Desc' | translate }}</span>\r\n\t\t\t<span class=\"pg-card-footer\">\r\n\t\t\t\t<span>{{ 'OF_Skirmish_Footer' | translate }}</span>\r\n\t\t\t\t<wars-icon name=\"arrow-right\"></wars-icon>\r\n\t\t\t</span>\r\n\t\t</a>\r\n\t\t<a href class=\"pg-card\" ng-click=\"playtutorial()\" ng-class=\"{'pg-card-busy': tutorialLoading}\">\r\n\t\t\t<wars-icon name=\"tutorial\" class=\"pg-card-icon\"></wars-icon>\r\n\t\t\t<span class=\"pg-card-title\">{{ 'SP_Tutorial' | translate }}</span>\r\n\t\t\t<span class=\"pg-card-text\">{{ 'SP_Tutorial_Desc' | translate }}</span>\r\n\t\t\t<span class=\"pg-card-footer\">\r\n\t\t\t\t<span ng-if=\"!tutorialLoading\">{{ 'OF_Tutorial_Footer' | translate }}</span>\r\n\t\t\t\t<span class=\"hm-loading\" ng-if=\"tutorialLoading\" role=\"status\">{{ 'HM_TutorialLoading' | translate }}</span>\r\n\t\t\t\t<wars-icon name=\"arrow-right\"></wars-icon>\r\n\t\t\t</span>\r\n\t\t</a>\r\n\t</div>\r\n\r\n\t<div class=\"pg-lower\">\r\n\t\t<section class=\"pg-section pg-grow\">\r\n\t\t\t<div class=\"pg-section-header\">\r\n\t\t\t\t<h2>{{ 'MS_Missions' | translate }}</h2>\r\n\t\t\t\t<a href=\"#!/Missions\" class=\"pg-link\">{{ 'OL_ViewAll' | translate }} {{ missions.length }}<wars-icon name=\"chevron-right\"></wars-icon></a>\r\n\t\t\t</div>\r\n\t\t\t<ul class=\"pg-rows\">\r\n\t\t\t\t<li class=\"pg-row\" ng-repeat=\"mission in missions track by mission.mapname\">\r\n\t\t\t\t\t<span class=\"of-thumb ms-item-image\" ng-class=\"{'ms-hatch': !mission.image}\">\r\n\t\t\t\t\t\t<img ng-if=\"mission.image\" ng-src=\"{{ mission.image }}\" />\r\n\t\t\t\t\t\t<img class=\"v6-nologo\" src=\"" + __webpack_require__(1) + "\" alt=\"\" ng-if=\"!mission.image\" />\r\n\t\t\t\t\t</span>\r\n\t\t\t\t\t<span class=\"hm-row-text\">\r\n\t\t\t\t\t\t<span class=\"pg-row-name\">{{ mission.title }}</span>\r\n\t\t\t\t\t\t<span class=\"hm-row-meta\"><span ng-if=\"workshopEnabled\">{{ (mission.workshop ? 'MS_Workshop' : 'MS_Official') | translate }} &middot; </span>{{ mission.mapname }}</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small lb-btn-outline\" ng-click=\"selectMission(mission)\">{{ 'OF_Select' | translate }}</button>\r\n\t\t\t\t</li>\r\n\t\t\t</ul>\r\n\t\t\t<p class=\"pg-empty\" ng-if=\"!loaded\">{{ 'OF_Loading' | translate }}</p>\r\n\t\t\t<p class=\"pg-empty\" ng-if=\"loaded && !missions.length\">{{ 'OF_NoMissions' | translate }}</p>\r\n\t\t</section>\r\n\r\n\t\t<div class=\"pg-section pg-side\" ng-if=\"lastMission || lastSkirmish || beta === 'dev'\">\r\n\t\t\t<section class=\"hm-side-section\" ng-if=\"lastMission\">\r\n\t\t\t\t<div class=\"pg-section-header\">\r\n\t\t\t\t\t<h2>{{ 'OF_PlayAgain' | translate }}</h2>\r\n\t\t\t\t</div>\r\n\t\t\t\t<div class=\"hm-host-again\">\r\n\t\t\t\t\t<span class=\"of-thumb ms-item-image\" ng-class=\"{'ms-hatch': !lastMission.image}\">\r\n\t\t\t\t\t\t<img ng-if=\"lastMission.image\" ng-src=\"{{ lastMission.image }}\" />\r\n\t\t\t\t\t\t<img class=\"v6-nologo\" src=\"" + __webpack_require__(1) + "\" alt=\"\" ng-if=\"!lastMission.image\" />\r\n\t\t\t\t\t</span>\r\n\t\t\t\t\t<span class=\"hm-host-again-text\">\r\n\t\t\t\t\t\t<span class=\"hm-host-again-title\">{{ lastMission.title }}</span>\r\n\t\t\t\t\t\t<span class=\"hm-row-meta\">{{ lastMission.mapname }} &middot; {{ lastMissionDifficulty | translate }}</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t</div>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn hm-host-again-btn\" ng-disabled=\"launching\" ng-click=\"playAgain()\">\r\n\t\t\t\t\t<wars-icon name=\"refresh\"></wars-icon>{{ (launching ? 'MS_Loading' : 'OF_LaunchAgain') | translate }}\r\n\t\t\t\t</button>\r\n\t\t\t</section>\r\n\r\n\t\t\t<section class=\"hm-side-section\" ng-if=\"lastSkirmish\">\r\n\t\t\t\t<div class=\"pg-section-header\">\r\n\t\t\t\t\t<h2>{{ 'OF_SkirmishAgain' | translate }}</h2>\r\n\t\t\t\t</div>\r\n\t\t\t\t<div class=\"hm-host-again\">\r\n\t\t\t\t\t<span class=\"pg-thumb hm-thumb-large\"><img ng-if=\"lastSkirmish.overviewsrc\" ng-src=\"{{ lastSkirmish.overviewsrc }}.vtf\" /></span>\r\n\t\t\t\t\t<span class=\"hm-host-again-text\">\r\n\t\t\t\t\t\t<span class=\"hm-host-again-title\">{{ lastSkirmishTitle }}</span>\r\n\t\t\t\t\t\t<span class=\"hm-row-meta\">\r\n\t\t\t\t\t\t\t{{ lastSkirmish.map }} &middot;\r\n\t\t\t\t\t\t\t<span ng-if=\"!lastSkirmish.nummodifiers\">{{ 'HM_NoModifiers' | translate }}</span>\r\n\t\t\t\t\t\t\t<span ng-if=\"lastSkirmish.nummodifiers\">{{ lastSkirmish.nummodifiers }} {{ 'HM_Modifiers' | translate }}</span>\r\n\t\t\t\t\t\t</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t</div>\r\n\t\t\t\t<a href=\"#!/Gamelobby?preset=last&amp;lobbytype=offline\" class=\"lb-btn hm-host-again-btn\"><wars-icon name=\"refresh\"></wars-icon>{{ 'HM_CreateWithLastSettings' | translate }}</a>\r\n\t\t\t</section>\r\n\r\n\t\t\t<a href=\"#!/LoadGame\" class=\"pg-link pg-dev-link\" ng-if=\"beta === 'dev'\">{{ 'LG_LoadMenu' | translate }}<wars-icon name=\"chevron-right\"></wars-icon></a>\r\n\t\t</div>\r\n\t</div>\r\n</div>\r\n";
+
+/***/ }),
 /* 110 */
-/***/ (function(module, exports) {
-
-module.exports = "<section class=\"content\" id=\"content-news\" ng-bind-html=\"news\">\r\n    <main>\r\n        \r\n    </main>\r\n</section>\r\n\r\n<span global-chat/>";
-
-/***/ }),
-/* 111 */
-/***/ (function(module, exports) {
-
-module.exports = "<section class=\"content content-menu\" id=\"content-multiplayer\">\r\n    <main>\r\n        <h1>{{ 'MP_HeadLine' | translate }}</h1>\r\n        <ul class=\"menu submenu\" id=\"submenu-multiplayer\">\r\n            <li>\r\n                <a href=\"#!/OnlineGames\">\r\n                    {{ 'MP_FindOnlineGame' | translate }}\r\n                    <p>{{ 'MP_FindOnlineGame_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li>\r\n                <a id=\"multiplayer-create-game\" href=\"#!/Gamelobby\">\r\n                    {{ 'MP_CreateGame' | translate }}\r\n                    <p>{{ 'MP_CreateGame_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li  ng-if=\"beta === 'dev'\">\r\n                <a href ng-click=\"openserverbrowser();\">\r\n                    {{ 'MP_DedicatedServer' | translate }} (OLD)\r\n                    <p></p>\r\n                </a>\r\n            </li>\r\n        </ul>\r\n    </main>\r\n</section>\r\n\r\n<span global-chat/>\r\n";
-
-/***/ }),
-/* 112 */
-/***/ (function(module, exports) {
-
-module.exports = "<section class=\"content content-menu\" id=\"content-singleplayer\">\r\n    <main>\r\n        <h1>{{ 'SP_HeadLine' | translate }}</h1>\r\n        <ul class=\"menu submenu\" id=\"submenu-singleplayer\">\r\n            <li>\r\n                <a href=\"#!/Missions\">\r\n                    {{ 'SP_Missions' | translate }}\r\n                    <p>{{ 'SP_Missions_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li>\r\n                <a href=\"#!/Gamelobby?lobbytype=offline\">\r\n                    {{ 'SP_AISkirmish' | translate }}\r\n                    <p>{{ 'SP_AISkirmish_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li>\r\n                <a href ng-click=\"playtutorial()\">\r\n                    {{ 'SP_Tutorial' | translate }}\r\n                    <p>{{ 'SP_Tutorial_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li ng-if=\"beta === 'dev'\">\r\n                <a href=\"#!/LoadGame\">\r\n                    {{ 'LG_LoadMenu' | translate }}\r\n                    <p>{{ 'LG_LoadMenu_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n        </ul>\r\n    </main>\r\n</section>\r\n\r\n<span global-chat/>\r\n";
-
-/***/ }),
-/* 113 */
 /***/ (function(module, exports) {
 
 module.exports = "<section class=\"content content-menu\" id=\"content-loadgame\">\r\n    <main>\r\n\t\t<h1>{{ 'LG_Title' | translate }}</h1>\r\n\r\n\t\t<section id=\"savedgameslist\">\r\n\t\t\t<ul class=\"savedgames\">\r\n\t\t\t\t<li class=\"savedgame\" ng-if=\"mode === 'save'\" ng-class=\"selectedSavedGame == 'NEW' && 'selectedSavedGame'\" ng-click=\"selectSavedGame('NEW');\">\r\n\t\t\t\t\t<div class=\"savedgame-name\" ng-tooltip=\"Create new save file\">NEW</div>\r\n\t\t\t\t</li>\r\n\t\t\t\t<li class=\"savedgame\" ng-class=\"selectedSavedGame == savefile && 'selectedSavedGame'\" ng-repeat=\"savefile in savedgames\" ng-click=\"selectSavedGame(savefile);\">\r\n\t\t\t\t\t<div class=\"savedgame-name\" ng-tooltip=\"{{ savefile }}\">{{ savefile }}</div>\r\n\t\t\t\t</li>\r\n\t\t\t</ul>\r\n\t\t</section>\r\n\r\n\t\t<div class=\"box-footer\">\r\n\t\t\t<div class=\"left-float\">\r\n\t\t\t\t<a class=\"btn\" href=\"#!/Singleplayer\" ng-if=\"!ingame\">{{ 'OG_BackToMenu' | translate }}</a>\r\n\t\t\t\t<a class=\"btn\" href=\"#!/InGame\" ng-if=\"ingame\">{{ 'OG_BackToMenu' | translate }}</a>\r\n\t\t\t\t<a class=\"btn\" href ng-click=\"loadgame()\" a-disabled=\"!selectedSavedGame\" ng-show=\"mode !== 'save'\">{{ 'LG_Load' | translate }}</a>\r\n\t\t\t\t<a class=\"btn\" href ng-click=\"savegame()\" ng-show=\"mode === 'save'\">{{ 'LG_Save' | translate }}</a>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\r\n    </main>\r\n</section>\r\n";
 
 /***/ }),
+/* 111 */
+/***/ (function(module, exports) {
+
+module.exports = "<div class=\"pg-page st-page\">\r\n\t<nav class=\"st-nav\">\r\n\t\t<h1 class=\"st-nav-title\">{{ 'MenuSettings' | translate }}</h1>\r\n\t\t<ul class=\"st-categories\">\r\n\t\t\t<li ng-repeat=\"cat in categories track by cat.id\">\r\n\t\t\t\t<button type=\"button\" class=\"st-category\" ng-class=\"{active: cat === category}\" ng-click=\"selectCategory(cat)\">\r\n\t\t\t\t\t<wars-icon name=\"{{ cat.icon }}\"></wars-icon>\r\n\t\t\t\t\t<span class=\"st-category-text\">\r\n\t\t\t\t\t\t<span class=\"st-category-title\">{{ cat.title | translate }}</span>\r\n\t\t\t\t\t\t<span class=\"st-category-desc\">{{ cat.desc | translate }}</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t\t<span class=\"st-dot\" ng-if=\"isCategoryDirty(cat)\"></span>\r\n\t\t\t\t</button>\r\n\t\t\t</li>\r\n\t\t</ul>\r\n\t</nav>\r\n\r\n\t<div class=\"st-main\">\r\n\t\t<header class=\"pg-heading st-heading\">\r\n\t\t\t<h2 class=\"pg-title\">{{ category.title | translate }}</h2>\r\n\t\t\t<p class=\"pg-status\">{{ category.desc | translate }}</p>\r\n\t\t</header>\r\n\r\n\t\t<div class=\"st-calibration\" ng-if=\"loaded && category.id === 'brightness'\">\r\n\t\t\t<span class=\"st-calibration-symbols\">\r\n\t\t\t\t<span class=\"st-calibration-logo\" ng-repeat=\"opacity in calibration() track by $index\" ng-style=\"{opacity: opacity}\">\r\n\t\t\t\t\t<img ng-src=\"images/lw-logo.png\" alt=\"\" />\r\n\t\t\t\t</span>\r\n\t\t\t</span>\r\n\t\t\t<p>{{ 'ST_Brightness_Calibrate' | translate }}</p>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"st-tabs\" role=\"tablist\" ng-if=\"loaded && category.id === 'keys'\">\r\n\t\t\t<button type=\"button\" class=\"st-tab\" role=\"tab\" ng-repeat=\"tab in keyTabs track by tab.id\" aria-selected=\"{{ tab === keyTab }}\"\r\n\t\t\t\tng-class=\"{active: tab === keyTab}\" ng-click=\"selectKeyTab(tab)\">\r\n\t\t\t\t{{ tab.title | translate }}\r\n\t\t\t\t<span class=\"st-tab-count\">{{ tab.count }}</span>\r\n\t\t\t\t<span class=\"st-tab-badge\" ng-if=\"tab.badge\">{{ tab.badge | translate }}</span>\r\n\t\t\t\t<span class=\"st-dot\" ng-if=\"isTabDirty(tab)\"></span>\r\n\t\t\t</button>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"st-note\" ng-if=\"loaded && category.id === 'keys' && keyTab.id === 'fps'\">\r\n\t\t\t<wars-icon name=\"info\"></wars-icon>\r\n\t\t\t<p><span class=\"st-note-title\">{{ 'ST_KeysLegacyNoteTitle' | translate }}</span> {{ 'ST_KeysLegacyNote' | translate }}</p>\r\n\t\t</div>\r\n\r\n\t\t<p class=\"pg-empty\" ng-if=\"!loaded\">{{ 'ST_Loading' | translate }}</p>\r\n\r\n\t\t<div class=\"st-rows\" ng-if=\"loaded\">\r\n\t\t\t<div ng-repeat=\"row in categoryRows()\" ng-if=\"isShown(row)\" ng-switch=\"row.type\">\r\n\t\t\t\t<div class=\"st-header\" ng-switch-when=\"header\">\r\n\t\t\t\t\t<h3>{{ row.text || (row.label | translate) }}</h3>\r\n\t\t\t\t\t<span class=\"st-hint\" ng-if=\"row.hint\">{{ row.hint | translate }}</span>\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<div class=\"st-row\" ng-switch-default ng-class=\"{disabled: isDisabled(row)}\">\r\n\t\t\t\t\t<span class=\"st-label\">\r\n\t\t\t\t\t\t<span class=\"st-label-text\">\r\n\t\t\t\t\t\t\t{{ row.text || (row.label | translate) }}\r\n\t\t\t\t\t\t\t<span class=\"st-changed\" ng-if=\"isDirty(row)\">{{ 'ST_Changed' | translate }}</span>\r\n\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t<span class=\"st-hint\" ng-class=\"{'st-hint-moved': moved[row.id]}\" ng-if=\"hintText(row)\">{{ hintText(row) }}</span>\r\n\t\t\t\t\t</span>\r\n\r\n\t\t\t\t\t<span class=\"st-control\" ng-switch=\"row.type\">\r\n\t\t\t\t\t\t<span class=\"lb-select-wrap st-select\" ng-switch-when=\"select\">\r\n\t\t\t\t\t\t\t<select class=\"lb-select\" ng-model=\"values[row.id]\" ng-options=\"option.value as option.text for option in options[row.id]\"\r\n\t\t\t\t\t\t\t\tng-change=\"changed(row)\" ng-disabled=\"isDisabled(row)\"></select>\r\n\t\t\t\t\t\t\t<wars-icon name=\"chevron-down\"></wars-icon>\r\n\t\t\t\t\t\t</span>\r\n\r\n\t\t\t\t\t\t<span class=\"lb-segmented st-seg\" ng-switch-when=\"seg\">\r\n\t\t\t\t\t\t\t<button type=\"button\" ng-repeat=\"option in options[row.id]\" ng-class=\"{active: values[row.id] === option.value}\"\r\n\t\t\t\t\t\t\t\tng-click=\"set(row, option.value)\" ng-disabled=\"isDisabled(row)\">{{ option.text }}</button>\r\n\t\t\t\t\t\t</span>\r\n\r\n\t\t\t\t\t\t<button type=\"button\" class=\"lb-switch\" role=\"switch\" aria-checked=\"{{ !!values[row.id] }}\" ng-switch-when=\"switch\"\r\n\t\t\t\t\t\t\tng-class=\"{on: values[row.id]}\" ng-click=\"toggle(row)\" ng-disabled=\"isDisabled(row)\">\r\n\t\t\t\t\t\t\t{{ (values[row.id] ? 'ST_On' : 'ST_Off') | translate }}\r\n\t\t\t\t\t\t\t<span class=\"lb-switch-track\"><span class=\"lb-switch-knob\"></span></span>\r\n\t\t\t\t\t\t</button>\r\n\r\n\t\t\t\t\t\t<span class=\"st-slider\" ng-switch-when=\"slider\">\r\n\t\t\t\t\t\t\t<input type=\"range\" min=\"{{ row.min }}\" max=\"{{ row.max }}\" step=\"{{ row.step }}\" settings-range=\"values[row.id]\"\r\n\t\t\t\t\t\t\t\tsettings-change=\"slide(row, $value)\" ng-disabled=\"isDisabled(row)\" />\r\n\t\t\t\t\t\t\t<span class=\"st-slider-value\">{{ formatSlider(row) }}</span>\r\n\t\t\t\t\t\t</span>\r\n\r\n\t\t\t\t\t\t<button type=\"button\" class=\"st-key\" ng-switch-when=\"bind\" ng-class=\"{listening: listening === row.id}\" ng-click=\"listen(row)\">\r\n\t\t\t\t\t\t\t{{ listening === row.id ? ('ST_PressKey' | translate) : (values[row.id] || '&mdash;') }}\r\n\t\t\t\t\t\t</button>\r\n\r\n\t\t\t\t\t\t<span class=\"st-action\" ng-switch-when=\"action\">\r\n\t\t\t\t\t\t\t<span class=\"st-mic-level\" ng-if=\"row.id === 'testmicrophone' && testingMicrophone\">\r\n\t\t\t\t\t\t\t\t<span ng-style=\"{width: (micLevel * 100) + '%'}\"></span>\r\n\t\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-click=\"runAction(row)\" ng-disabled=\"isDisabled(row)\">{{ actionLabel(row) | translate }}</button>\r\n\t\t\t\t\t\t</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"st-bar\" ng-if=\"dirtyCategories().length\">\r\n\t\t\t<span class=\"st-dot\"></span>\r\n\t\t\t<span class=\"st-bar-title\">{{ 'ST_Unsaved' | translate }}</span>\r\n\t\t\t<span class=\"st-bar-summary\">{{ dirtySummary() }}</span>\r\n\t\t\t<button type=\"button\" class=\"lb-btn\" ng-click=\"revert()\">{{ 'ST_Revert' | translate }}</button>\r\n\t\t\t<button type=\"button\" class=\"lb-btn st-apply\" ng-click=\"apply()\" ng-disabled=\"applying\">{{ 'ST_Apply' | translate }}</button>\r\n\t\t</div>\r\n\t\t<div class=\"st-saved\" ng-if=\"showSaved && !dirtyCategories().length\">\r\n\t\t\t<wars-icon name=\"check\"></wars-icon>\r\n\t\t\t{{ (restartNeeded ? 'ST_SavedRestart' : 'ST_Saved') | translate }}\r\n\t\t</div>\r\n\t</div>\r\n</div>\r\n";
+
+/***/ }),
+/* 112 */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = "<div class=\"pg-page pg-missions\">\r\n\t<aside class=\"ms-list\">\r\n\t\t<div class=\"ms-list-header\">\r\n\t\t\t<h1 class=\"ms-list-title\">{{ 'MS_Missions' | translate }} <span class=\"ms-list-count\">{{ visible.length }}</span></h1>\r\n\t\t\t<span class=\"lb-segmented\" ng-if=\"workshopEnabled\">\r\n\t\t\t\t<button type=\"button\" ng-repeat=\"f in filters track by f.id\" ng-class=\"{active: filter === f.id}\" ng-click=\"setFilter(f.id)\">{{ f.label | translate }}</button>\r\n\t\t\t</span>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"ms-items\">\r\n\t\t\t<button type=\"button\" class=\"ms-item\" ng-repeat=\"mission in visible track by mission.mapname\" ng-class=\"{selected: mission === selected}\"\r\n\t\t\t\taria-current=\"{{ mission === selected }}\" ng-click=\"select(mission)\">\r\n\t\t\t\t<span class=\"ms-item-image\" ng-class=\"{'ms-hatch': !mission.image}\">\r\n\t\t\t\t\t<img ng-if=\"mission.image\" ng-src=\"{{ mission.image }}\" />\r\n\t\t\t\t\t<img class=\"v6-nologo\" src=\"" + __webpack_require__(1) + "\" alt=\"\" ng-if=\"!mission.image\" />\r\n\t\t\t\t</span>\r\n\t\t\t\t<span class=\"ms-item-text\">\r\n\t\t\t\t\t<span class=\"ms-item-title\">{{ mission.title }}</span>\r\n\t\t\t\t\t<span class=\"ms-item-meta\">\r\n\t\t\t\t\t\t<span ng-if=\"workshopEnabled\"><span class=\"ms-source\" ng-class=\"{workshop: mission.workshop}\">{{ (mission.workshop ? 'MS_Workshop' : 'MS_Official') | translate }}</span> &middot; </span>{{ mission.mapname }}\r\n\t\t\t\t\t</span>\r\n\t\t\t\t</span>\r\n\t\t\t</button>\r\n\t\t\t<p class=\"pg-empty\" ng-if=\"loaded && !visible.length\">{{ 'MS_NoMatches' | translate }}</p>\r\n\t\t</div>\r\n\r\n\t\t<!-- Visual only for now, Workshop missions come with the Workshop integration -->\r\n\t\t<span class=\"ms-workshop-link\" ng-if=\"workshopEnabled\"><wars-icon name=\"wrench\"></wars-icon>{{ 'MS_FindMore' | translate }}<wars-icon name=\"chevron-right\"></wars-icon></span>\r\n\t</aside>\r\n\r\n\t<section class=\"ms-main\" ng-if=\"selected\">\r\n\t\t<div class=\"ms-top\">\r\n\t\t\t<div class=\"ms-info\">\r\n\t\t\t\t<div class=\"ms-info-header\">\r\n\t\t\t\t\t<span class=\"ms-position\">{{ 'MS_Mission' | translate }} {{ position() }}</span>\r\n\t\t\t\t\t<span class=\"ms-nav\">\r\n\t\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-click=\"go(-1)\" aria-label=\"{{ 'Button_Previous' | translate }}\"><wars-icon name=\"chevron-left\"></wars-icon></button>\r\n\t\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-click=\"go(1)\" aria-label=\"{{ 'Button_Next' | translate }}\"><wars-icon name=\"chevron-right\"></wars-icon></button>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t</div>\r\n\t\t\t\t<h2 class=\"pg-title\">{{ selected.title }}</h2>\r\n\t\t\t\t<div class=\"ms-tags\">\r\n\t\t\t\t\t<span class=\"ms-tag\" ng-if=\"workshopEnabled\" ng-class=\"{workshop: selected.workshop}\">{{ (selected.workshop ? 'MS_Workshop' : 'MS_Official') | translate }}</span>\r\n\t\t\t\t\t<span class=\"ms-tag\">{{ 'MS_SinglePlayer' | translate }}</span>\r\n\t\t\t\t\t<span class=\"ms-tag ms-tag-plain\">{{ selected.mapname }}</span>\r\n\t\t\t\t</div>\r\n\t\t\t\t<span class=\"lb-label ms-briefing-label\">{{ 'MS_Briefing' | translate }}</span>\r\n\t\t\t\t<div class=\"ms-briefing\" ng-if=\"selected.description\" ng-bind-html=\"selected.description\"></div>\r\n\t\t\t\t<p class=\"ms-briefing lb-muted\" ng-if=\"!selected.description\">{{ 'MS_NoBriefing' | translate }}</p>\r\n\t\t\t</div>\r\n\r\n\t\t\t<figure class=\"ms-preview\">\r\n\t\t\t\t<i class=\"lb-corner lb-corner-tl\"></i>\r\n\t\t\t\t<i class=\"lb-corner lb-corner-tr\"></i>\r\n\t\t\t\t<i class=\"lb-corner lb-corner-bl\"></i>\r\n\t\t\t\t<i class=\"lb-corner lb-corner-br\"></i>\r\n\t\t\t\t<img ng-if=\"selected.image\" ng-src=\"{{ selected.image }}\" alt=\"{{ selected.title }}\" />\r\n\t\t\t\t<div class=\"ms-preview-none ms-hatch\" ng-if=\"!selected.image\">\r\n\t\t\t\t\t<img class=\"v6-nologo\" src=\"" + __webpack_require__(1) + "\" alt=\"\" />\r\n\t\t\t\t\t<span class=\"ms-nopreview-tag\">{{ 'MS_NoPreview' | translate }}</span>\r\n\t\t\t\t</div>\r\n\t\t\t</figure>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"ms-launch\">\r\n\t\t\t<span class=\"lb-label\">{{ 'MS_Difficulty' | translate }}</span>\r\n\t\t\t<span class=\"lb-segmented\">\r\n\t\t\t\t<button type=\"button\" ng-repeat=\"d in difficulties track by d.id\" ng-class=\"{active: difficulty === d.id}\" ng-click=\"setDifficulty(d.id)\">{{ d.label | translate }}</button>\r\n\t\t\t</span>\r\n\t\t\t<span class=\"ms-launch-hint\">{{ selected.mapname }} &middot; {{ difficultyLabel() | translate }}</span>\r\n\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch ms-launch-btn\" ng-disabled=\"launching\" ng-click=\"launch()\">\r\n\t\t\t\t{{ (launching ? 'MS_Loading' : 'Mission_Launch') | translate }}<wars-icon name=\"arrow-right\"></wars-icon>\r\n\t\t\t</button>\r\n\t\t</div>\r\n\t</section>\r\n</div>\r\n";
+
+/***/ }),
+/* 113 */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = "<div class=\"pg-page wb-page\">\r\n\t<header class=\"wb-heading\">\r\n\t\t<div>\r\n\t\t\t<h1 class=\"pg-title\">{{ 'WB_Headline' | translate }}</h1>\r\n\t\t</div>\r\n\t\t<a href=\"#!/WorkshopPublish\" class=\"lb-btn lb-btn-launch wb-publish\"><wars-icon name=\"upload\"></wars-icon>{{ 'WB_Publish' | translate }}</a>\r\n\t</header>\r\n\r\n\t<!-- A map being published, when the publish page was left during the upload -->\r\n\t<div class=\"wb-upload\" ng-if=\"upload\" ng-class=\"{'wb-upload-failed': uploadResult && !uploadResult.success}\">\r\n\t\t<span class=\"wb-upload-text\" ng-if=\"!uploadResult\">\r\n\t\t\t<wars-icon name=\"spinner\" class=\"ws-spin\"></wars-icon>{{ 'WS_UploadingTitle' | translate:{title: upload.title} }}<span class=\"ws-mono\">{{ upload.progress }}%</span>\r\n\t\t</span>\r\n\t\t<span class=\"wb-upload-text ws-ok\" ng-if=\"uploadResult.success\"><wars-icon name=\"check\"></wars-icon>{{ 'WS_DoneTitle' | translate:{title: upload.title} }}</span>\r\n\t\t<span class=\"wb-upload-text ws-error\" ng-if=\"uploadResult && !uploadResult.success\"><wars-icon name=\"close\"></wars-icon>{{ 'WS_FailedTitle' | translate:{title: upload.title} }}: {{ uploadResult.message }}</span>\r\n\t\t<span class=\"ws-progress\" ng-if=\"!uploadResult\"><div ng-style=\"{width: upload.progress + '%'}\"></div></span>\r\n\t\t<a href=\"#!/WorkshopPublish?progress=1\" class=\"lb-btn lb-btn-small\" ng-if=\"!uploadResult\">{{ 'WS_ShowProgress' | translate }}</a>\r\n\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-if=\"uploadResult.success && uploadResult.publishedfileid\" ng-click=\"openItemPage({id: uploadResult.publishedfileid})\">{{ 'WS_ViewItem' | translate }}<wars-icon name=\"external\" class=\"ws-icon-after\"></wars-icon></button>\r\n\t\t<button type=\"button\" class=\"lb-icon-btn wb-upload-dismiss\" ng-if=\"uploadResult\" ng-click=\"dismissUpload()\" aria-label=\"{{ 'WS_Close' | translate }}\"><wars-icon name=\"close\"></wars-icon></button>\r\n\t</div>\r\n\r\n\t<!-- The whole Workshop, the subscribed maps and the player's own maps -->\r\n\t<div class=\"st-tabs wb-tabs\" role=\"tablist\">\r\n\t\t<button type=\"button\" class=\"st-tab\" role=\"tab\" ng-repeat=\"list in lists track by list.value\" aria-selected=\"{{ filter.list === list.value }}\"\r\n\t\t\tng-class=\"{active: filter.list === list.value}\" ng-click=\"selectList(list.value)\">{{ list.label | translate }}</button>\r\n\t</div>\r\n\r\n\t<div class=\"wb-toolbar\">\r\n\t\t<!-- Steam only supports searching when listing the whole Workshop -->\r\n\t\t<form class=\"br-search wb-search\" ng-class=\"{disabled: filter.list !== 'all'}\" ng-submit=\"search()\">\r\n\t\t\t<wars-icon name=\"search\"></wars-icon>\r\n\t\t\t<input type=\"text\" ng-model=\"filter.searchinput\" ng-disabled=\"filter.list !== 'all'\"\r\n\t\t\t\tplaceholder=\"{{ (filter.list === 'all' ? 'WB_SearchPlaceholder' : 'WB_SearchUnavailable') | translate }}\" />\r\n\t\t\t<button type=\"button\" class=\"lb-icon-btn wb-search-clear\" ng-if=\"filter.search && filter.list === 'all'\" ng-click=\"clearSearch()\" aria-label=\"{{ 'WB_ClearSearch' | translate }}\">\r\n\t\t\t\t<wars-icon name=\"close\"></wars-icon>\r\n\t\t\t</button>\r\n\t\t</form>\r\n\t\t<span class=\"wb-search-active\" ng-if=\"filter.search && filter.list === 'all'\">{{ 'WB_SearchResultsFor' | translate }} <span class=\"wb-search-text\">{{ filter.search }}</span></span>\r\n\r\n\t\t<label class=\"br-sort\">\r\n\t\t\t<span class=\"wb-filter-label\">{{ 'WB_Sort' | translate }}</span>\r\n\t\t\t<span class=\"lb-select-wrap\">\r\n\t\t\t\t<select class=\"lb-select\" ng-model=\"filter.sort\" ng-change=\"changeSort()\"\r\n\t\t\t\t\tng-options=\"sort.value as (sort.label | translate) for sort in sortOptions()\"></select>\r\n\t\t\t\t<wars-icon name=\"chevron-down\"></wars-icon>\r\n\t\t\t</span>\r\n\t\t</label>\r\n\t</div>\r\n\r\n\t<p class=\"wb-status\" ng-class=\"{'ws-error': !loading && error}\">\r\n\t\t<span ng-if=\"loading\"><wars-icon name=\"spinner\" class=\"ws-spin\"></wars-icon>{{ 'WB_Loading' | translate }}</span>\r\n\t\t<span ng-if=\"!loading && error\">{{ 'WB_Error' | translate }} {{ error }}</span>\r\n\t\t<span ng-if=\"!loading && !error && items.length\">{{ total }} {{ (total === 1 ? 'WB_Map' : 'WB_Maps') | translate }}</span>\r\n\t</p>\r\n\r\n\t<div class=\"wb-results\">\r\n\t\t<div class=\"br-empty\" ng-if=\"!loading && error\">\r\n\t\t\t<span class=\"br-empty-title\">{{ 'WB_ErrorTitle' | translate }}</span>\r\n\t\t\t<div class=\"br-empty-actions\"><button type=\"button\" class=\"lb-btn\" ng-click=\"load(filter.page)\"><wars-icon name=\"refresh\"></wars-icon>{{ 'WB_Retry' | translate }}</button></div>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"br-empty\" ng-if=\"!loading && !error && !items.length\">\r\n\t\t\t<span class=\"br-empty-title\">{{ emptyTitle() | translate }}</span>\r\n\t\t\t<span class=\"br-empty-text\">{{ (filter.list === 'mine' ? 'WB_EmptyMineHint' : 'WB_EmptyHint') | translate }}</span>\r\n\t\t\t<div class=\"br-empty-actions\">\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-if=\"filter.search && filter.list === 'all'\" ng-click=\"clearSearch()\">{{ 'WB_ClearSearch' | translate }}</button>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-if=\"filter.list !== 'all'\" ng-click=\"selectList('all')\">{{ 'WB_BrowseAll' | translate }}</button>\r\n\t\t\t\t<a href=\"#!/WorkshopPublish\" class=\"lb-btn lb-btn-outline\" ng-if=\"filter.list === 'mine'\">{{ 'WB_Publish' | translate }}</a>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\r\n\t\t<ul class=\"wb-grid\" ng-if=\"!loading && !error && items.length\">\r\n\t\t\t<li class=\"wb-card\" ng-repeat=\"item in items track by item.id\" ng-click=\"showDetails(item)\">\r\n\t\t\t\t<div class=\"wb-thumb\" ng-class=\"{'ms-hatch': !item.previewurl}\">\r\n\t\t\t\t\t<img ng-if=\"item.previewurl\" ng-src=\"{{ item.previewurl }}\" alt=\"\" />\r\n\t\t\t\t\t<img class=\"v6-nologo\" src=\"" + __webpack_require__(1) + "\" alt=\"\" ng-if=\"!item.previewurl\" />\r\n\t\t\t\t\t<span class=\"wb-nopreview\" ng-if=\"!item.previewurl\">{{ 'WB_NoPreview' | translate }}</span>\r\n\t\t\t\t\t<span class=\"wb-badge\" ng-if=\"stateLabel(item)\" ng-class=\"'wb-state-' + item.state\">\r\n\t\t\t\t\t\t<wars-icon name=\"{{ stateIcon(item) }}\"></wars-icon>{{ stateLabel(item) | translate }}<span ng-if=\"item.state === 'downloading'\">&nbsp;{{ item.progress }}%</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t\t<span class=\"wb-progress\" ng-if=\"item.state === 'downloading'\"><span ng-style=\"{width: item.progress + '%'}\"></span></span>\r\n\t\t\t\t</div>\r\n\t\t\t\t<div class=\"wb-card-body\">\r\n\t\t\t\t\t<h3 class=\"wb-card-title\" title=\"{{ item.title }}\">\r\n\t\t\t\t\t\t<span class=\"wb-card-title-text\">{{ item.title }}</span>\r\n\t\t\t\t\t\t<span class=\"wb-mine\" ng-if=\"item.mine\">{{ 'WB_Yours' | translate }}</span>\r\n\t\t\t\t\t</h3>\r\n\t\t\t\t\t<p class=\"wb-card-meta\">\r\n\t\t\t\t\t\t<span class=\"wb-author\" ng-if=\"item.author\">{{ 'WB_By' | translate }} {{ item.author }}</span>\r\n\t\t\t\t\t\t<span class=\"wb-author\" ng-if=\"!item.author\">&nbsp;</span>\r\n\t\t\t\t\t</p>\r\n\t\t\t\t\t<p class=\"wb-card-meta\">\r\n\t\t\t\t\t\t<span>{{ item.subscriptions }} {{ (item.subscriptions === 1 ? 'WB_Subscriber' : 'WB_Subscribers') | translate }}</span>\r\n\t\t\t\t\t\t<span ng-if=\"rating(item) !== null\"> &middot; <span ng-class=\"ratingClass(item)\">{{ rating(item) }}%</span></span>\r\n\t\t\t\t\t</p>\r\n\t\t\t\t\t<div class=\"wb-card-actions\">\r\n\t\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-class=\"{'lb-btn-outline': !isSubscribed(item)}\" aria-pressed=\"{{ isSubscribed(item) }}\" ng-click=\"toggleSubscription(item, $event)\">\r\n\t\t\t\t\t\t\t{{ (isSubscribed(item) ? 'WB_Unsubscribe' : 'WB_Subscribe') | translate }}\r\n\t\t\t\t\t\t</button>\r\n\t\t\t\t\t\t<a href=\"#!/WorkshopPublish?item={{ item.id }}\" class=\"lb-btn lb-btn-small wb-edit\" ng-if=\"item.mine\" ng-click=\"$event.stopPropagation()\" aria-label=\"{{ 'WB_Edit' | translate }}\" title=\"{{ 'WB_Edit' | translate }}\">\r\n\t\t\t\t\t\t\t<wars-icon name=\"edit\"></wars-icon>\r\n\t\t\t\t\t\t</a>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t</div>\r\n\t\t\t</li>\r\n\t\t</ul>\r\n\t</div>\r\n\r\n\t<footer class=\"wb-footer\">\r\n\t\t<span class=\"wb-footer-text\"><wars-icon name=\"upload\"></wars-icon>{{ 'WB_FooterText' | translate }} <a href=\"#!/WorkshopPublish\">{{ 'WB_FooterLink' | translate }}</a></span>\r\n\t\t<div class=\"wb-pagination\" ng-if=\"!loading && !error && numpages > 1\">\r\n\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-disabled=\"filter.page <= 1\" ng-click=\"goToPage(1)\" aria-label=\"{{ 'WB_FirstPage' | translate }}\">&laquo;</button>\r\n\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-disabled=\"filter.page <= 1\" ng-click=\"goToPage(filter.page - 1)\"><wars-icon name=\"chevron-left\"></wars-icon>{{ 'Button_Previous' | translate }}</button>\r\n\t\t\t<span class=\"wb-page\">{{ 'WB_Page' | translate }} <span class=\"ws-mono\">{{ filter.page }} / {{ numpages }}</span></span>\r\n\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-disabled=\"filter.page >= numpages\" ng-click=\"goToPage(filter.page + 1)\">{{ 'Button_Next' | translate }}<wars-icon name=\"chevron-right\" class=\"ws-icon-after\"></wars-icon></button>\r\n\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-disabled=\"filter.page >= numpages\" ng-click=\"goToPage(numpages)\" aria-label=\"{{ 'WB_LastPage' | translate }}\">&raquo;</button>\r\n\t\t</div>\r\n\t</footer>\r\n\r\n\t<!-- Details of a map -->\r\n\t<div class=\"ws-dialog-backdrop\" ng-if=\"selected\" ng-click=\"closeDetails()\">\r\n\t\t<div class=\"ws-dialog wb-details\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"wb-details-title\" ng-click=\"$event.stopPropagation()\">\r\n\t\t\t<button type=\"button\" class=\"lb-icon-btn wb-details-close\" ng-click=\"closeDetails()\" aria-label=\"{{ 'WS_Close' | translate }}\"><wars-icon name=\"close\"></wars-icon></button>\r\n\t\t\t<div class=\"wb-details-top\">\r\n\t\t\t\t<div class=\"wb-thumb wb-details-thumb\" ng-class=\"{'ms-hatch': !selected.previewurl}\">\r\n\t\t\t\t\t<img ng-if=\"selected.previewurl\" ng-src=\"{{ selected.previewurl }}\" alt=\"\" />\r\n\t\t\t\t\t<img class=\"v6-nologo\" src=\"" + __webpack_require__(1) + "\" alt=\"\" ng-if=\"!selected.previewurl\" />\r\n\t\t\t\t</div>\r\n\t\t\t\t<div class=\"wb-details-info\">\r\n\t\t\t\t\t<h2 class=\"ws-dialog-title\" id=\"wb-details-title\">{{ selected.title }}</h2>\r\n\t\t\t\t\t<p class=\"wb-card-meta\" ng-if=\"selected.author || selected.mine\">{{ 'WB_By' | translate }} {{ selected.author }}<span class=\"wb-mine\" ng-if=\"selected.mine\">{{ 'WB_Yours' | translate }}</span></p>\r\n\t\t\t\t\t<p class=\"wb-details-state\" ng-if=\"stateLabel(selected)\" ng-class=\"'wb-state-' + selected.state\">\r\n\t\t\t\t\t\t<wars-icon name=\"{{ stateIcon(selected) }}\"></wars-icon>\r\n\t\t\t\t\t\t<span>{{ stateText(selected) | translate }}<span ng-if=\"selected.state === 'downloading'\"> {{ selected.progress }}%</span><span ng-if=\"selected.error\">: {{ selected.error }}</span></span>\r\n\t\t\t\t\t</p>\r\n\t\t\t\t\t<div class=\"wb-details-actions\">\r\n\t\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-class=\"{'lb-btn-outline': !isSubscribed(selected)}\" aria-pressed=\"{{ isSubscribed(selected) }}\" ng-click=\"toggleSubscription(selected)\">\r\n\t\t\t\t\t\t\t{{ (isSubscribed(selected) ? 'WB_Unsubscribe' : 'WB_Subscribe') | translate }}\r\n\t\t\t\t\t\t</button>\r\n\t\t\t\t\t\t<a href=\"#!/WorkshopPublish?item={{ selected.id }}\" class=\"lb-btn lb-btn-small\" ng-if=\"selected.mine\"><wars-icon name=\"edit\"></wars-icon>{{ 'WB_Edit' | translate }}</a>\r\n\t\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-click=\"openItemPage(selected)\">{{ 'WB_ViewOnWorkshop' | translate }}<wars-icon name=\"external\" class=\"ws-icon-after\"></wars-icon></button>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\t\t\t<dl class=\"ws-facts wb-facts\">\r\n\t\t\t\t<div><dt>{{ 'WB_Rating' | translate }}</dt><dd>\r\n\t\t\t\t\t<span ng-if=\"rating(selected) !== null\"><span ng-class=\"ratingClass(selected)\">{{ rating(selected) }}%</span> {{ 'WB_Positive' | translate }} ({{ selected.votesup + selected.votesdown }} {{ (selected.votesup + selected.votesdown === 1 ? 'WB_Vote' : 'WB_Votes') | translate }})</span>\r\n\t\t\t\t\t<span ng-if=\"rating(selected) === null\" class=\"lb-muted\">{{ 'WB_NoVotes' | translate }}</span>\r\n\t\t\t\t</dd></div>\r\n\t\t\t\t<div><dt>{{ 'WB_SubscribersLabel' | translate }}</dt><dd>{{ selected.subscriptions }}</dd></div>\r\n\t\t\t\t<div><dt>{{ 'WB_Size' | translate }}</dt><dd>{{ formatSize(selected.filesize) }}</dd></div>\r\n\t\t\t\t<div><dt>{{ 'WB_Created' | translate }}</dt><dd>{{ formatDate(selected.timecreated) }}</dd></div>\r\n\t\t\t\t<div><dt>{{ 'WB_Updated' | translate }}</dt><dd>{{ formatDate(selected.timeupdated) }}</dd></div>\r\n\t\t\t\t<div ng-if=\"selected.tags.length\"><dt>{{ 'WB_Tags' | translate }}</dt><dd>{{ selected.tags.join(', ') }}</dd></div>\r\n\t\t\t</dl>\r\n\t\t\t<h3 class=\"ws-dialog-section\">{{ 'WS_Description' | translate }}</h3>\r\n\t\t\t<p class=\"wb-description\" ng-class=\"{'lb-muted': !selected.description}\">{{ selected.description || ('WB_NoDescription' | translate) }}</p>\r\n\t\t</div>\r\n\t</div>\r\n</div>\r\n";
+
+/***/ }),
 /* 114 */
 /***/ (function(module, exports) {
 
-module.exports = "<section class=\"content content-menu\" id=\"content-settings\">\r\n    <main>\r\n        <h1>{{ 'Settings_Headline' | translate }}</h1>\r\n        <ul class=\"menu submenu\" id=\"submenu-settings\">\r\n            <li>\r\n                <a href ng-click=\"video()\">\r\n                    {{ 'Settings_Video' | translate }}\r\n                    <p>{{ 'Settings_Video_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li>\r\n                <a href ng-click=\"brightness()\">\r\n                    {{ 'Settings_Brightness' | translate }}\r\n                    <p>{{ 'Settings_Brightness_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li>\r\n                <a href ng-click=\"audio()\">\r\n                    {{ 'Settings_Sound' | translate }}\r\n                    <p>{{ 'Settings_Sound_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n             <li>\r\n                <a href ng-click=\"keyboardmouse()\">\r\n                    {{ 'Settings_KeyboardMouse' | translate }}\r\n                    <p>{{ 'Settings_KeyboardMouse_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n             <li>\r\n                <a href ng-click=\"multiplayer()\">\r\n                    {{ 'Settings_Multiplayer' | translate }}\r\n                    <p>{{ 'Settings_Multiplayer_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n        </ul>\r\n    </main>\r\n</section>\r\n\r\n<span global-chat/>";
+module.exports = "<div class=\"pg-page wp-page\">\r\n\t<!-- Publishing a new map, or one of the player's Workshop items -->\r\n\t<aside class=\"wp-list\">\r\n\t\t<a href=\"#!/Workshop\" class=\"wp-back\"><wars-icon name=\"chevron-left\"></wars-icon>{{ 'WS_BackToWorkshop' | translate }}</a>\r\n\t\t<h1 class=\"wp-list-title\">{{ 'WS_MyItems' | translate }}</h1>\r\n\r\n\t\t<div class=\"wp-items\">\r\n\t\t\t<button type=\"button\" class=\"wp-item wp-item-new\" ng-class=\"{selected: mode === 'new'}\" aria-current=\"{{ mode === 'new' }}\"\r\n\t\t\t\tng-disabled=\"publishing\" ng-click=\"selectNew()\">\r\n\t\t\t\t<wars-icon name=\"plus\"></wars-icon>{{ 'WS_PublishNew' | translate }}\r\n\t\t\t\t<span class=\"wp-item-upload\" ng-if=\"isUploading(null)\"><wars-icon name=\"upload\"></wars-icon>{{ progress }}%</span>\r\n\t\t\t</button>\r\n\t\t\t<button type=\"button\" class=\"wp-item\" ng-repeat=\"entry in workshopItems track by entry.id\" ng-class=\"{selected: isSelected(entry)}\"\r\n\t\t\t\taria-current=\"{{ isSelected(entry) }}\" ng-disabled=\"publishing\" ng-click=\"selectEntry(entry)\">\r\n\t\t\t\t<span class=\"wp-item-text\">\r\n\t\t\t\t\t<span class=\"wp-item-title\">{{ entry.title }}</span>\r\n\t\t\t\t\t<span class=\"wp-item-meta\">\r\n\t\t\t\t\t\t{{ entry.id }}<span ng-if=\"entry.map\"> &middot; {{ entry.map.name }}</span><span ng-if=\"entry.lastupload\"> &middot; {{ 'WS_LastUpload' | translate }} {{ formatDay(entry.lastupload) }}</span><span ng-if=\"!entry.lastupload && entry.timeupdated\"> &middot; {{ 'WS_Updated' | translate }} {{ formatDay(entry.timeupdated) }}</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t\t<span class=\"wp-item-warning\" ng-if=\"!entry.map\"><wars-icon name=\"warning\"></wars-icon>{{ 'WS_NotLinked' | translate }}</span>\r\n\t\t\t\t\t<span class=\"wp-item-uploading\" ng-if=\"isUploading(entry)\"><wars-icon name=\"upload\"></wars-icon>{{ 'WS_Uploading' | translate }} <span class=\"ws-mono\">{{ progress }}%</span></span>\r\n\t\t\t\t</span>\r\n\t\t\t</button>\r\n\t\t\t<p class=\"wp-items-status\" ng-if=\"myItemsLoading\"><wars-icon name=\"spinner\" class=\"ws-spin\"></wars-icon>{{ 'WS_LoadingMyItems' | translate }}</p>\r\n\t\t\t<p class=\"wp-items-status ws-error\" ng-if=\"myItemsError\">{{ 'WS_MyItemsFailed' | translate }} {{ myItemsError }}</p>\r\n\t\t</div>\r\n\t</aside>\r\n\r\n\t<section class=\"wp-main\">\r\n\t\t<header class=\"wp-heading\">\r\n\t\t\t<div>\r\n\t\t\t\t<h2 class=\"pg-title\">{{ mode === 'new' ? ('WS_HeadingNew' | translate) : entry.title }}</h2>\r\n\t\t\t</div>\r\n\t\t\t<a href class=\"wp-item-link\" ng-if=\"mode === 'item'\" ng-click=\"openItem(entry.id)\">\r\n\t\t\t\t{{ 'WS_WorkshopItem' | translate }} <span class=\"ws-mono\">{{ entry.id }}</span><wars-icon name=\"external\"></wars-icon>\r\n\t\t\t</a>\r\n\t\t</header>\r\n\r\n\t\t<p class=\"pg-empty\" ng-if=\"!loaded\">{{ 'WS_Loading' | translate }}</p>\r\n\r\n\t\t<!-- Steam not running, offline or the component missing -->\r\n\t\t<div class=\"ws-alert ws-alert-error\" role=\"alert\" ng-if=\"loaded && !available\">\r\n\t\t\t<wars-icon name=\"error\"></wars-icon>\r\n\t\t\t<p><span class=\"ws-alert-title\">{{ 'WS_UnavailableTitle' | translate }}</span> {{ error || ('WS_UnavailableText' | translate) }}</p>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"wp-body\" ng-if=\"loaded && available\">\r\n\t\t\t<div class=\"wp-fields\">\r\n\t\t\t\t<!-- Published from another PC: the item is downloaded once to find its map on this PC -->\r\n\t\t\t\t<div class=\"ws-alert ws-alert-warn\" role=\"note\" ng-if=\"mode === 'item' && !entry.map\">\r\n\t\t\t\t\t<wars-icon name=\"warning\"></wars-icon>\r\n\t\t\t\t\t<div>\r\n\t\t\t\t\t\t<p>{{ 'WS_LinkNote' | translate }}</p>\r\n\t\t\t\t\t\t<div class=\"wp-link-row\">\r\n\t\t\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small lb-btn-outline\" ng-disabled=\"linking\" ng-click=\"linkEntry()\">\r\n\t\t\t\t\t\t\t\t{{ (linking ? 'WS_LinkingButton' : 'WS_LinkButton') | translate }}\r\n\t\t\t\t\t\t\t</button>\r\n\t\t\t\t\t\t\t<span class=\"wp-link-progress\" ng-if=\"linking\">\r\n\t\t\t\t\t\t\t\t<wars-icon name=\"spinner\" class=\"ws-spin\"></wars-icon>{{ 'WS_Linking' | translate }}<span class=\"ws-mono\" ng-if=\"reviewProgress > 0\"> {{ reviewProgress }}%</span>\r\n\t\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t<p class=\"ws-error\" ng-if=\"linkError\">{{ 'WS_LinkFailed' | translate }} {{ linkError }}</p>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<label class=\"wp-field\">\r\n\t\t\t\t\t<span class=\"wp-label\">{{ 'WS_MapFile' | translate }}</span>\r\n\t\t\t\t\t<span class=\"wp-select\" ng-if=\"mode === 'new'\">\r\n\t\t\t\t\t\t<select ng-model=\"selected.map\" ng-change=\"selectMap()\" ng-disabled=\"publishing || !newMaps.length\"\r\n\t\t\t\t\t\t\tng-options=\"map as map.name for map in newMaps track by map.name\">\r\n\t\t\t\t\t\t\t<option value=\"\">{{ (newMaps.length ? 'WS_SelectMap' : 'WS_NoNewMaps') | translate }}</option>\r\n\t\t\t\t\t\t</select>\r\n\t\t\t\t\t\t<wars-icon name=\"chevron-down\"></wars-icon>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t\t<span class=\"wp-static\" ng-if=\"mode === 'item'\" ng-class=\"selected.map ? 'ws-mono' : 'lb-muted'\">{{ selected.map ? selected.map.name : ('WS_NotLinkedShort' | translate) }}</span>\r\n\t\t\t\t\t<span class=\"wp-hint\" ng-if=\"mode === 'new'\">{{ 'WS_MapFileHint' | translate }}</span>\r\n\t\t\t\t\t<span class=\"wp-hint\" ng-if=\"mode === 'item' && selected.map\">{{ 'WS_MapFileLinked' | translate }}</span>\r\n\t\t\t\t</label>\r\n\r\n\t\t\t\t<fieldset class=\"wp-fieldset\" ng-disabled=\"!selected.map || publishing\">\r\n\t\t\t\t\t<label class=\"wp-field\">\r\n\t\t\t\t\t\t<span class=\"wp-label\">{{ 'WS_Title' | translate }} <span class=\"wp-count\">{{ (form.title || '').length }} / 128</span></span>\r\n\t\t\t\t\t\t<input type=\"text\" class=\"wp-input\" ng-model=\"form.title\" maxlength=\"128\" placeholder=\"{{ 'WS_TitlePlaceholder' | translate }}\" />\r\n\t\t\t\t\t</label>\r\n\r\n\t\t\t\t\t<label class=\"wp-field\">\r\n\t\t\t\t\t\t<span class=\"wp-label\">{{ 'WS_Description' | translate }} <span class=\"wp-count\">{{ (form.description || '').length }} / 8000</span></span>\r\n\t\t\t\t\t\t<textarea class=\"wp-input wp-textarea\" ng-model=\"form.description\" maxlength=\"8000\" placeholder=\"{{ 'WS_DescriptionPlaceholder' | translate }}\"></textarea>\r\n\t\t\t\t\t</label>\r\n\r\n\t\t\t\t\t<div class=\"wp-field\">\r\n\t\t\t\t\t\t<span class=\"wp-label\">{{ 'WS_Visibility' | translate }}</span>\r\n\t\t\t\t\t\t<span class=\"wp-visibility\">\r\n\t\t\t\t\t\t\t<span class=\"lb-segmented wp-segmented\">\r\n\t\t\t\t\t\t\t\t<button type=\"button\" ng-repeat=\"v in visibilities\" ng-class=\"{active: form.visibility === v.value}\" aria-pressed=\"{{ form.visibility === v.value }}\"\r\n\t\t\t\t\t\t\t\t\tng-click=\"form.visibility = v.value\">{{ v.label | translate }}</button>\r\n\t\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t\t<span class=\"wp-hint\" ng-if=\"selected.map\">{{ visibilityLabel(form.visibility) + '_Hint' | translate }}</span>\r\n\t\t\t\t\t\t</span>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t</fieldset>\r\n\t\t\t</div>\r\n\r\n\t\t\t<!-- The preview image is chosen with a native file dialog and loaded by Python -->\r\n\t\t\t<div class=\"wp-preview-column\" ng-class=\"{disabled: !selected.map}\">\r\n\t\t\t\t<span class=\"wp-label\">{{ 'WS_Preview' | translate }}</span>\r\n\t\t\t\t<div class=\"wp-preview\" ng-if=\"previewImage\">\r\n\t\t\t\t\t<img ng-src=\"{{ previewImage }}\" alt=\"{{ 'WS_Preview' | translate }}\" />\r\n\t\t\t\t\t<span class=\"wp-preview-tag\">{{ fileName(form.preview) }}</span>\r\n\t\t\t\t</div>\r\n\t\t\t\t<button type=\"button\" class=\"wp-preview wp-preview-none ms-hatch\" ng-if=\"!previewImage\" ng-disabled=\"!selected.map || publishing || choosingPreview\" ng-click=\"choosePreview()\">\r\n\t\t\t\t\t<wars-icon name=\"upload\"></wars-icon>\r\n\t\t\t\t\t<span class=\"wp-preview-none-title\">{{ 'WS_PreviewChoose' | translate }}</span>\r\n\t\t\t\t\t<span>{{ 'WS_PreviewFormat' | translate }}</span>\r\n\t\t\t\t</button>\r\n\t\t\t\t<div class=\"wp-preview-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-disabled=\"!selected.map || publishing || choosingPreview\" ng-click=\"choosePreview()\">\r\n\t\t\t\t\t\t{{ (form.preview ? 'WS_PreviewReplace' : 'WS_PreviewChooseButton') | translate }}\r\n\t\t\t\t\t</button>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-text-btn\" ng-if=\"form.preview\" ng-disabled=\"publishing\" ng-click=\"clearPreview()\">{{ 'WS_PreviewClear' | translate }}</button>\r\n\t\t\t\t\t<span class=\"wp-hint\">{{ (form.preview ? '' : (mode === 'item' ? 'WS_PreviewKeep' : 'WS_PreviewOptional')) | translate }}</span>\r\n\t\t\t\t</div>\r\n\t\t\t\t<p class=\"ws-error\" role=\"alert\" ng-if=\"previewError\">{{ previewError }}</p>\r\n\r\n\t\t\t\t<!-- The minimap: the overview material of the map's res file, uploaded with the map and shown in the lobby -->\r\n\t\t\t\t<div class=\"wp-minimap\">\r\n\t\t\t\t\t<span class=\"wp-label\">{{ 'WS_Minimap' | translate }}</span>\r\n\t\t\t\t\t<div class=\"wp-minimap-row\">\r\n\t\t\t\t\t\t<figure class=\"wp-minimap-image\" ng-class=\"{'ms-hatch': minimapState() !== 'ok'}\">\r\n\t\t\t\t\t\t\t<div ng-if=\"minimapState() === 'ok'\">\r\n\t\t\t\t\t\t\t\t<img ng-src=\"{{ minimap.src }}\" alt=\"{{ 'WS_Minimap' | translate }}\" />\r\n\t\t\t\t\t\t\t\t<!-- Start positions, as on the lobby minimap -->\r\n\t\t\t\t\t\t\t\t<span class=\"wp-minimap-spawn\" ng-repeat=\"position in minimap.positions track by $index\"\r\n\t\t\t\t\t\t\t\t\tng-style=\"{left: (100 * position[0]) + '%', top: (100 * position[1]) + '%'}\">{{ $index + 1 }}</span>\r\n\t\t\t\t\t\t\t\t<i class=\"lb-corner lb-corner-tl\"></i>\r\n\t\t\t\t\t\t\t\t<i class=\"lb-corner lb-corner-tr\"></i>\r\n\t\t\t\t\t\t\t\t<i class=\"lb-corner lb-corner-bl\"></i>\r\n\t\t\t\t\t\t\t\t<i class=\"lb-corner lb-corner-br\"></i>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\t<span class=\"wp-minimap-none\" ng-if=\"minimapState() !== 'ok'\">\r\n\t\t\t\t\t\t\t\t<wars-icon name=\"{{ minimapState() === 'loading' ? 'spinner' : 'map' }}\" ng-class=\"{'ws-spin': minimapState() === 'loading'}\"></wars-icon>\r\n\t\t\t\t\t\t\t\t{{ 'WS_MinimapPlaceholder_' + minimapState() | translate }}\r\n\t\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t</figure>\r\n\t\t\t\t\t\t<div class=\"wp-minimap-info\" ng-if=\"minimapState() !== 'loading'\">\r\n\t\t\t\t\t\t\t<p class=\"wp-minimap-status\" ng-class=\"{ok: 'ws-ok', none: 'ws-warn', missing: 'ws-error', nomap: 'lb-muted'}[minimapState()]\">\r\n\t\t\t\t\t\t\t\t<wars-icon name=\"{{ {ok: 'check', none: 'warning', missing: 'close', nomap: 'info'}[minimapState()] }}\"></wars-icon>\r\n\t\t\t\t\t\t\t\t<span>{{ ('WS_Minimap_' + minimapState() + (minimapState() === 'nomap' && mode === 'item' ? 'Item' : '')) | translate:{res: minimap.res} }}</span>\r\n\t\t\t\t\t\t\t</p>\r\n\t\t\t\t\t\t\t<dl class=\"wp-minimap-facts\" ng-if=\"minimap.state === 'ok' || minimap.state === 'missing'\">\r\n\t\t\t\t\t\t\t\t<div><dt>{{ 'WS_MinimapFrom' | translate }}</dt><dd class=\"ws-mono\">{{ minimap.res }}</dd></div>\r\n\t\t\t\t\t\t\t\t<div><dt>{{ 'WS_MinimapImage' | translate }}</dt><dd class=\"ws-mono\" ng-class=\"{'ws-error': minimap.state === 'missing'}\">{{ minimap.image }}<span ng-if=\"minimap.state === 'missing'\"> &middot; {{ 'WS_MinimapNotFound' | translate }}</span></dd></div>\r\n\t\t\t\t\t\t\t\t<div ng-if=\"minimap.state === 'ok' && minimap.positions.length\"><dt>{{ 'WS_MinimapPositions' | translate }}</dt><dd>{{ minimap.positions.length }}</dd></div>\r\n\t\t\t\t\t\t\t</dl>\r\n\t\t\t\t\t\t\t<!-- Loads the map to capture the minimap from above, then comes back here to approve it -->\r\n\t\t\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small wp-minimap-generate\" ng-if=\"minimapState() !== 'nomap'\"\r\n\t\t\t\t\t\t\t\tng-disabled=\"!canGenerateMinimap()\" ng-click=\"confirmGenerateMinimap()\">\r\n\t\t\t\t\t\t\t\t<wars-icon name=\"map\"></wars-icon>{{ (minimapState() === 'ok' ? 'WS_RegenerateMinimap' : 'WS_GenerateMinimap') | translate }}\r\n\t\t\t\t\t\t\t</button>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\r\n\t\t<footer class=\"wp-footer\">\r\n\t\t\t<!-- The upload continues when the dialog is closed, this shows it again -->\r\n\t\t\t<button type=\"button\" class=\"wp-upload\" ng-if=\"publishing\" ng-click=\"showUpload()\">\r\n\t\t\t\t<span class=\"wp-upload-text\">\r\n\t\t\t\t\t<wars-icon name=\"spinner\" class=\"ws-spin\"></wars-icon>\r\n\t\t\t\t\t<span class=\"wp-upload-label\"><span class=\"wp-upload-title\">{{ upload.title }}</span> &middot; {{ statusLabel() | translate }}</span>\r\n\t\t\t\t\t<span class=\"ws-mono\">{{ progress }}%</span>\r\n\t\t\t\t</span>\r\n\t\t\t\t<span class=\"ws-progress\"><div ng-style=\"{width: progress + '%'}\"></div></span>\r\n\t\t\t\t<span class=\"wp-upload-show\">{{ 'WS_ShowProgress' | translate }}</span>\r\n\t\t\t</button>\r\n\t\t\t<span class=\"wp-summary\" ng-if=\"!publishing\" ng-class=\"'ws-' + summary().kind\">\r\n\t\t\t\t<wars-icon name=\"{{ {ok: 'check', warn: 'warning', error: 'error', info: 'info'}[summary().kind] }}\"></wars-icon>\r\n\t\t\t\t{{ summary().text | translate:summary().values }}\r\n\t\t\t</span>\r\n\t\t\t<a href=\"#!/Workshop\" class=\"lb-btn\">{{ 'Dialog_Cancel' | translate }}</a>\r\n\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch wp-review-btn\" ng-if=\"!publishing\" ng-disabled=\"!canPublish()\" ng-click=\"openDialog()\">\r\n\t\t\t\t{{ (mode === 'new' ? 'WS_ReviewPublish' : 'WS_ReviewUpdate') | translate }}<wars-icon name=\"arrow-right\"></wars-icon>\r\n\t\t\t</button>\r\n\t\t</footer>\r\n\t</section>\r\n\r\n\t<!-- Generating the minimap: confirm loading the map, then approve or discard the result -->\r\n\t<div class=\"ws-dialog-backdrop\" ng-if=\"minimapDialog\" ng-switch=\"minimapDialog\">\r\n\t\t<div class=\"ws-dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"wp-minimap-title\" ng-class=\"{'ws-dialog-wide': minimapDialog === 'review'}\">\r\n\t\t\t<h2 class=\"ws-dialog-title\" id=\"wp-minimap-title\">{{ ('WS_MinimapTitle_' + minimapDialog) | translate:{map: (generated ? generated.mapname : selected.map.name)} }}</h2>\r\n\r\n\t\t\t<div ng-switch-when=\"confirm\">\r\n\t\t\t\t<p class=\"ws-dialog-note\">{{ 'WS_MinimapConfirmText' | translate }}</p>\r\n\t\t\t\t<div class=\"wp-field wp-minimap-margin\">\r\n\t\t\t\t\t<span class=\"wp-label\">{{ 'WS_MinimapMargin' | translate }}</span>\r\n\t\t\t\t\t<span class=\"st-slider\">\r\n\t\t\t\t\t\t<input type=\"range\" min=\"0\" max=\"50\" step=\"1\" settings-range=\"minimapMargin\" settings-change=\"setMinimapMargin($value)\" />\r\n\t\t\t\t\t\t<span class=\"st-slider-value\">{{ minimapMargin }}%</span>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t\t<span class=\"wp-hint\">{{ 'WS_MinimapMarginHint' | translate }}</span>\r\n\t\t\t\t</div>\r\n\t\t\t\t<p class=\"ws-dialog-message ws-error\" role=\"alert\" ng-if=\"minimapError\"><wars-icon name=\"close\"></wars-icon>{{ minimapError }}</p>\r\n\t\t\t\t<div class=\"ws-dialog-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-click=\"closeMinimapDialog()\">{{ 'Dialog_Cancel' | translate }}</button>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch ws-dialog-launch\" ng-disabled=\"!canGenerateMinimap()\" ng-click=\"generateMinimap()\">{{ 'WS_GenerateMinimapButton' | translate }}</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\r\n\t\t\t<div ng-switch-when=\"review\">\r\n\t\t\t\t<div class=\"wp-minimap-compare\">\r\n\t\t\t\t\t<div class=\"wp-minimap-compare-item\">\r\n\t\t\t\t\t\t<span class=\"wp-label\">{{ 'WS_MinimapCurrent' | translate }}</span>\r\n\t\t\t\t\t\t<figure class=\"wp-minimap-image\" ng-class=\"{'ms-hatch': minimapState() !== 'ok'}\">\r\n\t\t\t\t\t\t\t<div ng-if=\"minimapState() === 'ok'\">\r\n\t\t\t\t\t\t\t\t<img ng-src=\"{{ minimap.src }}\" alt=\"{{ 'WS_MinimapCurrent' | translate }}\" />\r\n\t\t\t\t\t\t\t\t<span class=\"wp-minimap-spawn\" ng-repeat=\"position in minimap.positions track by $index\"\r\n\t\t\t\t\t\t\t\t\tng-style=\"{left: (100 * position[0]) + '%', top: (100 * position[1]) + '%'}\">{{ $index + 1 }}</span>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\t<span class=\"wp-minimap-none\" ng-if=\"minimapState() !== 'ok'\"><wars-icon name=\"map\"></wars-icon>{{ 'WS_MinimapPlaceholder_none' | translate }}</span>\r\n\t\t\t\t\t\t</figure>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t<div class=\"wp-minimap-compare-item\">\r\n\t\t\t\t\t\t<span class=\"wp-label\">{{ 'WS_MinimapGenerated' | translate }}</span>\r\n\t\t\t\t\t\t<figure class=\"wp-minimap-image\">\r\n\t\t\t\t\t\t\t<div>\r\n\t\t\t\t\t\t\t\t<img ng-src=\"{{ generated.src }}\" alt=\"{{ 'WS_MinimapGenerated' | translate }}\" />\r\n\t\t\t\t\t\t\t\t<span class=\"wp-minimap-spawn\" ng-repeat=\"position in generated.positions track by $index\"\r\n\t\t\t\t\t\t\t\t\tng-style=\"{left: (100 * position[0]) + '%', top: (100 * position[1]) + '%'}\">{{ $index + 1 }}</span>\r\n\t\t\t\t\t\t\t\t<i class=\"lb-corner lb-corner-tl\"></i>\r\n\t\t\t\t\t\t\t\t<i class=\"lb-corner lb-corner-tr\"></i>\r\n\t\t\t\t\t\t\t\t<i class=\"lb-corner lb-corner-bl\"></i>\r\n\t\t\t\t\t\t\t\t<i class=\"lb-corner lb-corner-br\"></i>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t</figure>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t</div>\r\n\t\t\t\t<p class=\"ws-dialog-note\">{{ 'WS_MinimapReviewText' | translate:{map: generated.mapname} }}</p>\r\n\t\t\t\t<p class=\"ws-dialog-message ws-error\" role=\"alert\" ng-if=\"minimapError\"><wars-icon name=\"close\"></wars-icon>{{ minimapError }}</p>\r\n\t\t\t\t<div class=\"ws-dialog-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-disabled=\"savingMinimap\" ng-click=\"discardMinimap()\">{{ 'WS_DiscardMinimap' | translate }}</button>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-disabled=\"savingMinimap || !canGenerateMinimap()\" ng-click=\"confirmGenerateMinimap()\">{{ 'WS_RegenerateMinimap' | translate }}</button>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch ws-dialog-launch\" ng-disabled=\"savingMinimap\" ng-click=\"approveMinimap()\">{{ 'WS_ApproveMinimap' | translate }}</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\r\n\t\t\t<div ng-switch-when=\"failed\">\r\n\t\t\t\t<p class=\"ws-dialog-message ws-error\" role=\"alert\"><wars-icon name=\"close\"></wars-icon>{{ 'WS_MinimapFailed' | translate }} {{ minimapError }}</p>\r\n\t\t\t\t<div class=\"ws-dialog-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-click=\"discardMinimap()\">{{ 'WS_Close' | translate }}</button>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch ws-dialog-launch\" ng-disabled=\"!canGenerateMinimap()\" ng-click=\"confirmGenerateMinimap()\">{{ 'WS_TryAgain' | translate }}</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\t</div>\r\n\r\n\t<!-- Confirming a new map, reviewing an update, the upload and its result -->\r\n\t<div class=\"ws-dialog-backdrop\" ng-if=\"dialogOpen && dialogPhase()\" ng-switch=\"dialogPhase()\">\r\n\t\t<div class=\"ws-dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"ws-dialog-title\" ng-class=\"{'ws-dialog-wide': dialogPhase() === 'review'}\">\r\n\t\t\t<h2 class=\"ws-dialog-title\" id=\"ws-dialog-title\">\r\n\t\t\t\t<span ng-switch-when=\"confirmnew\">{{ 'WS_ConfirmNewTitle' | translate:{title: form.title} }}</span>\r\n\t\t\t\t<span ng-switch-when=\"reviewing\">{{ 'WS_ReviewingTitle' | translate }}</span>\r\n\t\t\t\t<span ng-switch-when=\"reviewerror\">{{ 'WS_ReviewFailedTitle' | translate }}</span>\r\n\t\t\t\t<span ng-switch-when=\"review\">{{ 'WS_ReviewTitle' | translate:{title: entry.title} }}</span>\r\n\t\t\t\t<span ng-switch-when=\"uploading\">{{ 'WS_UploadingTitle' | translate:{title: upload.title} }}</span>\r\n\t\t\t\t<span ng-switch-when=\"done\">{{ (result.needslegalagreement ? 'WS_DoneHiddenTitle' : 'WS_DoneTitle') | translate:{title: upload.title} }}</span>\r\n\t\t\t\t<span ng-switch-when=\"failed\">{{ 'WS_FailedTitle' | translate:{title: upload.title} }}</span>\r\n\t\t\t</h2>\r\n\r\n\t\t\t<!-- New map: what will be published -->\r\n\t\t\t<div ng-switch-when=\"confirmnew\">\r\n\t\t\t\t<dl class=\"ws-facts\">\r\n\t\t\t\t\t<div><dt>{{ 'WS_MapFile' | translate }}</dt><dd class=\"ws-mono\">{{ selected.map.name }}</dd></div>\r\n\t\t\t\t\t<div><dt>{{ 'WS_Title' | translate }}</dt><dd>{{ form.title }}</dd></div>\r\n\t\t\t\t\t<div><dt>{{ 'WS_Visibility' | translate }}</dt><dd>{{ visibilityLabel(form.visibility) | translate }}</dd></div>\r\n\t\t\t\t\t<div><dt>{{ 'WS_Preview' | translate }}</dt><dd>{{ form.preview ? fileName(form.preview) : ('WS_NoPreview' | translate) }}</dd></div>\r\n\t\t\t\t\t<div><dt>{{ 'WS_Minimap' | translate }}</dt><dd>{{ minimapState() === 'ok' ? ((minimap.positions.length ? 'WS_MinimapIncludedPositions' : 'WS_MinimapIncluded') | translate:{count: minimap.positions.length}) : ('WS_MinimapNone' | translate) }}</dd></div>\r\n\t\t\t\t</dl>\r\n\t\t\t\t<p class=\"ws-dialog-note\">{{ 'WS_CheckedNote' | translate }} {{ 'WS_TermsNote' | translate }}</p>\r\n\t\t\t\t<div class=\"ws-dialog-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-click=\"closeDialog()\">{{ 'Button_Back' | translate }}</button>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch ws-dialog-launch\" ng-click=\"confirmPublish()\">{{ 'WS_Publish' | translate }}</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\r\n\t\t\t<!-- Downloading the current Workshop version to compare with -->\r\n\t\t\t<div ng-switch-when=\"reviewing\">\r\n\t\t\t\t<div class=\"ws-progress-label\"><span>{{ 'WS_Reviewing' | translate }}</span><span class=\"ws-mono\">{{ reviewProgress || 0 }}%</span></div>\r\n\t\t\t\t<div class=\"ws-progress\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"{{ reviewProgress || 0 }}\"><div ng-style=\"{width: (reviewProgress || 0) + '%'}\"></div></div>\r\n\t\t\t\t<div class=\"ws-dialog-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-click=\"closeDialog()\">{{ 'Dialog_Cancel' | translate }}</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\r\n\t\t\t<div ng-switch-when=\"reviewerror\">\r\n\t\t\t\t<p class=\"ws-dialog-message ws-error\" role=\"alert\"><wars-icon name=\"close\"></wars-icon>{{ 'WS_ReviewFailed' | translate }} {{ reviewError }}</p>\r\n\t\t\t\t<div class=\"ws-dialog-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-click=\"closeDialog()\">{{ 'WS_Close' | translate }}</button>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch ws-dialog-launch\" ng-click=\"startReview()\">{{ 'WS_TryAgain' | translate }}</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\r\n\t\t\t<!-- Update: what changes, compared with the current version -->\r\n\t\t\t<div ng-switch-when=\"review\">\r\n\t\t\t\t<p class=\"ws-dialog-message\" ng-class=\"review.haschanges ? 'ws-ok' : 'lb-muted'\">\r\n\t\t\t\t\t<wars-icon name=\"{{ review.haschanges ? 'check' : 'info' }}\"></wars-icon>\r\n\t\t\t\t\t<span ng-if=\"!review.haschanges\">{{ 'WS_ReviewNoChanges' | translate }}</span>\r\n\t\t\t\t\t<span ng-if=\"review.haschanges && review.filessource !== 'none'\">{{ review.numchangedfiles }} {{ 'WS_ReviewFilesChange' | translate }}, {{ review.numsamefiles }} {{ 'WS_ReviewFilesSame' | translate }}.</span>\r\n\t\t\t\t\t<span ng-if=\"review.haschanges && review.filessource === 'none'\">{{ review.files.length }} {{ 'WS_ReviewFilesUpload' | translate }}</span>\r\n\t\t\t\t</p>\r\n\r\n\t\t\t\t<h3 class=\"ws-dialog-section\">{{ 'WS_ReviewDetails' | translate }}</h3>\r\n\t\t\t\t<table class=\"ws-table ws-table-details\">\r\n\t\t\t\t\t<thead>\r\n\t\t\t\t\t\t<tr><th></th><th>{{ 'WS_ReviewCurrent' | translate }}</th><th>{{ 'WS_ReviewAfterUpdate' | translate }}</th><th></th></tr>\r\n\t\t\t\t\t</thead>\r\n\t\t\t\t\t<tbody>\r\n\t\t\t\t\t\t<tr ng-repeat=\"field in review.fields\" ng-class=\"{changed: field.changed}\">\r\n\t\t\t\t\t\t\t<td class=\"ws-table-label\">{{ fieldLabels[field.key] | translate }}</td>\r\n\t\t\t\t\t\t\t<td ng-if=\"field.key === 'visibility'\">{{ visibilityLabel(field.current) | translate }}</td>\r\n\t\t\t\t\t\t\t<td ng-if=\"field.key === 'visibility'\" class=\"ws-table-new\">{{ visibilityLabel(field.new) | translate }}</td>\r\n\t\t\t\t\t\t\t<td ng-if=\"field.key !== 'visibility'\" title=\"{{ field.current }}\">{{ field.current || '-' }}</td>\r\n\t\t\t\t\t\t\t<td ng-if=\"field.key !== 'visibility'\" class=\"ws-table-new\" title=\"{{ field.new }}\">{{ field.new || '-' }}</td>\r\n\t\t\t\t\t\t\t<td class=\"ws-table-status\">{{ (field.changed ? 'WS_ReviewChanges' : 'WS_ReviewSame') | translate }}</td>\r\n\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t<tr ng-class=\"{changed: review.preview.status === 'changed'}\">\r\n\t\t\t\t\t\t\t<td class=\"ws-table-label\">{{ 'WS_Preview' | translate }}</td>\r\n\t\t\t\t\t\t\t<td>{{ 'WS_ReviewCurrentImage' | translate }}</td>\r\n\t\t\t\t\t\t\t<td class=\"ws-table-new\">{{ review.preview.status === 'keep' ? ('WS_ReviewKeepImage' | translate) : fileName(review.preview.file) }}</td>\r\n\t\t\t\t\t\t\t<td class=\"ws-table-status\">{{ (review.preview.status === 'changed' ? 'WS_ReviewChanges' : 'WS_ReviewSame') | translate }}</td>\r\n\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t</tbody>\r\n\t\t\t\t</table>\r\n\t\t\t\t<p class=\"ws-dialog-hint\" ng-if=\"review.detailssource === 'lastupload'\">{{ 'WS_ReviewDetailsFromLastUpload' | translate }}</p>\r\n\r\n\t\t\t\t<h3 class=\"ws-dialog-section\">{{ 'WS_ReviewFiles' | translate }}</h3>\r\n\t\t\t\t<p class=\"ws-dialog-hint\" ng-class=\"{'ws-warn': review.filessource !== 'workshop'}\">\r\n\t\t\t\t\t<span ng-if=\"review.filessource === 'workshop'\">{{ 'WS_ReviewFilesWorkshop' | translate }}</span>\r\n\t\t\t\t\t<span ng-if=\"review.filessource === 'lastupload'\">{{ 'WS_ReviewFilesLastUpload' | translate }} {{ formatDate(review.lastupload) }}.</span>\r\n\t\t\t\t\t<span ng-if=\"review.filessource === 'none'\">{{ 'WS_ReviewFilesUnknown' | translate }}</span>\r\n\t\t\t\t</p>\r\n\t\t\t\t<div class=\"ws-files\">\r\n\t\t\t\t\t<table class=\"ws-table ws-table-files\">\r\n\t\t\t\t\t\t<tbody>\r\n\t\t\t\t\t\t\t<tr ng-repeat=\"file in review.files\" ng-class=\"'ws-file-' + (review.filessource === 'none' ? 'upload' : file.status)\">\r\n\t\t\t\t\t\t\t\t<td class=\"ws-mono ws-table-path\">{{ file.path }}</td>\r\n\t\t\t\t\t\t\t\t<td class=\"ws-mono ws-table-size\">{{ formatSize(file.size) }}</td>\r\n\t\t\t\t\t\t\t\t<td class=\"ws-table-status\">{{ (review.filessource === 'none' ? 'WS_ReviewFile_upload' : 'WS_ReviewFile_' + file.status) | translate }}</td>\r\n\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t</tbody>\r\n\t\t\t\t\t</table>\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<label class=\"wp-field ws-changenote\">\r\n\t\t\t\t\t<span class=\"wp-label\">{{ 'WS_ChangeNote' | translate }} <span class=\"wp-label-note\">&middot; {{ 'WS_ChangeNoteHint' | translate }}</span></span>\r\n\t\t\t\t\t<input type=\"text\" class=\"wp-input\" ng-model=\"update.changenote\" placeholder=\"{{ 'WS_ChangeNotePlaceholder' | translate }}\" />\r\n\t\t\t\t</label>\r\n\t\t\t\t<p class=\"ws-dialog-note\">{{ 'WS_TermsNote' | translate }}</p>\r\n\t\t\t\t<div class=\"ws-dialog-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-click=\"closeDialog()\">{{ 'Button_Back' | translate }}</button>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch ws-dialog-launch\" ng-disabled=\"!canPublish()\" ng-click=\"confirmUpdate()\">{{ 'WS_UploadUpdate' | translate }}</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\r\n\t\t\t<div ng-switch-when=\"uploading\">\r\n\t\t\t\t<div class=\"ws-progress-label\"><span>{{ statusLabel() | translate }}</span><span class=\"ws-mono\">{{ progress }}%</span></div>\r\n\t\t\t\t<div class=\"ws-progress\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"{{ progress }}\"><div ng-style=\"{width: progress + '%'}\"></div></div>\r\n\t\t\t\t<p class=\"ws-dialog-hint\">{{ 'WS_UploadBackground' | translate }}</p>\r\n\t\t\t\t<div class=\"ws-dialog-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-click=\"closeDialog()\">{{ 'WS_Close' | translate }}</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\r\n\t\t\t<div ng-switch-when=\"done\">\r\n\t\t\t\t<p class=\"ws-dialog-message ws-ok\"><wars-icon name=\"check\"></wars-icon>{{ (result.isnew ? 'WS_Success' : 'WS_SuccessUpdate') | translate }}</p>\r\n\t\t\t\t<!-- Steam needs the Workshop agreement before the item can be visible -->\r\n\t\t\t\t<div class=\"ws-alert ws-alert-warn\" role=\"note\" ng-if=\"result.needslegalagreement\">\r\n\t\t\t\t\t<wars-icon name=\"warning\"></wars-icon>\r\n\t\t\t\t\t<p>{{ 'WS_LegalAgreement' | translate }} <a href ng-click=\"openLegalAgreement()\">{{ 'WS_OpenLegalAgreement' | translate }}</a></p>\r\n\t\t\t\t</div>\r\n\t\t\t\t<div class=\"ws-dialog-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-if=\"result.publishedfileid\" ng-click=\"openItem(result.publishedfileid)\">{{ 'WS_ViewItem' | translate }}<wars-icon name=\"external\" class=\"ws-icon-after\"></wars-icon></button>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch ws-dialog-launch\" ng-click=\"closeDialog()\">{{ 'WS_Done' | translate }}</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\r\n\t\t\t<div ng-switch-when=\"failed\">\r\n\t\t\t\t<p class=\"ws-dialog-message ws-error\" role=\"alert\"><wars-icon name=\"close\"></wars-icon>{{ 'WS_Failed' | translate }} {{ result.message }}</p>\r\n\t\t\t\t<div class=\"ws-alert ws-alert-warn\" role=\"note\" ng-if=\"result.needslegalagreement\">\r\n\t\t\t\t\t<wars-icon name=\"warning\"></wars-icon>\r\n\t\t\t\t\t<p>{{ 'WS_LegalAgreement' | translate }} <a href ng-click=\"openLegalAgreement()\">{{ 'WS_OpenLegalAgreement' | translate }}</a></p>\r\n\t\t\t\t</div>\r\n\t\t\t\t<div class=\"ws-dialog-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-click=\"closeDialog()\">{{ 'WS_Close' | translate }}</button>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch ws-dialog-launch\" ng-disabled=\"!canPublish()\" ng-click=\"retry()\">{{ 'WS_TryAgain' | translate }}</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\t</div>\r\n</div>\r\n";
 
 /***/ }),
 /* 115 */
 /***/ (function(module, exports) {
 
-module.exports = "<section class=\"content-full content-menu\" id=\"content-missions\">\r\n    <main>\r\n\t\t<div id=\"mission_wrap_pictures\">\r\n\t\t\t<img  id=\"mission_pic_left\" class=\"mis_pic_left\" ng-src=\"{{ leftmissionpic }}\"  title=\"Left Pic\" alt=\"Left\">\r\n\t\t\t<img  id=\"mission_pic_right\" class=\"mis_pic_right\" ng-src=\"{{ rightmissionpic }}\"  title=\"Right Pic\" alt=\"Right\" >\r\n\t\t\t<img  id=\"mission_pic_middle\" class=\"mis_pic_mid\" ng-src=\"{{ middlemissionpic }}\"  title=\"Middle Pic\" alt=\"Middle\" >\r\n\t\t\t<img  id=\"mission_right_arrow\" class=\"mis_right_arrow\" title=\"right_arrow\" alt=\"right_arrow\"\r\n\t\t\tng-init=\"right_arrow = '../../mainmenu/arrow_big_right.png'\"\r\n\t\t\tng-mouseenter=\"right_arrow = '../../mainmenu/arrow_big_right_over.png'\" \r\n\t\t\tng-mouseleave=\"right_arrow = '../../mainmenu/arrow_big_right.png'\" \r\n\t\t\tng-src=\"{{right_arrow}}\"\r\n\t\t\tng-click=\"next_mission()\"\r\n\t\t\t>\r\n\t\t\t<img  id=\"mission_left_arrow\" class=\"mis_left_arrow\" title=\"left_arrow\" alt=\"left_arrow\" \r\n\t\t\tng-init=\"left_arrow = '../../mainmenu/arrow_big_left.png'\"\r\n\t\t\tng-mouseenter=\"left_arrow = '../../mainmenu/arrow_big_left_over.png'\" \r\n\t\t\tng-mouseleave=\"left_arrow = '../../mainmenu/arrow_big_left.png'\" \r\n\t\t\tng-src=\"{{left_arrow}}\"\r\n\t\t\tng-click=\"previous_mission()\"\r\n\t\t\t>\r\n\t\t</div>\r\n\t\t<div id=\"mission_wrap_name\" class=\"textStyle\">\r\n\t\t\t{{ mapname }}\r\n\t\t</div>\r\n\t\t<div id=\"mission_wrap_description\"  class=\"textStyleNav2\" ng-bind-html-unsafe=\"description\">\r\n\t\t\t<b>{{ 'Mission_Desc' | translate }} <span ng-bind-html=\"description\"></span></b>\r\n\t\t</div>\r\n\t\t\r\n\t\t<select class=\"select-style\" ng-model=\"selectedDifficulty\">\r\n\t\t\t<option value=\"easy\">{{ 'Mission_Easy' | translate }}</option>\r\n\t\t\t<option value=\"normal\">{{ 'Mission_Normal' | translate }}</option>\r\n\t\t\t<option value=\"hard\">{{ 'Mission_Hard' | translate }}</option>\r\n\t\t</select>\r\n\t\t<a href class=\"btn btn-highlight\" ng-click=\"launch_mission()\">{{ 'Mission_Launch' | translate }}</a>\r\n    </main>\r\n</section>";
+module.exports = "<div class=\"pg-page pg-browser\">\r\n\t<section class=\"br-main\">\r\n\t\t<header class=\"br-heading\">\r\n\t\t\t<div class=\"pg-heading\">\r\n\t\t\t\t<h1 class=\"pg-title\">{{ 'BR_Title' | translate }}</h1>\r\n\t\t\t\t<p class=\"pg-status\">\r\n\t\t\t\t\t{{ lobbies.length }} {{ 'OL_Lobbies' | translate }} &middot;\r\n\t\t\t\t\t<span class=\"br-updated\" ng-if=\"refreshing || !loaded\">{{ 'BR_Refreshing' | translate }}</span>\r\n\t\t\t\t\t<span class=\"br-updated\" ng-if=\"!refreshing && loaded && secondsSinceUpdate < 2\">{{ 'BR_UpdatedNow' | translate }}</span>\r\n\t\t\t\t\t<span class=\"br-updated\" ng-if=\"!refreshing && loaded && secondsSinceUpdate >= 2\">{{ 'BR_Updated' | translate }} {{ secondsSinceUpdate }}s {{ 'BR_Ago' | translate }}</span>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-icon-btn br-refresh\" ng-click=\"refresh()\" aria-label=\"{{ 'OG_RefreshList' | translate }}\"><wars-icon name=\"refresh\"></wars-icon></button>\r\n\t\t\t\t</p>\r\n\t\t\t</div>\r\n\t\t\t<a href=\"#!/Gamelobby\" class=\"lb-btn lb-btn-launch br-create\"><wars-icon name=\"plus\"></wars-icon>{{ 'BR_CreateLobby' | translate }}</a>\r\n\t\t</header>\r\n\r\n\t\t<p class=\"dev-warning br-dev-warning\" ng-if=\"beta === 'dev'\"><b>You are currently running the developers build and may not find games here. Opt-out of the beta to switch to the public build.</b></p>\r\n\r\n\t\t<div class=\"br-filters\">\r\n\t\t\t<label class=\"br-search\">\r\n\t\t\t\t<wars-icon name=\"search\"></wars-icon>\r\n\t\t\t\t<input type=\"text\" ng-model=\"filter.search\" placeholder=\"{{ 'BR_Search' | translate }}\" />\r\n\t\t\t</label>\r\n\t\t\t<span class=\"lb-segmented\">\r\n\t\t\t\t<button type=\"button\" ng-class=\"{active: !filter.mode}\" ng-click=\"setMode('')\">{{ 'BR_All' | translate }}</button>\r\n\t\t\t\t<button type=\"button\" ng-repeat=\"mode in modes track by mode.id\" ng-class=\"{active: filter.mode === mode.id}\" ng-click=\"setMode(mode.id)\">{{ mode.name }}</button>\r\n\t\t\t</span>\r\n\t\t\t<button type=\"button\" class=\"lb-switch\" role=\"switch\" aria-checked=\"{{ filter.hideFull }}\" ng-class=\"{on: filter.hideFull}\" ng-click=\"toggleHideFull()\">\r\n\t\t\t\t<span class=\"lb-switch-track\"><span class=\"lb-switch-knob\"></span></span>\r\n\t\t\t\t<span class=\"br-switch-label\">{{ 'BR_HideFull' | translate }}</span>\r\n\t\t\t</button>\r\n\t\t\t<label class=\"br-sort\">\r\n\t\t\t\t<span class=\"lb-label\">{{ 'BR_Sort' | translate }}</span>\r\n\t\t\t\t<span class=\"lb-select-wrap\">\r\n\t\t\t\t\t<select class=\"lb-select\" ng-model=\"filter.sort\" ng-options=\"sort.id as (sort.label | translate) for sort in sorts\"></select>\r\n\t\t\t\t\t<wars-icon name=\"chevron-down\"></wars-icon>\r\n\t\t\t\t</span>\r\n\t\t\t</label>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"br-table-header\">\r\n\t\t\t<span class=\"br-col-thumb\"></span>\r\n\t\t\t<button type=\"button\" class=\"br-col-name br-th\" ng-class=\"{active: filter.sort === 'name'}\" ng-click=\"setSort('name')\">{{ 'BR_Lobby' | translate }}</button>\r\n\t\t\t<span class=\"br-col-mode\">{{ 'GL_GameMode' | translate }}</span>\r\n\t\t\t<span class=\"br-col-map\">{{ 'GL_Map' | translate }}</span>\r\n\t\t\t<button type=\"button\" class=\"br-col-players br-th\" ng-class=\"{active: filter.sort === 'players'}\" ng-click=\"setSort('players')\">{{ 'OG_Players' | translate }}</button>\r\n\t\t\t<span class=\"br-col-status\">{{ 'BR_Status' | translate }}</span>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"br-rows\" role=\"listbox\" tabindex=\"0\" ng-keydown=\"onListKey($event)\" aria-label=\"{{ 'OL_Lobbies' | translate }}\">\r\n\t\t\t<button type=\"button\" class=\"br-row\" role=\"option\" tabindex=\"-1\" ng-repeat=\"lobby in visibleLobbies track by lobby.steamid\"\r\n\t\t\t\tng-class=\"{selected: lobby === selected, full: lobby.isFull}\" aria-selected=\"{{ lobby === selected }}\"\r\n\t\t\t\tng-click=\"select(lobby)\" ng-dblclick=\"joinlobby(lobby)\">\r\n\t\t\t\t<span class=\"br-col-thumb pg-thumb\"><img ng-if=\"lobby.overviewsrc\" ng-src=\"{{ lobby.overviewsrc }}.vtf\" /></span>\r\n\t\t\t\t<span class=\"br-col-name\">{{ lobby.name }}</span>\r\n\t\t\t\t<span class=\"br-col-mode\">{{ lobby.modeLabel }}</span>\r\n\t\t\t\t<span class=\"br-col-map\">{{ lobby.map }}</span>\r\n\t\t\t\t<span class=\"br-col-players pg-fill\">\r\n\t\t\t\t\t<span class=\"pg-fill-bar\"><span ng-style=\"{width: lobby.fill + '%'}\"></span></span>\r\n\t\t\t\t\t<span class=\"pg-fill-count\">{{ lobby.taken }} / {{ lobby.total }}</span>\r\n\t\t\t\t</span>\r\n\t\t\t\t<span class=\"br-col-status\" ng-class=\"lobby.isFull ? 'br-status-full' : 'br-status-open'\">{{ (lobby.isFull ? 'BR_Full' : 'BR_Open') | translate }}</span>\r\n\t\t\t</button>\r\n\r\n\t\t\t<p class=\"pg-empty\" ng-if=\"!loaded\">{{ 'OL_Loading' | translate }}</p>\r\n\t\t\t<div class=\"br-empty\" ng-if=\"loaded && !visibleLobbies.length\">\r\n\t\t\t\t<span class=\"br-empty-title\">{{ (lobbies.length ? 'BR_NoMatches' : 'BR_NoLobbies') | translate }}</span>\r\n\t\t\t\t<span class=\"br-empty-text\">{{ (lobbies.length ? 'BR_NoMatches_Desc' : 'BR_NoLobbies_Desc') | translate }}</span>\r\n\t\t\t\t<span class=\"br-empty-actions\">\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-if=\"lobbies.length\" ng-click=\"clearFilters()\">{{ 'BR_ClearFilters' | translate }}</button>\r\n\t\t\t\t\t<a href=\"#!/Gamelobby\" class=\"lb-btn lb-btn-launch\">{{ 'BR_CreateLobby' | translate }}</a>\r\n\t\t\t\t</span>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\t\t<a href class=\"pg-link pg-dev-link\" ng-if=\"beta === 'dev'\" ng-click=\"openserverbrowser()\">{{ 'MP_DedicatedServer' | translate }} (OLD)</a>\r\n\t</section>\r\n\r\n\t<aside class=\"br-details\" ng-if=\"selected\">\r\n\t\t<figure class=\"br-map\">\r\n\t\t\t<i class=\"lb-corner lb-corner-tl\"></i>\r\n\t\t\t<i class=\"lb-corner lb-corner-tr\"></i>\r\n\t\t\t<i class=\"lb-corner lb-corner-bl\"></i>\r\n\t\t\t<i class=\"lb-corner lb-corner-br\"></i>\r\n\t\t\t<div class=\"lb-map-image\">\r\n\t\t\t\t<img ng-if=\"selected.overviewsrc\" ng-src=\"{{ selected.overviewsrc }}.vtf\" />\r\n\t\t\t\t<span class=\"lb-map-noimage\" ng-if=\"!selected.overviewsrc\">{{ 'GL_NoOverview' | translate }}</span>\r\n\t\t\t</div>\r\n\t\t\t<figcaption class=\"lb-map-info\">\r\n\t\t\t\t<span class=\"lb-map-text\">\r\n\t\t\t\t\t<span class=\"lb-map-name\">{{ selected.map }}</span>\r\n\t\t\t\t\t<span class=\"br-map-mode\">{{ selected.modeLabel }}</span>\r\n\t\t\t\t</span>\r\n\t\t\t</figcaption>\r\n\t\t</figure>\r\n\r\n\t\t<h2 class=\"br-details-name\">{{ selected.name }}</h2>\r\n\r\n\t\t<ul class=\"lb-settings br-details-list\">\r\n\t\t\t<li ng-repeat=\"team in selected.teams track by team.team\">\r\n\t\t\t\t<span class=\"lb-label\">{{ team.team === 0 ? ('BR_PlayersLabel' | translate) : ('GL_Team' | translate) + ' ' + (team.team - 1) }}</span>\r\n\t\t\t\t<span class=\"br-dots\" aria-label=\"{{ team.taken }} / {{ team.total }}\">\r\n\t\t\t\t\t<span class=\"br-dot\" ng-repeat=\"taken in team.dots track by $index\" ng-class=\"{taken: taken}\"></span>\r\n\t\t\t\t</span>\r\n\t\t\t</li>\r\n\t\t\t<li>\r\n\t\t\t\t<span class=\"lb-label\">{{ 'GL_Map' | translate }}</span>\r\n\t\t\t\t<span class=\"lb-setting-value\" ng-class=\"{'hm-warning': !selected.mapinstalled}\">{{ (selected.mapinstalled ? 'BR_MapInstalled' : 'BR_MapMissing') | translate }}</span>\r\n\t\t\t</li>\r\n\t\t</ul>\r\n\r\n\t\t<div class=\"br-details-actions\">\r\n\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch\" ng-if=\"!selected.isFull\" ng-click=\"joinlobby(selected)\">\r\n\t\t\t\t{{ 'BR_JoinLobby' | translate }}<wars-icon name=\"arrow-right\"></wars-icon>\r\n\t\t\t</button>\r\n\t\t\t<div class=\"lb-actions-row lb-actions-main\" ng-if=\"selected.isFull\">\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch\" disabled>{{ 'BR_LobbyFull' | translate }}</button>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn\" ng-click=\"joinlobby(selected)\"><wars-icon name=\"eye\"></wars-icon>{{ 'GL_Spectate' | translate }}</button>\r\n\t\t\t</div>\r\n\t\t\t<p class=\"lb-hint\">\r\n\t\t\t\t<span ng-if=\"selected.isFull\">{{ 'BR_HintFull' | translate }}</span>\r\n\t\t\t\t<span ng-if=\"!selected.isFull && !selected.mapinstalled\">{{ 'BR_HintMapMissing' | translate }}</span>\r\n\t\t\t\t<span ng-if=\"!selected.isFull && selected.mapinstalled\">{{ selected.open }} {{ (selected.open === 1 ? 'BR_SlotOpen' : 'BR_SlotsOpen') | translate }}</span>\r\n\t\t\t</p>\r\n\t\t</div>\r\n\t</aside>\r\n</div>\r\n";
 
 /***/ }),
 /* 116 */
 /***/ (function(module, exports) {
 
-module.exports = "<section class=\"content-full\" id=\"content-news\">\r\n\t<main>\r\n\t\t<form ng-submit=\"submit()\">\r\n\t\t\t<label>Content Folder: <input type=\"text\" ng-model=\"item.folder\"></input></label><br />\r\n\t\t\t<label>Title: <input type=\"text\" ng-model=\"item.title\" name=\"title\" /></label><br />\r\n\t\t\t<label>Description: <input type=\"text\" ng-model=\"item.description\" name=\"description\" /></label><br />\r\n\t\t\t<label>Preview: <input type=\"text\" ng-model=\"item.preview\"></input></label><br />\r\n\t\t\t<input type=\"submit\" id=\"submit\" value=\"Submit\" /><br />\r\n\t\t</form>\r\n\t</main>\r\n</section>\r\n\r\n";
+module.exports = "<div class=\"lb-page\" ng-controller=\"GamelobbyPlayerListController\">\r\n\r\n\t<section class=\"lb-main\">\r\n\t\t<header class=\"lb-header\">\r\n\t\t\t<div class=\"lb-header-row\">\r\n\t\t\t\t<div class=\"lb-heading\">\r\n\t\t\t\t\t<div ng-if=\"islobbyowner\">\r\n\t\t\t\t\t\t<input class=\"lb-title lb-title-input\" type=\"text\" maxlength=\"50\" ng-model=\"lobbyname\" ng-change=\"updateLobbyName(lobbyname)\" />\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t<h1 class=\"lb-title\" ng-if=\"!islobbyowner\">{{ lobbyname }}</h1>\r\n\t\t\t\t\t<p class=\"lb-breadcrumb noselect\">\r\n\t\t\t\t\t\t<span class=\"lb-breadcrumb-section\">{{ (lobbytype.value === 'offline' ? 'GL_OfflineGame' : 'GL_CustomGame') | translate }}</span>\r\n\t\t\t\t\t\t<span class=\"lb-breadcrumb-separator\">&middot;</span>\r\n\t\t\t\t\t\t<span class=\"lb-status\" ng-class=\"'lb-status-' + state\">\r\n\t\t\t\t\t\t\t<span ng-if=\"state === 'lobbying' && lobbyingstate_msg !== null\">{{ lobbyingstate_msg | translate }}</span>\r\n\t\t\t\t\t\t\t<span ng-if=\"state === 'lobbying' && lobbyingstate_msg === null\">{{ 'GL_StatusWaiting' | translate }}</span>\r\n\t\t\t\t\t\t\t<span ng-if=\"state === 'creating'\">{{ 'GL_StatusCreating' | translate }}</span>\r\n\t\t\t\t\t\t\t<span ng-if=\"state === 'joining'\">{{ 'GL_StatusJoining' | translate }}</span>\r\n\t\t\t\t\t\t\t<span ng-if=\"state === 'searchingserver'\">{{ 'GL_StatusFindingServer' | translate }}</span>\r\n\t\t\t\t\t\t\t<span ng-if=\"state === 'startinglocalserver' && lobbytype.value === 'offline'\">{{ 'GL_StatusStartingLocal' | translate }}</span>\r\n\t\t\t\t\t\t\t<span ng-if=\"state === 'startinglocalserver' && lobbytype.value !== 'offline'\">{{ 'GL_StatusHostStartingLocal' | translate }}</span>\r\n\t\t\t\t\t\t\t<span ng-if=\"state === 'gamestarted'\">{{ 'GL_StatusInProgress' | translate }}</span>\r\n\t\t\t\t\t\t\t<span ng-if=\"state === 'gameended'\">{{ 'GL_StatusGameEnded' | translate }}</span>\r\n\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t<span class=\"lb-breadcrumb-count\" ng-if=\"numSlots()\"><span class=\"lb-breadcrumb-separator\">&middot;</span>{{ numFilledSlots(slots) }}/{{ numSlots() }} {{ 'GL_Players' | translate }}</span>\r\n\t\t\t\t\t</p>\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<div class=\"lb-header-controls\">\r\n\t\t\t\t\t<div class=\"lb-control\" ng-if=\"lobbytype && lobbytype.value !== 'offline'\">\r\n\t\t\t\t\t\t<wars-icon name=\"globe\"></wars-icon>\r\n\t\t\t\t\t\t<span class=\"lb-select-wrap\" ng-if=\"islobbyowner\">\r\n\t\t\t\t\t\t\t<select class=\"lb-select\" ng-model=\"lobbytype\" ng-options=\"lt.name | translate for lt in lobbytypes track by lt.value\" ng-change=\"updateLobbyType(lobbytype.value)\"></select>\r\n\t\t\t\t\t\t\t<wars-icon name=\"chevron-down\"></wars-icon>\r\n\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t<span ng-if=\"!islobbyowner\">{{ lobbytype.name | translate }}</span>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t<div class=\"lb-control\" ng-if=\"islobbyowner && lobbytype && lobbytype.value !== 'offline'\" ng-tooltip=\"{{ 'GL_MMPassword' | translate }}\">\r\n\t\t\t\t\t\t<wars-icon name=\"lock\"></wars-icon>\r\n\t\t\t\t\t\t<input class=\"lb-password\" type=\"password\" maxlength=\"100\" ng-model=\"mm_password\" ng-change=\"setMMPassword(mm_password)\" placeholder=\"{{ 'GL_NoServerPassword' | translate }}\" />\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-ghost\" ng-click=\"leavelobby()\">\r\n\t\t\t\t\t\t<wars-icon name=\"leave\"></wars-icon>{{ 'GL_Leave' | translate }}\r\n\t\t\t\t\t</button>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\t\t</header>\r\n\r\n\t\t<div class=\"lb-body\" ng-show=\"!isShowScores\">\r\n\t\t\t<div class=\"lb-teams\" ng-class=\"{'lb-teams-single': teamSlots.length === 1}\">\r\n\t\t\t\t<div class=\"lb-team\" ng-repeat=\"teamEntry in teamSlots track by teamEntry.team\" ng-class=\"teamEntry.team === 0 ? 'lb-team-ffa' : 'lb-team-' + ($index % 4)\">\r\n\t\t\t\t\t<h2 class=\"lb-team-header noselect\">\r\n\t\t\t\t\t\t<span class=\"lb-team-marker\"></span>\r\n\t\t\t\t\t\t<span class=\"lb-team-name\">{{ teamEntry.header }}</span>\r\n\t\t\t\t\t\t<span class=\"lb-team-count\">{{ numFilledSlots(teamEntry.slots) }} / {{ teamEntry.slots.length }}</span>\r\n\t\t\t\t\t</h2>\r\n\t\t\t\t\t<ul class=\"lb-slots\">\r\n\t\t\t\t\t\t<li class=\"lb-slot\" ng-repeat=\"slot in teamEntry.slots track by slot.slotid\"\r\n\t\t\t\t\t\t\tng-class=\"{'lb-slot-open': slot.type !== 'player', 'lb-slot-self': slot.player.islocaluser}\">\r\n\r\n\t\t\t\t\t\t\t<!-- Open slot -->\r\n\t\t\t\t\t\t\t<span class=\"lb-avatar lb-avatar-empty\" ng-if=\"slot.type !== 'player'\"></span>\r\n\t\t\t\t\t\t\t<span class=\"lb-slot-name lb-muted\" ng-if=\"slot.type === 'open'\">{{ 'GL_OpenSlot' | translate }}</span>\r\n\t\t\t\t\t\t\t<span class=\"lb-slot-actions\" ng-if=\"slot.type === 'open' && state === 'lobbying'\">\r\n\t\t\t\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small lb-btn-outline\" ng-disabled=\"isPlayerReady()\" ng-click=\"requestSlot(slot.slotid)\">{{ 'GL_Join' | translate }}</button>\r\n\t\t\t\t\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small lb-btn-ghost\" ng-if=\"islobbyowner\" ng-disabled=\"isPlayerReady()\" ng-click=\"addCPU(slot.slotid)\">{{ 'GL_AddCPU' | translate }}</button>\r\n\t\t\t\t\t\t\t</span>\r\n\r\n\t\t\t\t\t\t\t<!-- Player or CPU -->\r\n\t\t\t\t\t\t\t<span class=\"lb-avatar-wrap\" ng-if=\"slot.type === 'player'\" ng-class=\"connectionClass(slot)\">\r\n\t\t\t\t\t\t\t\t<span class=\"lb-avatar lb-avatar-cpu\" ng-if=\"slot.iscpu\">CPU</span>\r\n\t\t\t\t\t\t\t\t<img class=\"lb-avatar\" ng-if=\"!slot.iscpu\" ng-src=\"{{ slot.player.steamid ? 'avatar://medium/' + slot.player.steamid : unknownPlayerAvatar }}\" />\r\n\t\t\t\t\t\t\t</span>\r\n\r\n\t\t\t\t\t\t\t<span class=\"lb-color\" ng-if=\"slot.type === 'player' && !slot.editable\" style=\"background: {{ availablecolors[slot.player.color].color }}\"></span>\r\n\t\t\t\t\t\t\t<select class=\"lb-color lb-color-select\" ng-if=\"slot.type === 'player' && slot.editable\" ng-disabled=\"isPlayerReady()\" ng-model=\"selectedColor[slot.slotid]\" ng-change=\"updatePlayerData('color', selectedColor[slot.slotid], slot.slotid)\" style=\"background: {{ availablecolors[slot.player.color].color }}\">\r\n\t\t\t\t\t\t\t\t<option ng-repeat=\"(id, color) in availablecolors\" ng-disabled=\"!color.available\" value=\"{{ color.name }}\" style=\"background: {{ color.color }}\"></option>\r\n\t\t\t\t\t\t\t</select>\r\n\r\n\t\t\t\t\t\t\t<span class=\"lb-slot-name\" ng-if=\"slot.type === 'player'\">\r\n\t\t\t\t\t\t\t\t<span class=\"lb-select-wrap\" ng-if=\"state === 'lobbying' && slot.iscpu && islobbyowner\">\r\n\t\t\t\t\t\t\t\t\t<select class=\"lb-select\" ng-disabled=\"isPlayerReady()\" ng-options=\"'CPU - ' + (difficulty.displayname | translate) for difficulty in availabledifficulties\" ng-model=\"selectedDifficulty[slot.slotid]\" ng-change=\"updatePlayerData('difficulty', selectedDifficulty[slot.slotid].id, slot.slotid)\"></select>\r\n\t\t\t\t\t\t\t\t\t<wars-icon name=\"chevron-down\"></wars-icon>\r\n\t\t\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t\t\t<span class=\"lb-slot-playername\" ng-if=\"!(state === 'lobbying' && slot.iscpu && islobbyowner)\">{{ slot.player.name + (slot.iscpu ? ' - ' + (difficultyLabels[slot.difficulty] | translate) : '') }}</span>\r\n\t\t\t\t\t\t\t\t<span class=\"lb-tag lb-tag-host\" ng-if=\"slot.player.isLobbyLeader\">{{ 'GL_Host' | translate }}</span>\r\n\t\t\t\t\t\t\t\t<span class=\"lb-tag lb-tag-you\" ng-if=\"slot.player.islocaluser\">{{ 'GL_You' | translate }}</span>\r\n\t\t\t\t\t\t\t\t<!-- Steam Workshop map not available yet for this player -->\r\n\t\t\t\t\t\t\t\t<span class=\"lb-tag lb-map-state\" ng-if=\"workshopEnabled && slot.player.mapstate && slot.player.mapstate !== 'ok'\" ng-class=\"'lb-map-state-' + slot.player.mapstate\">{{ ('GL_PlayerMap_' + slot.player.mapstate) | translate }}<span ng-if=\"slot.player.mapstate === 'downloading'\"> {{ slot.player.mapprogress }}%</span></span>\r\n\t\t\t\t\t\t\t</span>\r\n\r\n\t\t\t\t\t\t\t<span class=\"lb-slot-faction\" ng-if=\"slot.type === 'player'\">\r\n\t\t\t\t\t\t\t\t<span ng-if=\"!slot.editable\">{{ slot.player.factionname }}</span>\r\n\t\t\t\t\t\t\t\t<span class=\"lb-select-wrap\" ng-if=\"slot.editable\">\r\n\t\t\t\t\t\t\t\t\t<select class=\"lb-select\" ng-disabled=\"isPlayerReady()\" ng-model=\"selectedFaction[slot.slotid]\" ng-options=\"faction.displayname for (id, faction) in availablefactions\" ng-change=\"updatePlayerData('faction', selectedFaction[slot.slotid].name, slot.slotid)\"></select>\r\n\t\t\t\t\t\t\t\t\t<wars-icon name=\"chevron-down\"></wars-icon>\r\n\t\t\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t\t</span>\r\n\r\n\t\t\t\t\t\t\t<span class=\"lb-slot-ready\" ng-if=\"slot.type === 'player' && lobbytype.value !== 'offline'\"\r\n\t\t\t\t\t\t\t\tng-class=\"{'lb-clickable': slot.player.islocaluser && state === 'lobbying'}\"\r\n\t\t\t\t\t\t\t\tng-click=\"slot.player.islocaluser && state === 'lobbying' && toggleReady()\">\r\n\t\t\t\t\t\t\t\t<span class=\"lb-ready\" ng-if=\"isPlayerReadyByID(slot.slotid)\"><wars-icon name=\"check\"></wars-icon>{{ 'GL_Ready' | translate }}</span>\r\n\t\t\t\t\t\t\t\t<span class=\"lb-notready\" ng-if=\"!isPlayerReadyByID(slot.slotid)\">&middot; {{ 'GL_NotReady' | translate }}</span>\r\n\t\t\t\t\t\t\t</span>\r\n\r\n\t\t\t\t\t\t\t<span class=\"lb-slot-actions lb-slot-actions-hover\" ng-if=\"slot.type === 'player' && state === 'lobbying' && islobbyowner && !slot.player.islocaluser\">\r\n\t\t\t\t\t\t\t\t<button type=\"button\" class=\"lb-icon-btn\" ng-if=\"slot.iscpu\" ng-disabled=\"isPlayerReady()\" ng-click=\"removeCPU(slot.slotid)\" ng-tooltip=\"{{ 'GL_RemoveCPU' | translate }}\"><wars-icon name=\"close\"></wars-icon></button>\r\n\t\t\t\t\t\t\t\t<button type=\"button\" class=\"lb-icon-btn\" ng-if=\"!slot.iscpu\" ng-click=\"kickPlayer(slot.slotid)\" ng-tooltip=\"{{ 'GL_Kick' | translate }}\"><wars-icon name=\"close\"></wars-icon></button>\r\n\t\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t</li>\r\n\t\t\t\t\t</ul>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\r\n\t\t\t<p class=\"lb-spectators\">\r\n\t\t\t\t<span class=\"lb-label\">{{ 'GL_Spectators' | translate }}</span>\r\n\t\t\t\t<span class=\"lb-muted\" ng-if=\"!spectators.length\">{{ 'GL_None' | translate }}</span>\r\n\t\t\t\t<span ng-repeat=\"spectator in spectators\">\r\n\t\t\t\t\t<span ng-if=\"!islobbyowner || spectator.islocaluser\">{{ spectator.name }}</span>\r\n\t\t\t\t\t<a href ng-if=\"islobbyowner && !spectator.islocaluser\" ng-click=\"kickPlayerBySteamID(spectator.steamid)\" ng-tooltip=\"{{ 'GL_Kick' | translate }}\">{{ spectator.name }}</a>\r\n\t\t\t\t\t<span class=\"lb-map-state\" ng-if=\"workshopEnabled && spectator.mapstate && spectator.mapstate !== 'ok'\" ng-class=\"'lb-map-state-' + spectator.mapstate\">({{ ('GL_PlayerMap_' + spectator.mapstate) | translate }}<span ng-if=\"spectator.mapstate === 'downloading'\"> {{ spectator.mapprogress }}%</span>)</span>{{ $last ? '' : ', ' }}\r\n\t\t\t\t</span>\r\n\t\t\t</p>\r\n\r\n\t\t\t<section class=\"lb-chat\" ng-controller=\"GameLobbyChatController\">\r\n\t\t\t\t<nav class=\"lb-tabs noselect\">\r\n\t\t\t\t\t<a href ng-class=\"{active: lobbychat}\" ng-click=\"lobbychat = true\">{{ 'GL_LobbyChat' | translate }}</a>\r\n\t\t\t\t\t<a href ng-class=\"{active: !lobbychat}\" ng-click=\"lobbychat = false\">{{ 'Chat_Global' | translate }}</a>\r\n\t\t\t\t</nav>\r\n\r\n\t\t\t\t<div class=\"lb-chat-pane\" ng-show=\"lobbychat\">\r\n\t\t\t\t\t<chat-lines ng-controller=\"LobbyChatHistoryController as chatCtrl\" chat-service=\"gamelobbymanager\"></chat-lines>\r\n\t\t\t\t\t<div class=\"lb-chat-controls\" ng-controller=\"LobbySendChatController\" chat-service=\"gamelobbymanager\">\r\n\t\t\t\t\t\t<form ng-submit=\"sendChat()\" class=\"lb-chat-form\"><input type=\"text\" ng-model=\"text\" placeholder=\"{{ 'GL_ChatPlaceholder' | translate }}\" /></form>\r\n\t\t\t\t\t\t<span class=\"lb-chat-language\" ng-if=\"inputlanguage\">{{ inputlanguage }}</span>\r\n\t\t\t\t\t\t<a href class=\"lb-chat-send\" ng-click=\"sendChat()\">{{ 'Chat_Send' | translate }}</a>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t</div>\r\n\t\t\t\t<div class=\"lb-chat-pane\" ng-show=\"!lobbychat\">\r\n\t\t\t\t\t<chat-lines ng-controller=\"LobbyChatHistoryController as chatCtrl\" chat-service=\"chatlobby\"></chat-lines>\r\n\t\t\t\t\t<div class=\"lb-chat-controls\" ng-controller=\"LobbySendChatController\" chat-service=\"chatlobby\">\r\n\t\t\t\t\t\t<form ng-submit=\"sendChat()\" class=\"lb-chat-form\"><input type=\"text\" ng-model=\"text\" placeholder=\"{{ 'GL_ChatPlaceholderGlobal' | translate }}\" /></form>\r\n\t\t\t\t\t\t<span class=\"lb-chat-language\" ng-if=\"inputlanguage\">{{ inputlanguage }}</span>\r\n\t\t\t\t\t\t<a href class=\"lb-chat-send\" ng-click=\"sendChat()\">{{ 'Chat_Send' | translate }}</a>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t</div>\r\n\t\t\t</section>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"lb-scores\" ng-if=\"isShowScores\">\r\n\t\t\t<match-result match-uuid=match_uuid></match-result>\r\n\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-ghost\" ng-click=\"backToPlayerList()\">{{ 'Button_Back' | translate }}</button>\r\n\t\t</div>\r\n\t</section>\r\n\r\n\t<aside class=\"lb-side\" ng-controller=\"GamelobbySettingsController\">\r\n\t\t<div class=\"lb-map-card\">\r\n\t\t\t<i class=\"lb-corner lb-corner-tl\"></i>\r\n\t\t\t<i class=\"lb-corner lb-corner-tr\"></i>\r\n\t\t\t<i class=\"lb-corner lb-corner-bl\"></i>\r\n\t\t\t<i class=\"lb-corner lb-corner-br\"></i>\r\n\r\n\t\t\t<div class=\"lb-map-image\">\r\n\t\t\t\t<!-- The overview of the map, or the Workshop preview image when the map has no overview (yet) -->\r\n\t\t\t\t<img ng-if=\"minimapurl\" ng-src=\"{{ minimapurl }}\" />\r\n\t\t\t\t<span class=\"lb-map-noimage\" ng-if=\"!minimapurl\">{{ 'GL_NoOverview' | translate }}</span>\r\n\t\t\t</div>\r\n\r\n\t\t\t<span class=\"lb-map-badge noselect\" ng-if=\"workshopEnabled && mapworkshop\"><wars-icon name=\"wrench\"></wars-icon>{{ 'GL_WorkshopMap' | translate }}</span>\r\n\t\t\t<a href class=\"lb-map-link noselect\" ng-if=\"workshopEnabled && mapworkshop\" ng-click=\"openWorkshopPage()\"><span class=\"lb-map-link-text\">{{ 'GL_ViewOnWorkshop' | translate }}</span><wars-icon name=\"external\"></wars-icon></a>\r\n\r\n\t\t\t<div class=\"lb-map-info\">\r\n\t\t\t\t<div class=\"lb-map-text\">\r\n\t\t\t\t\t<h2 class=\"lb-map-name\">{{ map.mapname || mapname }}</h2>\r\n\t\t\t\t\t<p class=\"lb-map-mode\">{{ mode.name }}<span ng-if=\"teamsetup\"> {{ teamSetupLabel(teamsetup.id) }}</span></p>\r\n\t\t\t\t\t<p class=\"lb-map-meta\">\r\n\t\t\t\t\t\t<span ng-if=\"workshopEnabled && mapworkshop\">{{ 'GL_WorkshopMapBy' | translate }} {{ mapworkshop.author }}<span ng-if=\"map.numplayers\"> &middot; </span></span>\r\n\t\t\t\t\t\t<span ng-if=\"map.numplayers\">{{ map.numplayers }} {{ 'GL_Players' | translate }}</span>\r\n\t\t\t\t\t</p>\r\n\t\t\t\t</div>\r\n\t\t\t\t<span class=\"lb-map-subscribed\" ng-if=\"workshopEnabled && mapworkshop.subscribed\"><wars-icon name=\"check\"></wars-icon>{{ 'GL_Subscribed' | translate }}</span>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small lb-btn-outline lb-map-subscribe\" ng-if=\"workshopEnabled && mapworkshop && !mapworkshop.subscribed\" ng-click=\"subscribeWorkshopMap()\">{{ 'GL_SubscribeNow' | translate }}</button>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\r\n\t\t<ul class=\"lb-settings\">\r\n\t\t\t<li>\r\n\t\t\t\t<span class=\"lb-label\">{{ 'GL_GameMode' | translate }}</span>\r\n\t\t\t\t<span class=\"lb-setting-value\" ng-if=\"!islobbyowner\" ng-tooltip=\"{{ mode.description }}\">{{ mode.name }}</span>\r\n\t\t\t\t<span class=\"lb-select-wrap\" ng-show=\"islobbyowner\" ng-tooltip=\"{{ mode.description }}\">\r\n\t\t\t\t\t<select class=\"lb-select\" ng-disabled=\"isPlayerReady()\" ng-model=\"mode\" ng-options=\"mode.name for (id , mode) in availablemodes\" ng-change=\"updateSetting('mode', mode.id)\"></select>\r\n\t\t\t\t\t<wars-icon name=\"chevron-down\"></wars-icon>\r\n\t\t\t\t</span>\r\n\t\t\t</li>\r\n\t\t\t<li>\r\n\t\t\t\t<span class=\"lb-label\">{{ 'GL_Map' | translate }}</span>\r\n\t\t\t\t<span class=\"lb-setting-value\" ng-if=\"!islobbyowner\">{{ map.displayname || mapname }}</span>\r\n\t\t\t\t<span class=\"lb-select-wrap\" ng-show=\"islobbyowner\">\r\n\t\t\t\t\t<select class=\"lb-select\" ng-disabled=\"isPlayerReady()\" ng-model=\"map\" ng-options=\"map.displayname for (id , map) in availablemaps\" ng-change=\"updateSetting('map', map.id)\"></select>\r\n\t\t\t\t\t<wars-icon name=\"chevron-down\"></wars-icon>\r\n\t\t\t\t</span>\r\n\t\t\t</li>\r\n\t\t\t<!-- The map is not available yet, for example while it downloads from the Workshop -->\r\n\t\t\t<li class=\"lb-setting-note\" ng-if=\"workshopEnabled && !islobbyowner && mapstatus && mapstatus.state !== 'ok'\" ng-class=\"'lb-map-status-' + mapstatus.state\">\r\n\t\t\t\t{{ ('GL_MapStatus_' + mapstatus.state) | translate }}<span ng-if=\"mapstatus.state === 'downloading' && mapstatus.progress > 0\"> {{ mapstatus.progress }}%</span><span ng-if=\"mapstatus.error\"> {{ mapstatus.error }}</span>\r\n\t\t\t</li>\r\n\t\t\t<li class=\"lb-setting-note\" ng-if=\"workshopEnabled && mapworkshop && mapwaiting.length\">\r\n\t\t\t\t{{ 'GL_WaitingForMap' | translate }}\r\n\t\t\t\t<span ng-repeat=\"player in mapwaiting\">{{ player.name }} ({{ ('GL_PlayerMap_' + player.state) | translate }}<span ng-if=\"player.state === 'downloading'\"> {{ player.progress }}%</span>){{ $last ? '' : ', ' }}</span>\r\n\t\t\t</li>\r\n\t\t\t<li>\r\n\t\t\t\t<span class=\"lb-label\">{{ 'GL_Teams' | translate }}</span>\r\n\t\t\t\t<span class=\"lb-segmented\">\r\n\t\t\t\t\t<button type=\"button\" ng-repeat=\"option in teamSetupOptions track by option.id\"\r\n\t\t\t\t\t\tng-class=\"{active: teamsetup.id === option.id}\"\r\n\t\t\t\t\t\tng-disabled=\"!option.supported || !islobbyowner || isPlayerReady()\"\r\n\t\t\t\t\t\tng-click=\"selectTeamSetup(option)\">{{ option.label }}</button>\r\n\t\t\t\t</span>\r\n\t\t\t</li>\r\n\t\t\t<!-- Game mode settings, like the Overrun difficulty -->\r\n\t\t\t<li ng-repeat=\"field in settingFields track by field.id\">\r\n\t\t\t\t<span class=\"lb-label\">{{ field.name }}</span>\r\n\t\t\t\t<span class=\"lb-setting-value\" ng-if=\"!islobbyowner\">{{ valueLabel(selectedCustomFields[field.id]) | translate }}</span>\r\n\t\t\t\t<span class=\"lb-select-wrap\" ng-show=\"islobbyowner\">\r\n\t\t\t\t\t<select class=\"lb-select\" ng-disabled=\"isPlayerReady()\" ng-model=\"selectedCustomFields[field.id]\" ng-options=\"value as (valueLabel(value) | translate) for value in field.values\" ng-change=\"updateCustomField(field.id, selectedCustomFields[field.id])\"></select>\r\n\t\t\t\t\t<wars-icon name=\"chevron-down\"></wars-icon>\r\n\t\t\t\t</span>\r\n\t\t\t</li>\r\n\t\t\t<li>\r\n\t\t\t\t<button type=\"button\" class=\"lb-modifiers-row\" ng-class=\"{open: modifiersOpen}\" ng-disabled=\"!modifierFields.length\" ng-click=\"toggleModifiers($event)\" aria-haspopup=\"dialog\" aria-expanded=\"{{ modifiersOpen }}\">\r\n\t\t\t\t\t<span class=\"lb-label\">{{ 'GL_Modifiers' | translate }}</span>\r\n\t\t\t\t\t<span class=\"lb-modifiers-summary\" ng-class=\"{'lb-muted': !activeModifiers().length}\">{{ modifiersSummary() || ('GL_None' | translate) }}</span>\r\n\t\t\t\t\t<wars-icon name=\"chevron-left\" ng-if=\"modifierFields.length\"></wars-icon>\r\n\t\t\t\t</button>\r\n\t\t\t</li>\r\n\t\t</ul>\r\n\r\n\t\t<!-- Modifiers panel, opens to the left of the settings column -->\r\n\t\t<div class=\"lb-flyout\" ng-if=\"modifiersOpen\" ng-style=\"modifiersStyle\" role=\"dialog\" aria-label=\"{{ 'GL_Modifiers' | translate }}\">\r\n\t\t\t<span class=\"lb-flyout-arrow\"></span>\r\n\t\t\t<div class=\"lb-flyout-header\">\r\n\t\t\t\t<h2>{{ 'GL_Modifiers' | translate }}</h2>\r\n\t\t\t\t<span class=\"lb-flyout-subtitle\" ng-if=\"islobbyowner\">{{ activeModifiers().length }} {{ 'GL_ModifiersActive' | translate }}</span>\r\n\t\t\t\t<span class=\"lb-flyout-subtitle\" ng-if=\"!islobbyowner\">{{ 'GL_ModifiersSetByHost' | translate }}</span>\r\n\t\t\t\t<button type=\"button\" class=\"lb-icon-btn lb-flyout-close\" ng-click=\"closeModifiers()\" aria-label=\"{{ 'Dialog_Cancel' | translate }}\"><wars-icon name=\"close\"></wars-icon></button>\r\n\t\t\t</div>\r\n\t\t\t<ul class=\"lb-flyout-list\">\r\n\t\t\t\t<li ng-repeat=\"field in modifierFields track by field.id\">\r\n\t\t\t\t\t<span class=\"lb-flyout-name\">{{ field.name }}</span>\r\n\t\t\t\t\t<!-- On or off -->\r\n\t\t\t\t\t<button type=\"button\" class=\"lb-switch\" ng-if=\"field.values.length === 2\" role=\"switch\" aria-checked=\"{{ isModifierActive(field) }}\"\r\n\t\t\t\t\t\tng-class=\"{on: isModifierActive(field)}\" ng-disabled=\"!canEditCustomFields()\" ng-click=\"toggleModifier(field)\">\r\n\t\t\t\t\t\t<span class=\"lb-switch-text\">{{ (isModifierActive(field) ? 'GL_ModOn' : 'GL_ModOff') | translate }}</span>\r\n\t\t\t\t\t\t<span class=\"lb-switch-track\"><span class=\"lb-switch-knob\"></span></span>\r\n\t\t\t\t\t</button>\r\n\t\t\t\t\t<!-- More choices, like inverted -->\r\n\t\t\t\t\t<span class=\"lb-segmented\" ng-if=\"field.values.length > 2\">\r\n\t\t\t\t\t\t<button type=\"button\" ng-repeat=\"value in field.values\" ng-class=\"{active: selectedCustomFields[field.id] === value}\"\r\n\t\t\t\t\t\t\tng-disabled=\"!canEditCustomFields()\" ng-click=\"setModifier(field, value)\">{{ valueLabel(value) | translate }}</button>\r\n\t\t\t\t\t</span>\r\n\t\t\t\t</li>\r\n\t\t\t</ul>\r\n\t\t\t<div class=\"lb-flyout-footer\">\r\n\t\t\t\t<button type=\"button\" class=\"lb-text-btn\" ng-if=\"islobbyowner\" ng-disabled=\"!canEditCustomFields() || !activeModifiers().length\" ng-click=\"resetModifiers()\">{{ 'GL_ResetAll' | translate }}</button>\r\n\t\t\t\t<span class=\"lb-muted\" ng-if=\"!islobbyowner\">{{ 'GL_ModifiersHostOnly' | translate }}</span>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small lb-btn-outline\" ng-click=\"closeModifiers()\">{{ 'GL_Done' | translate }}</button>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\r\n\t\t<div class=\"lb-actions\">\r\n\t\t\t<div class=\"lb-actions-row\" ng-if=\"state === 'lobbying' && !match_uuid\">\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-ghost\" ng-if=\"islobbyowner && lobbytype.value !== 'offline'\" ng-click=\"invite()\">\r\n\t\t\t\t\t<wars-icon name=\"invite\"></wars-icon>{{ 'GL_Invite' | translate }}\r\n\t\t\t\t</button>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-ghost\" ng-click=\"spectate()\">\r\n\t\t\t\t\t<wars-icon name=\"eye\"></wars-icon>{{ 'GL_Spectate' | translate }}\r\n\t\t\t\t</button>\r\n\t\t\t</div>\r\n\r\n\t\t\t<div class=\"lb-actions-row lb-actions-main\">\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-ghost lb-btn-ready\" ng-if=\"state === 'lobbying' && lobbytype.value !== 'offline' && hasLocalSlot()\"\r\n\t\t\t\t\tng-class=\"{active: isPlayerReady()}\" ng-click=\"toggleReady()\">\r\n\t\t\t\t\t<wars-icon name=\"check\"></wars-icon>{{ (isPlayerReady() ? 'GL_Ready' : 'GL_ReadyUp') | translate }}\r\n\t\t\t\t</button>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch\" ng-if=\"islobbyowner && (state === 'lobbying' || state === 'creating' || state === 'joining' || state === 'startinglocalserver')\"\r\n\t\t\t\t\tng-disabled=\"!canLaunch()\" ng-click=\"launch()\">\r\n\t\t\t\t\t{{ 'GL_Launch' | translate }}<wars-icon name=\"arrow-right\"></wars-icon>\r\n\t\t\t\t</button>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-ghost\" ng-if=\"islobbyowner && state === 'searchingserver'\" ng-click=\"cancel_launch()\">{{ 'Dialog_Cancel' | translate }}</button>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch\" ng-if=\"state === 'gamestarted' && lobbytype.value !== 'offline'\" ng-click=\"joingame()\">\r\n\t\t\t\t\t{{ 'GL_JoinGame' | translate }}<wars-icon name=\"arrow-right\"></wars-icon>\r\n\t\t\t\t</button>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-ghost\" ng-if=\"state !== 'gamestarted' && match_uuid && !isShowScores\" ng-click=\"showScores()\">{{ 'GL_Scores' | translate }}</button>\r\n\t\t\t</div>\r\n\r\n\t\t\t<p class=\"lb-hint\" ng-if=\"launchHint()\">{{ launchHint() | translate }}</p>\r\n\t\t</div>\r\n\t</aside>\r\n\r\n</div>\r\n";
 
 /***/ }),
 /* 117 */
 /***/ (function(module, exports) {
 
-module.exports = "<section class=\"content content-menu\" id=\"content-onlinegames\">\r\n    <main>\r\n\t\t<h1>\r\n\t\t\t<span ng-show=\"!lobbies.length\">{{ 'OG_NoLobbies' | translate }}</span>\r\n\t\t\t<span ng-show=\"lobbies.length === 1\">{{ lobbies.length }} {{ 'OG_OneLobbyFound' | translate }}</span>\r\n\t\t\t<span ng-show=\"lobbies.length > 1\">{{ lobbies.length }} {{ 'OG_LobbiesFound' | translate }}</span>\r\n\r\n\t\t\t<span class=\"gamesinprogress\" ng-show=\"generalinfo.numgames === 1\">{{ generalinfo.numgames }} {{ 'OG_OneGameInProgress' | translate }}</span>\r\n\t\t\t<span class=\"gamesinprogress\" ng-show=\"generalinfo.numgames > 1\">{{ generalinfo.numgames }} {{ 'OG_MultipleGamesInProgress' | translate }}</span>\r\n\t\t</h1>\r\n\t\t<div ng-if=\"beta === 'dev'\" class=\"dev-warning\"><b>You are currently running the developers build and may not find games here. Opt-out of the beta to switch to the public build.</b></div>\r\n\t\t<section id=\"onlinelobbylist\">\r\n\t\t\t<ul class=\"lobbylist\">\r\n\t\t\t\t<li class=\"lobby-header\">\r\n\t\t\t\t\t<div class=\"map-preview\" />\r\n\t\t\t\t\t<div class=\"lobby-name\">{{ 'WFP_LobbyName' | translate }}</div>\r\n\t\t\t\t\t<div class=\"lobby-map\">{{ 'GL_Map' | translate }}</div>\r\n\t\t\t\t\t<div class=\"lobby-mode\">{{ 'GL_GameMode' | translate }}</div>\r\n\t\t\t\t\t<div class=\"lobby-players\">{{ 'OG_Players' | translate }}</div>\r\n\t\t\t\t</li>\r\n\t\t\t\t<li class=\"lobby\" ng-repeat=\"lobby in lobbies\">\r\n\t\t\t\t\t<img class=\"map-preview\" ng-src=\"{{ lobby.overviewsrc }}.vtf\" />\r\n\t\t\t\t\t<div class=\"lobby-name\" ng-tooltip=\"{{ lobby.name }}\">{{ lobby.name }}</div>\r\n\t\t\t\t\t<div class=\"lobby-map\"  ng-tooltip=\"{{ lobby.map }}\">{{ lobby.map }}</div>\r\n\t\t\t\t\t<div class=\"lobby-mode\">{{ lobby.mode }}</div>\r\n\t\t\t\t\t<div class=\"lobby-players\">{{ lobby.numtakenslots }} / {{ lobby.numslots }}</span></div>\r\n\t\t\t\t\t<a href class=\"lobby-join-btn btn btn-highlight\" ng-click=\"joinlobby(lobby.steamid)\" ng-tooltip=\"{{ 'OG_Join' | translate }}\"></a>\r\n\t\t\t\t</li>\r\n\t\t\t</ul>\r\n\t\t</section>\r\n\r\n\t\t<div class=\"box-footer\">\r\n\t\t\t<div class=\"left-float\">\r\n\t\t\t\t<a class=\"btn\" href=\"#!/Multiplayer\">{{ 'OG_BackToMenu' | translate }}</a>\r\n\t\t\t\t<a class=\"btn\" href=\"#!/Gamelobby\">{{ 'OG_CreateLobby' | translate }}</a>\r\n\t\t\t</div>\r\n\t\t\t<div class=\"right-float\">\r\n\t\t\t\t<a class=\"btn btn-highlight\" href=\"#!/OnlineGames\">{{ 'OG_RefreshList' | translate }}</a>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\r\n    </main>\r\n</section>\r\n\r\n<span global-chat/>\r\n";
+module.exports = "<div class=\"pg-page ig-page\">\r\n\t<section class=\"ig-card\" aria-labelledby=\"ig-title\">\r\n\t\t<h1 class=\"ig-title\" id=\"ig-title\">{{ 'IG_Title' | translate }}</h1>\r\n\t\t<p class=\"ig-status\">{{ (isoffline ? 'IG_Status_Offline' : (ishosting ? 'IG_Status_Host' : 'IG_Status_Online')) | translate }}</p>\r\n\r\n\t\t<button type=\"button\" class=\"lb-btn lb-btn-launch ig-return\" ng-click=\"returntogame()\">\r\n\t\t\t<wars-icon name=\"play\"></wars-icon>\r\n\t\t\t{{ 'IG_ReturnToGame' | translate }}\r\n\t\t\t<span class=\"ig-key\">ESC</span>\r\n\t\t</button>\r\n\r\n\t\t<div class=\"ig-rows\">\r\n\t\t\t<a href=\"#!/LoadGame?mode=save\" class=\"ig-row\" ng-if=\"isoffline && beta === 'dev'\">\r\n\t\t\t\t<span class=\"ig-row-icon\"><wars-icon name=\"save\"></wars-icon></span>\r\n\t\t\t\t<span class=\"ig-row-text\">\r\n\t\t\t\t\t<span class=\"ig-row-title\">{{ 'LG_SaveMenu' | translate }}<span class=\"ig-dev\">{{ 'IG_DevBuild' | translate }}</span></span>\r\n\t\t\t\t\t<span class=\"ig-row-desc\">{{ 'LG_SaveMenu_Desc' | translate }}</span>\r\n\t\t\t\t</span>\r\n\t\t\t\t<wars-icon name=\"chevron-right\"></wars-icon>\r\n\t\t\t</a>\r\n\t\t\t<a href=\"#!/LoadGame\" class=\"ig-row\" ng-if=\"isoffline && beta === 'dev'\">\r\n\t\t\t\t<span class=\"ig-row-icon\"><wars-icon name=\"folder\"></wars-icon></span>\r\n\t\t\t\t<span class=\"ig-row-text\">\r\n\t\t\t\t\t<span class=\"ig-row-title\">{{ 'LG_LoadMenu' | translate }}<span class=\"ig-dev\">{{ 'IG_DevBuild' | translate }}</span></span>\r\n\t\t\t\t\t<span class=\"ig-row-desc\">{{ 'LG_LoadMenu_Desc' | translate }}</span>\r\n\t\t\t\t</span>\r\n\t\t\t\t<wars-icon name=\"chevron-right\"></wars-icon>\r\n\t\t\t</a>\r\n\t\t\t<a href=\"#!/Settings\" class=\"ig-row\">\r\n\t\t\t\t<span class=\"ig-row-icon\"><wars-icon name=\"settings\"></wars-icon></span>\r\n\t\t\t\t<span class=\"ig-row-text\">\r\n\t\t\t\t\t<span class=\"ig-row-title\">{{ 'MenuSettings' | translate }}</span>\r\n\t\t\t\t\t<span class=\"ig-row-desc\">{{ 'IG_Settings_Desc' | translate }}</span>\r\n\t\t\t\t</span>\r\n\t\t\t\t<wars-icon name=\"chevron-right\"></wars-icon>\r\n\t\t\t</a>\r\n\t\t</div>\r\n\r\n\t\t<h2 class=\"ig-section-title\">{{ 'IG_LeaveGame' | translate }}</h2>\r\n\r\n\t\t<div class=\"ig-leave\" ng-if=\"!confirming\">\r\n\t\t\t<button type=\"button\" class=\"ig-leave-btn\" ng-click=\"forfeit()\">\r\n\t\t\t\t<span class=\"ig-leave-title\"><wars-icon name=\"flag\"></wars-icon>{{ 'IG_Forfeit' | translate }}</span>\r\n\t\t\t\t<span class=\"ig-leave-desc\">{{ 'IG_Forfeit_Desc' | translate }}</span>\r\n\t\t\t</button>\r\n\t\t\t<button type=\"button\" class=\"ig-leave-btn ig-danger\" ng-click=\"leave()\">\r\n\t\t\t\t<span class=\"ig-leave-title\"><wars-icon name=\"leave\"></wars-icon>{{ (isoffline ? 'IG_EndGame' : 'IG_Disconnect') | translate }}</span>\r\n\t\t\t\t<span class=\"ig-leave-desc\">{{ (isoffline ? 'IG_DisconnectOffline_Desc' : (ishosting ? 'IG_DisconnectHost_Desc' : 'IG_Disconnect_Desc')) | translate }}</span>\r\n\t\t\t</button>\r\n\t\t</div>\r\n\r\n\t\t<!-- Hosting with players connected: confirm in the card -->\r\n\t\t<div class=\"ig-confirm\" role=\"alertdialog\" ng-if=\"confirming\">\r\n\t\t\t<p class=\"ig-confirm-question\">{{ 'IG_ConfirmEnd' | translate:{count: host_numplayers - 1} }}</p>\r\n\t\t\t<p class=\"ig-confirm-text\">{{ 'IG_DisconnectHostConfirm' | translate }}</p>\r\n\t\t\t<div class=\"ig-confirm-buttons\">\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small\" ng-click=\"cancelLeave()\">{{ 'Dialog_Cancel' | translate }}</button>\r\n\t\t\t\t<button type=\"button\" class=\"lb-btn lb-btn-small ig-danger-solid\" ng-click=\"endGame()\">{{ 'IG_EndForEveryone' | translate }}</button>\r\n\t\t\t</div>\r\n\t\t</div>\r\n\t</section>\r\n</div>\r\n";
 
 /***/ }),
 /* 118 */
 /***/ (function(module, exports) {
 
-module.exports = "<section id=\"playerlist\" class=\"content box noselect\" ng-controller=\"GamelobbyPlayerListController\" ng-show=\"!isShowScores\">\r\n\r\n\t<h2 class=\"box-header\">\r\n\t\t<span class=\"right-float\" ng-if=\"lobbytype.value !== 'offline'\">\r\n\t\t\t<select ng-if=\"islobbyowner\" class=\"select-style\" ng-model=\"lobbytype\" ng-options=\"lt.name | translate for lt in lobbytypes track by lt.value\" ng-change=\"updateLobbyType(lobbytype.value)\"></select>\r\n\t\t\t<span ng-if=\"!islobbyowner\">{{lobbytype.name | translate}}</span>\r\n\t\t</span>\r\n\t\t<span>\r\n\t\t\t<input type=\"text\" maxlength=\"50\" ng-if=\"islobbyowner\" class=\"gamelobby-lobbyname-input\" ng-model=\"lobbyname\" ng-change=\"updateLobbyName(lobbyname)\"></input>\r\n\t\t\t<span ng-if=\"!islobbyowner\">{{lobbyname}}</span>\r\n\t\t</span>\r\n\t</h2>\r\n\r\n\t<ul id=\"test\" class=\"playerlist\">\r\n\r\n\t\t<div id=\"gamelobby-status\">\r\n\t\t\t{{ 'GL_Status' | translate }}:\r\n\t\t\t<span ng-if=\"state === 'lobbying' && lobbyingstate_msg !== null\" class=\"creating-lobby\">{{ lobbyingstate_msg | translate }}</span>\r\n\t\t\t<span ng-if=\"state === 'creating'\" class=\"creating-lobby\">{{ 'GL_StatusCreating' | translate }}</span>\r\n\t\t\t<span ng-if=\"state === 'joining'\" class=\"joining-lobby\">{{ 'GL_StatusJoining' | translate }}</span>\r\n\t\t\t<!-- <span ng-if=\"not-yet-defined\" class=\"finding-lobby\">Finding Steam Lobby...</span>\r\n\t\t\t<span ng-if=\"not-yet-defined\" class=\"finding-lobby success\">Steam Lobby found. Waiting for players to be ready.</span> -->\r\n\t\t\t<span ng-if=\"state === 'searchingserver'\" class=\"finding-server\">{{ 'GL_StatusFindingServer' | translate }}</span>\r\n\t\t\t<!-- <span ng-if=\"not-yet-defined\" class=\"finding-server success\">Lambda Wars server found.  Launching!</span>-->\r\n\t\t\t<span ng-if=\"state === 'startinglocalserver' && lobbytype.value === 'offline'\" class=\"finding-server success\">{{ 'GL_StatusStartingLocal' | translate }}</span>\r\n\t\t\t<span ng-if=\"state === 'startinglocalserver' && lobbytype.value !== 'offline'\" class=\"finding-server success\">{{ 'GL_StatusHostStartingLocal' | translate }}</span>\r\n\t\t\t<span ng-if=\"state === 'gamestarted'\" class=\"finding-server success\">{{ 'GL_StatusInProgress' | translate }}</span>\r\n\t\t\t<span ng-if=\"state === 'gameended'\" class=\"success\">{{ 'GL_StatusGameEnded' | translate }}</span>\r\n\t\t</div>\r\n\r\n\t\t<div ng-repeat=\"teamEntry in teamSlots\">\r\n\t\t\t<h2 class=\"team-header\">{{ teamEntry.header }}</h2>\r\n\t\t\t<li ng-repeat=\"slot in teamEntry.slots\"  ng-class='(\"player\" + playerClass(slots[slot.slotid]))' class=\"{{(slots[slot.slotid].type === 'player' && isPlayerReadyByID(slot.slotid))?'ready':''}}\">\r\n\t\t\t\t<span ng-switch on=\"lobbymembers[slots[slot.slotid].player.steamid].connectstate\">\r\n\t\t\t\t\t<div ng-switch-when=\"true\" class=\"connection goodconn\"></div>\r\n\t\t\t\t\t<div ng-switch-when=\"false\" class=\"connection badconn\"></div>\r\n\t\t\t\t\t<div ng-switch-default class=\"connection\"></div>\r\n\t\t\t\t</span>\r\n\t\t\t\t<!-- localslotid -->\r\n\t\t\t\t<img class=\"steam-avatar\" ng-class=\"{'steam-avatar-host': slots[slot.slotid].player.islocaluser}\" ng-src=\"{{ slots[slot.slotid].player.steamid && 'avatar://medium/' + slots[slot.slotid].player.steamid || unknownPlayerAvatar }}\" />\r\n\r\n\t\t\t\t<span ng-if='state === \"lobbying\" && slots[slot.slotid].type === \"open\"'>\r\n\t\t\t\t\t<a href class=\"btn btn-highlight\" ng-class=\"{linkDisabled: isPlayerReady()}\" ng-click=\"requestSlot(slot.slotid)\">{{ 'GL_TakeSlot' | translate }}</a>\r\n\r\n\t\t\t\t\t<a ng-if='islobbyowner' href class=\"btn btn-highlight\" ng-class=\"{linkDisabled: isPlayerReady()}\" ng-click=\"addCPU(slot.slotid)\">{{ 'GL_AddCPU' | translate }}</a>\r\n\t\t\t\t</span>\r\n\r\n\t\t\t\t<span ng-if='slots[slot.slotid].type === \"player\"'>\r\n\t\t\t\t\t<a ng-if='state !== \"lobbying\" || !(slots[slot.slotid].iscpu && islobbyowner)' href class=\"player-name\">\r\n\t\t\t\t\t\t<img ng-if=\"slots[slot.slotid].player.isLobbyLeader\" src=\"{{ crownImg }}\"></img>\r\n\t\t\t\t\t\t{{ slots[slot.slotid].player.name + (slots[slot.slotid].iscpu ? ' - ' + (difficultyLabels[slots[slot.slotid].difficulty] | translate) : '') }}\r\n\t\t\t\t\t</a>\r\n\r\n\t\t\t\t\t<select ng-if='state === \"lobbying\" && slots[slot.slotid].iscpu && islobbyowner' class=\"player-name select-style\" ng-disabled=\"isPlayerReady()\" ng-options=\"'CPU - ' + (difficulty.displayname | translate) for difficulty in availabledifficulties\" ng-model=\"selectedDifficulty[slot.slotid]\" ng-change=\"updatePlayerData('difficulty', selectedDifficulty[slot.slotid].id, slot.slotid)\">\r\n\t\t\t\t\t</select>\r\n\r\n\t\t\t\t\t<!-- Color selection -->\r\n\t\t\t\t\t<a ng-if='!slots[slot.slotid].editable' href class=\"player-color\" style=\"background: {{ availablecolors[slots[slot.slotid].player.color].color }}\"></a>\r\n\t\t\t\t\t<select ng-if='slots[slot.slotid].editable' ng-disabled=\"isPlayerReady()\" class=\"player-color-select\" ng-model=\"selectedColor[slot.slotid]\" ng-change=\"updatePlayerData('color', selectedColor[slot.slotid], slot.slotid)\" style=\"background: {{ availablecolors[slots[slot.slotid].player.color].color }}\">\r\n\t\t\t\t\t\t<option ng-repeat=\"(id , color) in availablecolors\" ng-disabled=\"!color.available\" value=\"{{color.name}}\" style=\"background: {{ color.color }}\"></option>\r\n\t\t\t\t\t</select>\r\n\t\t\t\t\t\r\n\t\t\t\t\t<!-- Faction selection -->\r\n\t\t\t\t\t<a ng-if='!slots[slot.slotid].editable' href class=\"player-faction\">{{ slots[slot.slotid].player.factionname }}</a>\r\n\t\t\t\t\t<select ng-if='slots[slot.slotid].editable' class=\"player-faction select-style\" ng-disabled=\"isPlayerReady()\" ng-model=\"selectedFaction[slot.slotid]\" ng-options=\"faction.displayname for (id , faction) in availablefactions\" ng-change=\"updatePlayerData('faction', selectedFaction[slot.slotid].name, slot.slotid)\"></select>\r\n\r\n\t\t\t\t\t<a ng-if='state === \"lobbying\" && islobbyowner && slots[slot.slotid].iscpu' href class=\"btn btn-highlight\"  ng-class=\"{linkDisabled: isPlayerReady()}\" ng-click=\"removeCPU(slot.slotid)\"> &#10060; <!--{{ 'GL_RemoveCPU' | translate }}--></a>\r\n\t\t\t\t\t<a ng-if='state === \"lobbying\" && islobbyowner && !slots[slot.slotid].iscpu && !slots[slot.slotid].player.islocaluser' href class=\"btn btn-highlight\"  ng-click=\"kickPlayer(slot.slotid)\">{{ 'GL_Kick' | translate }}</a>\r\n\t\t\t\t\t\r\n\t\t\t\t\t<a ng-if='state === \"lobbying\" && slots[slot.slotid].player.islocaluser && lobbytype.value !== \"offline\"' href ng-class=\"slots[slot.slotid].player.ready ? ['player-ready', 'checked'] : ['player-ready']\" ng-click=\"updatePlayerData('ready', slots[slot.slotid].player.ready ? '0' : '1', slot.slotid)\">\r\n\t\t\t\t\t\t&#x2713;\r\n\t\t\t\t\t</a>\r\n\t\t\t\t\t<a ng-if='state !== \"lobbying\" || !slots[slot.slotid].player.islocaluser && lobbytype.value !== \"offline\"' href ng-class=\"slots[slot.slotid].player.ready ? ['player-ready', 'checked'] : ['player-ready']\">\r\n\t\t\t\t\t\t&#x2713;\r\n\t\t\t\t\t</a>\r\n\t\t\t\t</span>\r\n\r\n\t\t\t</li>\r\n\t\t</div>\r\n\r\n\t</ul>\r\n\r\n\t<div class=\"box-footer noselect\">\r\n\t\t<div id=\"spectator-list\">\r\n\t\t\t<span>{{ 'GL_SpectatorsLabel' | translate }}</span>\r\n\t\t\t<span ng-repeat=\"spectator in spectators\">\r\n\t\t\t\t<a ng-if=\"!islobbyowner || spectator.islocaluser\">{{spectator.name}}</a>\r\n\t\t\t\t<a ng-if=\"islobbyowner && !spectator.islocaluser\" href ng-click=\"kickPlayerBySteamID(spectator.steamid)\" ng-tooltip=\"{{ 'GL_Kick' | translate }}\">{{spectator.name}}</a>\r\n\t\t\t\t{{$last ? '' : ', '}}\r\n\t\t\t\t</span>\r\n\t\t</div>\r\n\t\t<div class=\"left-float\">\r\n\t\t\t<a href id=\"leave-game\" class=\"btn\" ng-click=\"leavelobby()\">{{ 'GL_LeaveLobby' | translate }}</a>\r\n\t\t\t<span ng-show=\"state === 'lobbying' && !match_uuid\">\r\n\t\t\t\t<a ng-if=\"state === 'lobbying'\" href id=\"spectate\" class=\"btn\" ng-click=\"spectate()\">{{ 'GL_Spectate' | translate }}</a>\r\n\t\t\t\t<a ng-if=\"state === 'lobbying' && islobbyowner\" href id=\"invite\" class=\"btn\" ng-click=\"invite()\">{{ 'GL_Invite' | translate }}</a>\r\n\t\t\t</span>\r\n\t\t\t<a href id=\"show-scores\" class=\"btn\" ng-click=\"showScores()\" ng-show=\"state !== 'gamestarted' && match_uuid\">{{ 'GL_Scores' | translate }}</a>\r\n\t\t</div>\r\n\t\t<div class=\"right-float\" ng-show=\"state === 'lobbying' \">\r\n\t\t\t<a ng-if=\"state === 'searchingserver' && islobbyowner\" href id=\"cancel_launch\" class=\"btn\" ng-click=\"cancel_launch()\">{{ 'Dialog_Cancel' | translate }}</a>\r\n\t\t\t<a ng-if=\"state === 'lobbying' && localslotid != undefined && isPlayerReady()\" href id=\"unready\" class=\"btn btn-highlight\" ng-click=\"updatePlayerData('ready', '0', localslotid)\" a-disabled=\"localslotid == undefined || !slots[localslotid].player.ready\">{{ 'GL_Unready' | translate }}</a>\r\n\t\t\t<a ng-if=\"(state !== 'gamestarted' && state !== 'gameended') && islobbyowner\" href id=\"launch\" class=\"btn btn-highlight\" ng-click=\"(isPlayerReady())? launch(): (lobbytype.value !== 'offline' && localslotid)? updatePlayerData('ready', '1', localslotid): launch()\" a-disabled=\"state !== 'lobbying'\">{{ 'GL_Launch' | translate }}</a>\r\n\t\t\t<a ng-if=\"!islobbyowner && state === 'lobbying' && localslotid != undefined\" href id=\"ready\" class=\"btn btn-highlight\" ng-click=\"updatePlayerData('ready', '1', localslotid)\" a-disabled=\"localslotid == undefined || slots[localslotid].player.ready\">{{ 'GL_Ready' | translate }}</a>\r\n\t\t</div>\r\n\t\t<div class=\"right-float\">\r\n\t\t\t<a ng-if=\"state === 'gamestarted' && lobbytype.value !== 'offline'\" href id=\"joingame\" class=\"btn btn-highlight\" ng-click=\"joingame()\">{{ 'GL_JoinGame' | translate }}</a>\r\n\t\t</div>\r\n\t</div>\r\n\r\n</section>\r\n\r\n<section id=\"playerlist\" class=\"content box noselect\" ng-show=\"isShowScores\">\r\n<main>\r\n    <match-result match-uuid=match_uuid></match-result>\r\n\t<br />\r\n\t<a class=\"btn\" href ng-click=\"backToPlayerList()\">Back</a>\r\n</main>\r\n</section>\r\n\r\n<div ng-controller=\"GamelobbyPlayerListController\">\r\n<section id=\"gameinfo\" class=\"box box-right noselect\" ng-controller=\"GamelobbySettingsController\">\r\n\r\n\t<h2 class=\"box-header\">{{ 'GL_GameSettings' | translate }}</h2>\r\n\r\n\t<div class=\"info-container\">\r\n\t<img class=\"map-small\" ng-src=\"{{ minimapsrc }}.vtf\" />\r\n\r\n\t<ul>\r\n\t\t<li ng-if=\"!islobbyowner\"><span class=\"gameinfo-heading\">{{ 'GL_GameMode' | translate }}:</span> <span class=\"gameinfo-text\">{{ mode.name }}</span><!--<span ng-tooltip=\"{{ mode.description }}\">?</span>--></li>\r\n\t\t<li ng-show=\"islobbyowner\"><span class=\"gameinfo-heading\">{{ 'GL_GameMode' | translate }}:</span> <select ng-disabled=\"isPlayerReady()\" class=\"select-style\" ng-model=\"mode\" ng-options=\"mode.name for (id , mode) in availablemodes\" ng-change=\"updateSetting('mode', mode.id)\"></select><span class=\"tooltip-icon\" ng-tooltip=\"{{ mode.description }}\">?</span></li>\r\n\t\t<li ng-if=\"!islobbyowner\"><span class=\"gameinfo-heading\">{{ 'GL_Map' | translate }}:</span> <span class=\"gameinfo-text\">{{ map.mapname }}</span></li>\r\n\t\t<li ng-show=\"islobbyowner\"><span class=\"gameinfo-heading\">{{ 'GL_Map' | translate }}:</span> <select ng-disabled=\"isPlayerReady()\" class=\"select-style\" ng-model=\"map\" ng-options=\"map.displayname for (id , map) in availablemaps\" ng-change=\"updateSetting('map', map.id)\"></select></li>\r\n\t\t<li ng-if=\"!islobbyowner\"><span class=\"gameinfo-heading\">{{ 'GL_Teams' | translate }}:</span> <span class=\"gameinfo-text\">{{ teamsetup.name }}</span></li>\r\n\t\t<li ng-show=\"islobbyowner\"><span class=\"gameinfo-heading\">{{ 'GL_Teams' | translate }}:</span> <select ng-disabled=\"isPlayerReady()\" class=\"select-style\" ng-model=\"teamsetup\" ng-options=\"teamsetup.name for (id , teamsetup) in availableteamsetups\" ng-change=\"updateSetting('teamsetup', teamsetup.id)\"></select></li>\r\n\r\n\t\t<li ng-if=\"!islobbyowner\" ng-repeat=\"(cfid, cf) in customfields\"><span class=\"gameinfo-heading\">{{ cf.name }}:</span> <span class=\"gameinfo-text\">{{ selectedCustomFields[cfid] }}</span></li>\r\n\t\t<li ng-show=\"islobbyowner\" ng-repeat=\"(cfid, cf) in customfields\">\r\n\t\t<span class=\"gameinfo-heading\">{{ cf.name }}:</span> <select ng-disabled=\"isPlayerReady()\" class=\"select-style\" ng-model=\"selectedCustomFields[cfid]\" ng-options=\"cvchoice for cvchoice in cf.values\" ng-change=\"updateCustomField(cfid, selectedCustomFields[cfid])\"></select>\r\n\t\t</li>\r\n\r\n\t\t<li ng-show=\"islobbyowner && lobbytype.value !== 'offline'\"><span class=\"gameinfo-heading\">{{ 'GL_MMPassword' | translate }}:</span>\r\n\t\t\t<input class=\"gameinfo-input\" type=\"password\" maxlength=\"100\" ng-model=\"mm_password\" ng-change=\"setMMPassword(mm_password)\"></input>\r\n\t\t</li>\r\n\t</ul>\r\n\r\n\t</div>\r\n</section>\r\n</div>\r\n\r\n<section id=\"chat\" class=\"chat box box-right\" ng-controller=\"GameLobbyChatController\">\r\n\r\n\t<h2 class=\"box-header noselect\"><span class=\"{{ lobbychat ? 'active' : 'inactive' }}\" ng-click=\"lobbychat = true\">{{ 'GL_LobbyChat' | translate }}</span> <span class=\"disabled\">/</span> <span class=\"{{ lobbychat ? 'inactive' : 'active' }}\" ng-click=\"lobbychat = false\">{{ 'Chat_Global' | translate }}</span></h2>\r\n\r\n\t<span ng-show=\"lobbychat\">\r\n\t\t<chat-lines ng-controller=\"LobbyChatHistoryController as chatCtrl\" chat-service=\"gamelobbymanager\"></chat-lines>\r\n\r\n\t\t<div class=\"chat-controls\" ng-controller=\"LobbySendChatController\" chat-service=\"gamelobbymanager\">\r\n\t\t\t<form ng-submit=\"sendChat()\" class=\"chat-form\"><input type=\"text\" class=\"chat-input\" ng-model=\"text\" placeholder=\"[{{inputlanguage}}]\" /></form>\r\n\t\t\t<a href class=\"chat-send btn\"  ng-click=\"sendChat()\">{{ 'Chat_Send' | translate }}</a>\r\n\t\t</div>\r\n\t</span>\r\n\t<span ng-show=\"!lobbychat\">\r\n\t\t<chat-lines ng-controller=\"LobbyChatHistoryController as chatCtrl\" chat-service=\"chatlobby\"></chat-lines>\r\n\r\n\t\t<div class=\"chat-controls\" ng-controller=\"LobbySendChatController\" chat-service=\"chatlobby\">\r\n\t\t\t<form ng-submit=\"sendChat()\" class=\"chat-form\"><input type=\"text\" class=\"chat-input\" ng-model=\"text\" placeholder=\"[{{inputlanguage}}]\" /></form>\r\n\t\t\t<a href class=\"chat-send btn\"  ng-click=\"sendChat()\">{{ 'Chat_Send' | translate }}</a>\r\n\t\t</div>\r\n\t</span>\r\n</section>\r\n";
-
-/***/ }),
-/* 119 */
-/***/ (function(module, exports) {
-
-module.exports = "<section class=\"content content-menu\" id=\"content-ingame\">\r\n    <main>\r\n        <h1>{{ 'IG_HeadLine' | translate }}</h1>\r\n        <ul class=\"menu submenu\" id=\"submenu-ingame\">\r\n            <li>\r\n                <a href ng-click=\"returntogame()\">\r\n                    {{ 'IG_ReturnToGame' | translate }}\r\n                    <p>{{ 'IG_ReturnToGame_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li ng-if=\"isoffline && beta === 'dev'\">\r\n                <a href=\"#!/LoadGame\">\r\n                    {{ 'LG_LoadMenu' | translate }}\r\n                    <p>{{ 'LG_LoadMenu_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li ng-if=\"isoffline && beta === 'dev'\">\r\n                <a href=\"#!/LoadGame?mode=save\">\r\n                    {{ 'LG_SaveMenu' | translate }}\r\n                    <p>{{ 'LG_SaveMenu_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li>\r\n                <a href ng-click=\"forfeit()\">\r\n                    {{ 'IG_Forfeit' | translate }}\r\n                    <p>{{ 'IG_Forfeit_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n            <li>\r\n                <!-- Different description for when the player is hosting to indicate the server disconnects everybody. -->\r\n                <a ng-if=\"!ishosting\" href ng-click=\"disconnect()\">\r\n                    {{ 'IG_Disconnect' | translate }}\r\n                    <p>{{ 'IG_Disconnect_Desc' | translate }}</p>\r\n                </a>\r\n                <a ng-if=\"ishosting && !isoffline\" href ng-click=\"disconnect()\">\r\n                    {{ 'IG_Disconnect' | translate }}\r\n                    <p>{{ 'IG_DisconnectHost_Desc' | translate }}</p>\r\n                </a>\r\n                <a ng-if=\"ishosting && isoffline\" href ng-click=\"disconnect()\">\r\n                    {{ 'IG_Disconnect' | translate }}\r\n                    <p>{{ 'IG_DisconnectOffline_Desc' | translate }}</p>\r\n                </a>\r\n            </li>\r\n        </ul>\r\n    </main>\r\n</section>\r\n\r\n<span global-chat/>\r\n";
-
-/***/ }),
-/* 120 */
-/***/ (function(module, exports) {
-
 module.exports = "<section class=\"content-full\" id=\"content-profile\">\r\n    <main>\r\n        <match-history steamid=\"matchHistorySteamId\"/>\r\n    </main>\r\n</section>\r\n";
 
 /***/ }),
-/* 121 */
+/* 119 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -87382,38 +90076,33 @@ module.exports = "<section class=\"content-full\" id=\"content-profile\">\r\n   
 /**
  * @ngInject
  */
-function OnRun($templateCache) {
-    $templateCache.put('confirmDisconnect', __webpack_require__(122));
+function OnRun($templateCache, $rootScope, AppSettings) {
+    // For hiding the Workshop parts of the pages, see constants.js
+    $rootScope.workshopEnabled = !!AppSettings.WORKSHOP_ENABLED;
 
-    $templateCache.put('genericMsg', __webpack_require__(3));
-    $templateCache.put('kickMsg', __webpack_require__(123));
-    $templateCache.put('confirmKickMsg', __webpack_require__(124));
-    $templateCache.put('versionMismatch', __webpack_require__(125));
-    $templateCache.put('genericMsg', __webpack_require__(3));
+    $templateCache.put('genericMsg', __webpack_require__(4));
+    $templateCache.put('kickMsg', __webpack_require__(120));
+    $templateCache.put('confirmKickMsg', __webpack_require__(121));
+    $templateCache.put('versionMismatch', __webpack_require__(122));
+    $templateCache.put('genericMsg', __webpack_require__(4));
 }
 
 module.exports = OnRun;
 
 /***/ }),
-/* 122 */
-/***/ (function(module, exports) {
-
-module.exports = "<div>{{ 'IG_DisconnectHostConfirm' | translate}}</div>\r\n<div class=\"ngdialog-buttons\">\r\n\t<a href class=\"btn ngdialog-button\" ng-click=\"closeThisDialog(0)\">{{ 'Dialog_Cancel' | translate }}</a>\r\n\t<a href class=\"btn ngdialog-button\" ng-click=\"closeThisDialog(1)\">{{ 'Dialog_Confirm' | translate }}</a>\r\n</div>";
-
-/***/ }),
-/* 123 */
+/* 120 */
 /***/ (function(module, exports) {
 
 module.exports = "<div>{{ 'GL_Kicked' | translate}}</div>\r\n<div class=\"ngdialog-buttons\">\r\n\t<a href class=\"btn ngdialog-button\" ng-click=\"closeThisDialog()\">{{ 'Dialog_Confirm' | translate }}</a>\r\n</div>";
 
 /***/ }),
-/* 124 */
+/* 121 */
 /***/ (function(module, exports) {
 
 module.exports = "<div>{{ 'GL_ConfirmKickTitle' | translate}}</div>\r\n<div class=\"ngdialog-buttons\">\r\n\t<div>{{ 'GL_ConfirmKick' | translate }}</div>\r\n\t<a href class=\"btn ngdialog-button\" ng-click=\"closeThisDialog(0)\">{{ 'Dialog_Cancel' | translate }}</a>\r\n\t<a href class=\"btn ngdialog-button\" ng-click=\"closeThisDialog(1)\">{{ 'Dialog_Confirm' | translate }}</a>\r\n</div>";
 
 /***/ }),
-/* 125 */
+/* 122 */
 /***/ (function(module, exports) {
 
 module.exports = "<div>{{ 'GL_VersionMismatch' | translate}}</div>\r\n<div class=\"ngdialog-buttons\">\r\n\t<a href class=\"btn ngdialog-button\" ng-click=\"closeThisDialog()\">{{ 'Dialog_Confirm' | translate }}</a>\r\n</div>";

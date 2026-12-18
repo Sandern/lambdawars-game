@@ -126,7 +126,11 @@ def ClientHideTimer(**kwargs):
     panel.visible = False
 @usermessage()
 def ClientChangeTimer(time, **kwargs):
-    panel = GameRules().hudrefs['HudTimer'].Get()
+    # Gamerules without the timer hud, like generating a minimap
+    ref = gamerules.GetHudPanel('HudTimer')
+    if not ref:
+        return
+    panel = ref.Get()
     panel.gametime = True
     panel.time = time
 
@@ -431,6 +435,9 @@ class WarsBaseGameRules(CHL2WarsGameRules):
             playerdata = {
                 'steamid' : steamid,
                 'state' : gp.get('state', ''),
+                'team' : gp.get('team', 0),
+                'iscpu' : bool(gp.get('iscpu', False)),
+                'ownernumber' : gp.get('ownernumber', 0),
             }
             if not steamid:
                 playerdata['playername'] = gp.get('playername', '')

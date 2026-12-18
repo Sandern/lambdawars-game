@@ -1,12 +1,13 @@
 from .lobby import WebLobby
 from .gamelobby import WebGameLobby
-from .settings import WebVideoSettings
+from .settings import WebSettings
 from .savedgames import WebSavedGames
 try:
-    from .workshop import WebWorkshop
+    from .workshop import WebWorkshop, WebWorkshopBrowser
 except ImportError:
     DevMsg(1, 'Update steam api')
     WebWorkshop = None
+    WebWorkshopBrowser = None
 
 from srcbase import KeyValues
 from cef import WebView, jsbind, NT_ONLYFILEPROT
@@ -98,10 +99,11 @@ class CefMainMenu(WebView, MainMenuPersonaStateChangeCallback, GameLobbyJoinRequ
         
         self.components.append(self.chatlobby)
         self.components.append(self.gamelobby)
-        self.components.append(WebVideoSettings(self))
+        self.components.append(WebSettings(self))
         self.components.append(WebSavedGames(self))
         if WebWorkshop:
             self.components.append(WebWorkshop(self))
+            self.components.append(WebWorkshopBrowser(self))
         
         steam_serversconnected.connect(self.OnSteamServersConnected)
         steam_serversdisconnected.connect(self.OnSteamServersDisconnected)
@@ -329,6 +331,13 @@ class CefMainMenu(WebView, MainMenuPersonaStateChangeCallback, GameLobbyJoinRequ
         else:
             # Make sure the regular main menu view is shown
             self.AngularJsBroadcast('user:ingame', [False, False, False])
+
+            # Back from generating a minimap: the publish page shows it for approval
+            if WebWorkshop:
+                from .workshop import minimapgen
+                mapname = minimapgen.TakeReturnMap()
+                if mapname:
+                    self.AngularJsBroadcast('workshop:minimapgenerated', [mapname])
       
     def OnGameUIHidden(self):
         """ Called when the gameui is being hidden. """

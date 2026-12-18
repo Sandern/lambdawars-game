@@ -47,6 +47,10 @@ function AppController($scope, $location, gameservice, gamelobbymanager, chatlob
         gameservice.usersteamid = steamid;
     });
     
+    $scope.$on('user:name', function(event, playername) {
+        $scope.playername = playername;
+    });
+    
     $scope.$on('user:inputlanguage', function(event, localename) {
         $scope.inputlanguage = localename;
     });
@@ -69,6 +73,12 @@ function AppController($scope, $location, gameservice, gamelobbymanager, chatlob
                 }
             }
         }
+    });
+
+    // Back from generating the minimap of a map: the publish page shows it for approval.
+    // The time makes it a new route, so the page loads again when it is already shown.
+    $scope.$on('workshop:minimapgenerated', function(event, mapname) {
+        $location.url('/WorkshopPublish?map=' + encodeURIComponent(mapname) + '&minimap=1&t=' + Date.now());
     });
     
     $scope.$on('menu:host_numplayers', function(event, numplayers) {

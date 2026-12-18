@@ -13,19 +13,9 @@ function OnConfig($locationProvider, $compileProvider, $translateProvider, $rout
         resolve: {
         }
     })
+    // V6 has no separate online page: the lobby browser is the online page
     .when('/Multiplayer', {
-        template: require('../views/multiplayer.html'),
-        controller: 'MultiplayerController',
-        resolve: {
-            testGameLobbyActive: ['$q', '$location', 'gamelobbymanager', function($q, $location, gamelobbymanager) {
-                var deferred = $q.defer();
-                deferred.resolve();
-                if (gamelobbymanager.state !== 'none') {
-                    $location.path('/Gamelobby');
-                }
-                return deferred.promise;
-            }]
-        }
+        redirectTo: '/OnlineGames'
     })
     .when('/Singleplayer', {
         template: require('../views/singleplayer.html'),
@@ -52,6 +42,12 @@ function OnConfig($locationProvider, $compileProvider, $translateProvider, $rout
         }
     })
     .when('/Workshop', {
+        template: require('../views/workshop-browse.html'),
+        controller: 'WorkshopBrowseController',
+        resolve: {
+        }
+    })
+    .when('/WorkshopPublish', {
         template: require('../views/workshop.html'),
         controller: 'WorkshopController',
         resolve: {

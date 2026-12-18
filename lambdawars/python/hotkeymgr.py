@@ -159,7 +159,11 @@ class GridHotkeySystem(BaseHotkeySystem):
         return abiinfo, unitinfo
             
     def GetHotkeyForAbility(self, abiinfo, slot):
-        return self.gridhotkeys_slot_to_char[slot]
+        """ The key of the grid place, as bound in the key settings, else the letter of the place. """
+        char = self.gridhotkeys_slot_to_char.get(slot)
+        if not char:
+            return None
+        return engine.Key_LookupBinding('+hotkey_%s' % (char)) or char
         
 class SemanticHotkeySystem(BaseHotkeySystem):
     def __init__(self):
