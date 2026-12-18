@@ -421,12 +421,6 @@ class UnitBaseShared(object):
         self.BuildAttributeProperties()
            
     if isclient:
-        def OnDataChanged(self, type):
-            super().OnDataChanged(type)
-            
-            if type == DATA_UPDATE_CREATED:
-                self.OnDataUpdateCreated()
-                    
         def OnDataUpdateCreated(self):
             """ Convenient method for doing something on being created.
                 At this point most of the initially data is valid on 

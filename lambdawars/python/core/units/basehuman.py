@@ -132,12 +132,9 @@ class UnitBaseCombatHuman(BaseClass):
         super().UpdateTranslateActivityMap()
             
     if isclient:
-        def OnDataChanged(self, type):
-            super().OnDataChanged(type)
-            
-            if self.oldmounted != self.mounted:
-                self.UpdateTranslateActivityMap()
-                self.oldmounted = self.mounted
+        def OnMountedChanged(self):
+            """Update activity map when client receives a mounted state change."""
+            self.UpdateTranslateActivityMap()
             
     if isserver:
         def OnChangeOwnerNumber(self, oldownernumber):
@@ -201,10 +198,8 @@ class UnitBaseCombatHuman(BaseClass):
         animstate.miscnooverride = True
         animstate.miscplaybackrate = 1.0
     
-    oldmounted = False
-    
     #: Indicates if this unit is mounting a turret (networked bool).
-    mounted = BooleanField(value=False, networked=True)
+    mounted = BooleanField(value=False, networked=True, clientchangecallback='OnMountedChanged')
     #: Indicates if this unit is garrisoned inside a building (networked bool).
     garrisoned = BooleanField(value=False, networked=True)
 

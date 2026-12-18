@@ -14,7 +14,7 @@ from entities import entity, FOWFLAG_BUILDINGS_NEUTRAL_MASK, FOWFLAG_ALL_MASK
 if isserver:
     from entities import CFuncUnit as BaseClass
 else:
-    from entities import C_FuncUnit as BaseClass
+    from entities import C_FuncUnit as BaseClass, DATA_UPDATE_CREATED
 
 class FuncBaseSimple(UnitBaseShared, BaseClass):
     """Base class for simple brush-based units.
@@ -28,6 +28,12 @@ class FuncBaseSimple(UnitBaseShared, BaseClass):
         if isserver:
             self.SetThink( self.BuildThink )
             self.SetNextThink( gpGlobals.curtime )
+
+    if isclient:
+        def OnDataChanged(self, type):
+            super().OnDataChanged(type)
+            if type == DATA_UPDATE_CREATED:
+                self.OnDataUpdateCreated()
 
     # TODO: Make this nice
     BS_PRECONSTRUCTION = 0
