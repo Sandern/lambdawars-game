@@ -16,15 +16,15 @@ if isserver:
     from entities import (CPhysicsProp, FClassnameIs, PropBreakablePrecacheAll, ClearMultiDamage, CTakeDamageInfo,
                           CalculateMeleeDamageForce, ApplyMultiDamage, AddMultiDamage, RadiusDamage, CLASS_NONE,
                           CreateEntityByName, D_HT, ImpulseScale, SpawnBlood)
-    from utils import (UTIL_PrecacheOther, UTIL_SetOrigin, UTIL_SetSize, 
+    from utils import (UTIL_PrecacheOther, UTIL_SetOrigin, UTIL_SetSize,
                        UTIL_ImpactTrace, UTIL_Remove, trace_t, UTIL_TraceLine, UTIL_PointContents)
     from te import CEffectData, DispatchEffect
     from gameinterface import ConVar, PrecacheMaterial
     from unit_helper import BaseAnimEventHandler, EmitSoundAnimEventHandler
-    
+
 if isserver:
     hunter_cheap_explosions = ConVar("hunter_cheap_explosions", "1")
-    
+
     s_szHunterFlechetteBubbles = "HunterFlechetteBubbles"
     s_szHunterFlechetteSeekThink = "HunterFlechetteSeekThink"
     s_szHunterFlechetteDangerSoundThink = "HunterFlechetteDangerSoundThink"
@@ -53,7 +53,7 @@ if isserver:
     NUM_FLECHETTE_VOLLEY_ON_FOLLOW = 4
 
     HUNTER_SIEGE_MAX_DIST_MODIFIER = 2.0
-    
+
     def ApplyChargeDamage(hunter, pTarget, flDamage):
         """ Purpose: Calculate & apply damage & force for a charge to a target.
             Done outside of the hunter because we need to do this inside a trace filter. """
@@ -94,7 +94,7 @@ if isserver:
             else:
                 DispatchParticleEffect("hunter_flechette_trail", PATTACH_ABSORIGIN_FOLLOW, self)
             return True
-        
+
         def Precache(self):
             super().Precache()
 
@@ -110,35 +110,35 @@ if isserver:
             PrecacheParticleSystem("hunter_flechette_trail")
             PrecacheParticleSystem("hunter_projectile_explosion_1")
             PrecacheParticleSystem("hunter_particle_splash")
-            
+
         def Spawn(self):
             super().Spawn()
 
             # Make us glow until we've hit the wall
             self.skin = 1
-            
+
         def SetTargetAndFire(self, *args, **kwargs):
             super().SetTargetAndFire(*args, **kwargs)
-            
+
             self.CreateSprites(False)
-            
+
         def Activate(self):
             super().Activate()
             self.SetupGlobalModelData()
-            
+
         def SetupGlobalModelData(self):
             global s_nHunterFlechetteImpact, s_nFlechetteFuseAttach
             if s_nHunterFlechetteImpact == -2:
                 s_nHunterFlechetteImpact = self.LookupSequence("impact")
                 s_nFlechetteFuseAttach = self.LookupAttachment("attach_fuse")
-            
+
         s_nImpactCount = 0
-        
+
         def StickTo(self, pOther, tr):
             self.EmitSound( "NPC_Hunter.FlechetteHitWorld" )
 
             self.SetMoveType( MOVETYPE_NONE )
-            
+
             if not pOther.IsWorld():
                 self.SetParent(pOther)
                 self.SetSolid(SOLID_NONE)
@@ -157,7 +157,7 @@ if isserver:
             #data.m_vNormal = vForward
             #data.m_nEntIndex = 0
             #DispatchEffect( "BoltImpact", data )
-            
+
             vecVelocity = self.GetAbsVelocity()
             bAttachedToBuster = False #StriderBuster_OnFlechetteAttach( pOther, vecVelocity )
 
@@ -183,7 +183,7 @@ if isserver:
             self.s_nImpactCount += 1
             if self.s_nImpactCount & 0x01:
                 UTIL_ImpactTrace(tr, DMG_BULLET)
-                
+
                 # Shoot some sparks
                 # TODO
                 #if UTIL_PointContents(self.GetAbsOrigin()) != CONTENTS_WATER:
@@ -223,7 +223,7 @@ if isserver:
                 # Keep going through breakable glass.
                 if pOther.GetCollisionGroup() == COLLISION_GROUP_BREAKABLE_GLASS:
                      return
-                     
+
                 self.SetAbsVelocity(Vector(0, 0, 0))
 
                 # play body "thwack" sound
@@ -252,12 +252,12 @@ if isserver:
                     
                         #DispatchEffect( "BoltImpact", data )'''
 
-                if ( ((pOther.GetMoveType() == MOVETYPE_VPHYSICS) or (pOther.GetMoveType() == MOVETYPE_PUSH)) and 
+                if ( ((pOther.GetMoveType() == MOVETYPE_VPHYSICS) or (pOther.GetMoveType() == MOVETYPE_PUSH)) and
                     ((pOther.health > 0) or (pOther.takedamage == DAMAGE_EVENTS_ONLY)) ):
                     #pProp = dynamic_cast<CPhysicsProp *>( pOther )
                     #if pProp:
                     #    pProp.SetInteraction( PROPINTER_PHYSGUN_NOTIFY_CHILDREN )
-                
+
                     # We hit a physics object that survived the impact. Stick to it.
                     self.StickTo(pOther, tr)
                 else:
@@ -290,7 +290,7 @@ if isserver:
                 return
 
             UTIL_BubbleTrail(self.GetAbsOrigin() - self.GetAbsVelocity() * 0.1, self.GetAbsOrigin(), 5)
-            
+
         def Shoot(self, vecVelocity, bBrightFX):
             self.vecshootposition = self.GetAbsOrigin()
 
@@ -313,18 +313,18 @@ if isserver:
             self.Explode()
 
         s_nExplosionCount = 0
-        
+
         def ProjectileThink(self):
             self.UpdateLastKnowOrigin()
             origin = self.GetAbsOrigin()
             dir = self.lastorigin - origin
             dist = VectorNormalize(dir)
-            
+
             traveldist = self.velocity * self.thinkfreq
             if dist < traveldist:
                 traveldist = dist
             self.SetAbsOrigin(origin + (dir * traveldist))
-            
+
             angles = QAngle()
             VectorAngles(dir, Vector(0, 0, 1), angles)
             self.SetAbsAngles(angles)
@@ -343,7 +343,7 @@ if isserver:
                 return
 
             self.SetNextThink(gpGlobals.curtime + self.thinkfreq)
-        
+
         def Explode(self):
             self.SetSolid( SOLID_NONE )
 
@@ -351,7 +351,7 @@ if isserver:
             self.takedamage = DAMAGE_NO
 
             self.EmitSound( "NPC_Hunter.FlechetteExplode" )
-            
+
             # Move the explosion effect to the tip to reduce intersection with the world.
             vecFuse = Vector()
             self.GetAttachment( s_nFlechetteFuseAttach, vecFuse )
@@ -359,11 +359,11 @@ if isserver:
             DispatchParticleEffect("hunter_particle_splash", vecFuse, self.GetAbsAngles(), None)
 
             nDamageType = DMG_DISSOLVE
-            
+
             owner = self.GetOwnerEntity()
-            
+
             explodedamage = self.damage
-            
+
             # Perf optimization - only every other explosion makes a physics force. self is
             # hardly noticeable since flechettes usually explode in clumps.
             self.s_nExplosionCount += 1
@@ -376,7 +376,7 @@ if isserver:
 
                 #ClearMultiDamage()
                 #VectorNormalize(vecNormalizedVel)
-                
+
                 dmginfo = CTakeDamageInfo(self, owner, explodedamage, DMG_DISSOLVE | DMG_NEVERGIB)
                 dmginfo.attributes = owner.attributes if owner else None
                 #CalculateMeleeDamageForce(dmginfo, vecNormalizedVel, origin, 0.7)
@@ -390,12 +390,12 @@ if isserver:
                 dmginfo = CTakeDamageInfo(self, owner, explodedamage, nDamageType)
                 dmginfo.attributes = owner.attributes if owner else None
                 RadiusDamage(dmginfo, self.GetAbsOrigin(), self.exploderadius, CLASS_NONE, None)
-                        
+
             self.AddEffects(EF_NODRAW)
 
             self.SetThink(self.SUB_Remove)
             self.SetNextThink(gpGlobals.curtime + 0.1)
-            
+
         modelname = "models/weapons/hunter_flechette.mdl"
         damage = 4.0
         #explodedamage = 12.0
@@ -407,7 +407,7 @@ class UnitHunter(BaseClass):
     if isserver:
         def Precache(self):
             super().Precache()
-        
+
             PropBreakablePrecacheAll("models/hunter.mdl")
 
             self.PrecacheScriptSound( "NPC_Hunter.Idle" )
@@ -447,7 +447,7 @@ class UnitHunter(BaseClass):
             #PrecacheInstancedScene( "scenes/npc/hunter/hunter_pain.vcd" )
             #PrecacheInstancedScene( "scenes/npc/hunter/hunter_eyedarts_top.vcd" )
             #PrecacheInstancedScene( "scenes/npc/hunter/hunter_eyedarts_bottom.vcd" )
-            
+
             PrecacheMaterial( "effects/water_highlight" )
 
             UTIL_PrecacheOther( "hunter_flechette" )
@@ -455,26 +455,26 @@ class UnitHunter(BaseClass):
 
     def Spawn(self):
         super().Spawn()
-        
+
         self.SetBloodColor(DONT_BLEED)
 
     if isclient:
         bleedingfx = None
-        
+
         def OnDataChanged(self, type):
             super().OnDataChanged(type)
-            
+
             # Start bleeding at 30% health.
             if (self.health <= self.maxhealth * 0.3):
                 self.StartBleeding()
             else:
                 self.StopBleeding()
-        
+
         def StartBleeding(self):
             if self.isbleeding:
                 return
             self.isbleeding = True
-            
+
             prop = self.ParticleProp()
 
             # Start gushing blood from our... anus or something.
@@ -484,32 +484,32 @@ class UnitHunter(BaseClass):
 
             # Emit spurts of our blood
             self.SetNextClientThink(gpGlobals.curtime + 0.1)
-           
+
         def StopBleeding(self):
             if not self.isbleeding:
                 return
-                
+
             prop = self.ParticleProp()
             if self.bleedingfx:
                 prop.StopEmission(self.bleedingfx)
                 self.bleedingfx = None
-                
+
             #StopParticleEffect(self, 'blood_drip_synth_01')
             #StopParticleEffects(self)
             self.isbleeding = False
-            
+
         def ClientThink(self):
             """ Our health is low. Show damage effects. """
             if not self.isbleeding:
                 return
-                
+
             prop = self.ParticleProp()
-                
+
             # Spurt blood from random points on the hunter's head.
             vecOrigin = Vector()
             angDir = QAngle()
             self.GetAttachment(self.animstate.headcenterattachment, vecOrigin, angDir)
-            
+
             vecDir = RandomVector( -1, 1 )
             VectorNormalize( vecDir )
             VectorAngles( vecDir, Vector( 0, 0, 1 ), angDir )
@@ -523,7 +523,7 @@ class UnitHunter(BaseClass):
 
     def DoMuzzleFlash(self, nAttachment):
         super().DoMuzzleFlash()
-        
+
         DispatchParticleEffect("hunter_muzzle_flash", PATTACH_POINT_FOLLOW, self, nAttachment)
 
         # Dispatch the elight
@@ -655,12 +655,12 @@ class UnitHunter(BaseClass):
         #    flechette.SetSeekTarget( pTargetEntity )
 
         #if nShotNum == 1 and pTargetEntity.Classify() == CLASS_PLAYER_ALLY_VITAL:
-            # Make this person afraid and react to ME, not to the flechettes. 
+            # Make this person afraid and react to ME, not to the flechettes.
             # Otherwise they could be scared into running towards the hunter.
             #CSoundEnt.InsertSound( SOUND_DANGER|SOUND_CONTEXT_REACT_TO_SOURCE|SOUND_CONTEXT_EXCLUDE_COMBINE, pTargetEntity.EyePosition(), 180.0f, 2.0f, this )
 
         return bClamped
-        
+
     def ChargeDamage(self, target):
         if not target:
             return
@@ -673,28 +673,28 @@ class UnitHunter(BaseClass):
             # Vector	dir = target.WorldSpaceCenter() - self.WorldSpaceCenter()
             # VectorNormalize( dir )
             # dir.z = 0.0
-            
+
             # Vector vecNewVelocity = dir * 250.0
             # vecNewVelocity[2] += 128.0
             # target.SetAbsVelocity( vecNewVelocity )
 
             # color32 red = {128,0,0,128}
             # UTIL_ScreenFade( target, red, 1.0, 0.1f, FFADE_IN )
-        
+
         # Damage
         #flDamage = random.randrange(120, 400, 40)
         flDamage = 600
-        
+
         # If it's being held by the player, break that bond
         #Pickup_ForcePlayerToDropThisObject( target )
 
         # Calculate the physics force
-        ApplyChargeDamage(self, target, flDamage) 
-        
+        ApplyChargeDamage(self, target, flDamage)
+
         # Stun target if still alive
         if target and target.IsUnit() and target.IsAlive():
             StunnedEffectInfo.CreateAndApply(target, attacker=self, duration=3)
-        
+
     def HandleChargeImpact(self, vecImpact, hitentity):
         """ Handles the guard charging into something. Returns 0 on no impact, 1 on world and 2 on entity. """
         # Cause a shock wave from this point which will disrupt nearby physics objects
@@ -722,9 +722,9 @@ class UnitHunter(BaseClass):
 
                 #if not self.IsPlayingGesture( self.ACT_ANTLIONGUARD_CHARGE_HIT ):
                 #    self.DoAnimation( self.ANIM_GESTURE, self.ACT_ANTLIONGUARD_CHARGE_HIT )
-                
+
                 self.ChargeDamage( hitentity )
-                
+
                 hitentity.ApplyAbsVelocityImpulse( ( self.BodyDirection2D() * 400 ) + Vector( 0, 0, 200 ) )
 
                 if not hitentity.IsAlive():# and self.enemy == hitentity:
@@ -732,9 +732,9 @@ class UnitHunter(BaseClass):
 
                 # We've hit something, so clear our miss count
                 self.chargemisses = 0
-                
+
                 self.chargehitunits.add(hitentity)
-                
+
             isbuilding = hitentity.IsUnit() and getattr(hitentity, 'isbuilding', False)
             if not isbuilding:
                 return 0 # Keep running, don't crash
@@ -751,19 +751,19 @@ class UnitHunter(BaseClass):
                 #if ( pPhysics.GetGameFlags() & FVPHYSICS_PLAYER_HELD )
                 #    Pickup_ForcePlayerToDropThisObject( hitentity )
                 #    return False
-                    
+
                 if not pPhysics.IsMoveable() or pPhysics.GetMass() > self.VPhysicsGetObject().GetMass() * 0.5:
                     return 1
 
         return 0
-        
+
     if isserver:
         __firetimeout = 0.25
-        
+
         def StartRangeAttack(self, enemy):
             if (gpGlobals.curtime - self.nextattacktime) > self.__firetimeout:
                 self.nextattacktime = gpGlobals.curtime - 0.001
-        
+
             while self.nextattacktime < gpGlobals.curtime:
                 attackinfo = self.unitinfo.AttackRange
                 self.flechettesqueued = 1
@@ -777,44 +777,42 @@ class UnitHunter(BaseClass):
                 self.DoAnimation(self.ANIM_RANGE_ATTACK1)
             return False
         wasincombat = None
+        _next_combat_check = 0.0
+
         def UnitThink(self):
             super().UnitThink()
-                
-            isincombat = self.IsInCombat()
-            attackinfo = self.unitinfo.AttackRange
-            if isincombat != self.wasincombat:
-                self.wasincombat = isincombat
-                if not isincombat and self.currentburst < attackinfo.minburst:
-                    self.currentburst = random.randint(attackinfo.minburst, attackinfo.maxburst)
-                    #self.nextattacktime = gpGlobals.curtime + random.uniform(attackinfo.minresttime, attackinfo.maxresttime)
+
+            if gpGlobals.curtime >= self._next_combat_check:
+                self._next_combat_check = gpGlobals.curtime + 0.5
+                isincombat = self.IsInCombat()
+                attackinfo = self.unitinfo.AttackRange
+                if isincombat != self.wasincombat:
+                    self.wasincombat = isincombat
+                    if not isincombat and self.currentburst < attackinfo.minburst:
+                        self.currentburst = random.randint(attackinfo.minburst, attackinfo.maxburst)
+
         def IsInCombat(self):
             """ Tests if this unit is considered as being in combat. """
             attackinfo = self.unitinfo.AttackRange
             outofcombattime = random.uniform(attackinfo.minresttime, attackinfo.maxresttime)
-                
+
             # Should have taken damage any time soon
             if self.enemy or gpGlobals.curtime - self.lasttakedamage < outofcombattime:
                 return True
-                            
-            # Nearby "others" shouldn't be engaging enemies
-            others = self.senses.GetOthers()
-            for other in others:
-                if other and (other.enemy or gpGlobals.curtime - other.lasttakedamage < outofcombattime):
-                    return True
-                        
+
             return False
     else:
         def StartRangeAttack(self, enemy):
             self.DoAnimation(self.ANIM_RANGE_ATTACK1)
             return False
-        
+
     if isserver:
         def StartMeleeAttack(self, enemy):
             # Do melee damage
-            self.MeleeAttack(self.unitinfo.AttackMelee.maxrange, self.unitinfo.AttackMelee.damage, QAngle(20.0, 0.0, -12.0), Vector(-250.0, 1.0, 1.0)) 
-                
+            self.MeleeAttack(self.unitinfo.AttackMelee.maxrange, self.unitinfo.AttackMelee.damage, QAngle(20.0, 0.0, -12.0), Vector(-250.0, 1.0, 1.0))
+
             return super().StartMeleeAttack(enemy)
-    
+
     def MeleeAttack(self, distance, damage, viewpunch, shove):
         enthurt = self.CheckTraceHullAttack( distance, -Vector(16,16,32), Vector(16,16,32), damage, self.unitinfo.AttackMelee.damagetype, 5.0 )
         if enthurt != None:     # hitted something
@@ -822,30 +820,30 @@ class UnitHunter(BaseClass):
             self.EmitSound( "NPC_Hunter.MeleeHit" )
             self.EmitSound( "NPC_Hunter.TackleHit" )
             SpawnBlood(enthurt.GetAbsOrigin(), Vector(0,0,1), enthurt.BloodColor(), damage)
-        
+
     animconfig = UnitAnimConfig(
         maxbodyyawdegrees=60.0,
         leganimtype=LegAnimType_t.LEGANIM_8WAY,
         useaimsequences=False,
     )
-    
+
     class AnimStateClass(BaseClass.AnimStateClass):
         def OnNewModel(self):
             super().OnNewModel()
-            
+
             outer = self.outer
             studiohdr = outer.GetModelPtr()
-            
+
             self.bodyyaw = outer.LookupPoseParameter("body_yaw")
             self.bodypitch = outer.LookupPoseParameter("body_pitch")
-            
+
             self.aimyaw = outer.LookupPoseParameter("aim_yaw")
             self.aimpitch = outer.LookupPoseParameter("aim_pitch")
-            
+
             self.topgunattachment = outer.LookupAttachment( "top_eye" )
             self.bottomgunattachment = outer.LookupAttachment( "bottom_eye" )
             self.staggeryawposeparam = outer.LookupAttachment( "stagger_yaw" )
-        
+
             self.headcenterattachment = outer.LookupAttachment( "head_center" )
             self.headbottomattachment = outer.LookupAttachment( "head_radius_measure" )
 
@@ -855,7 +853,7 @@ class UnitHunter(BaseClass):
             outer.GetAttachment( self.headcenterattachment, vecHeadCenter )
             outer.GetAttachment( self.headbottomattachment, vecHeadBottom )
             self.headradius = ( vecHeadCenter - vecHeadBottom ).Length()
-            
+
             self.SetOuterPoseParameter(self.aimpitch, 0)
             self.SetOuterPoseParameter(self.aimyaw, 0)
 
@@ -863,17 +861,17 @@ class UnitHunter(BaseClass):
             if specificactivity == self.outer.ACT_HUNTER_CHARGE_START or specificactivity == self.outer.ACT_HUNTER_CHARGE_RUN:
                 return self.outer.ACT_HUNTER_CHARGE_RUN
             return super().OnEndSpecificActivity(specificactivity)
-            
+
         topgunattachment = -1
         bottomgunattachment = -1
         staggeryawposeparam = -1
-            
+
     # Ability sounds
     abilitysounds = {
         'attackmove' : 'ability_comb_hunter_attackmove',
         'holdposition' : 'ability_comb_hunter_holdposition',
     }
-            
+
     # Activity list
     activitylist = list(BaseClass.activitylist)
     activitylist.extend( [
@@ -902,15 +900,15 @@ class UnitHunter(BaseClass):
         'ACT_HUNTER_FLINCH_E',
         'ACT_HUNTER_FLINCH_W',
     ] )
-            
+
     # Activity translation table
     acttables = dict(BaseClass.acttables)
-    acttables.update({ 
+    acttables.update({
         'default' : {
             Activity.ACT_MP_JUMP_FLOAT : Activity.ACT_GLIDE,
         }
     })
-            
+
     # Events
     events = dict(BaseClass.events)
     events.update({
@@ -919,7 +917,7 @@ class UnitHunter(BaseClass):
         'ANIM_CRASHCHARGE' : EventHandlerAnimation('ACT_HUNTER_CHARGE_CRASH'),
         'AE_BEING_JUMP' : EventHandlerAnimation(Activity.ACT_JUMP),
     })
-            
+
     if isserver:
         # Anim events
         aetable = {
@@ -927,7 +925,7 @@ class UnitHunter(BaseClass):
             'AE_HUNTER_FOOTSTEP_RIGHT' : EmitSoundAnimEventHandler('NPC_Hunter.Footstep'),
             'AE_HUNTER_FOOTSTEP_BACK' : EmitSoundAnimEventHandler('NPC_Hunter.BackFootstep'),
             'AE_HUNTER_MELEE_ANNOUNCE' : EmitSoundAnimEventHandler('NPC_Hunter.MeleeAnnounce'),
-            
+
             'AE_HUNTER_MELEE_ATTACK_LEFT' : BaseAnimEventHandler(),
             'AE_HUNTER_MELEE_ATTACK_RIGHT' : BaseAnimEventHandler(),
             'AE_HUNTER_DIE' : None,
@@ -935,10 +933,10 @@ class UnitHunter(BaseClass):
             'AE_HUNTER_START_EXPRESSION' : BaseAnimEventHandler(),
             'AE_HUNTER_END_EXPRESSION' : BaseAnimEventHandler(),
         }
-        
+
     attackmelee1act = 'ACT_HUNTER_MELEE_ATTACK1_VS_PLAYER'
     attackrange1act = Activity.ACT_RANGE_ATTACK2
-        
+
     topmuzzle = False
     flechettesqueued = 0
     flechettedelay = 0.1
@@ -947,14 +945,14 @@ class UnitHunter(BaseClass):
     canshootmove = False
     chargemisses = 0
     isbleeding = False
-    
+
     volleysize = 8
     flechettespeed = 2000
 
     barsoffsetz = 32.0
-    
+
     customeyeoffset = Vector(-7.424252, -1.865250, 68.108299)
-    
+
 '''
 class HunterFlechetteAttributeInfo(AttributeInfo):
     name = 'flechette'
@@ -1012,12 +1010,12 @@ class CombineHunterInfo(UnitInfo):
         9 : 'holdposition',
         10 : 'patrol',
     }
-    
+
     class AttackMelee(UnitInfo.AttackMelee):
         damage = 100
         damagetype = DMG_SLASH
         attackspeed = 1.5
-    
+
     class AttackRange(UnitInfo.AttackRange):
         damage = 16
         cone = 0.99
