@@ -274,23 +274,9 @@ class UnitCombineSniper(UnitCombine):
 @entity('unit_combineheavy', networked=True)
 class UnitCombineHeavy(UnitCombine):
     canshootmove = False
-    regenerationtime = 0
     effecttime = 0
     soundtime = 0
-    regeneration = False
-    def UnitThink(self):
-        super().UnitThink()
-        if self.health < self.maxhealth and self.energy > 0 and self.regeneration:
-            self.Regeneration()
-    def Regeneration(self):
-        while self.regenerationtime < gpGlobals.curtime:
-            if not self.energy >= self.unitinfo.regenerationamount: 
-                return
-            if hasattr(self, 'EFFECT_DOHEAL'):
-                self.DoAnimation(self.EFFECT_DOHEAL)
-            self.regenerationtime = self.unitinfo.regenerationtime + gpGlobals.curtime
-            self.health = min(self.health+regenerationamount, self.maxhealth) 
-            self.TakeEnergy(energy)
+
     def ScaleDamageToAttributes(self, dmginfo, my_attributes):
         dmg_info = super().ScaleDamageToAttributes(dmginfo, my_attributes)
         olddmg = dmg_info.GetDamage()
@@ -539,8 +525,6 @@ class CombineHeavyInfo(CombineSharedInfo):
     modelname = 'models/combine_heavy.mdl'
     coef = 0.25
     energyforarmor = 20 
-    regenerationamount = 10
-    regenerationtime = 2
     abilities = {
         #7: 'mountturret',
         0: 'stungrenade',

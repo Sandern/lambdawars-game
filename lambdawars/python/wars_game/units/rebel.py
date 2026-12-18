@@ -557,21 +557,17 @@ class RebelAR2Info(RebelInfo):
     image_name = 'vgui/rebels/units/unit_rebel_ar2'
 
 
-class RebelTauInfo(RebelInfo):
+class RebelTauInfo(RebelShared):
     name = 'unit_rebel_tau'
     displayname = '#RebTau_Name'
     description = '#RebTau_Description'
-    cls_name = 'unit_rebel'
     buildtime = 25.0
     maxspeed = 200
     health = 200
     viewdistance = 896
-    scale = 1.0
     costs = [[('requisition', 50), ('scrap', 40)], [('kills', 2)]]
-    # accuracy = 5.0
     population = 2
     modelname = 'models/rebel_tau.mdl'
-    # techrequirements = ['build_reb_techcenter']
     selectionpriority = 4
     weapons = ['weapon_tau']
     abilities = {
@@ -584,30 +580,26 @@ class RebelTauInfo(RebelInfo):
     }
     sensedistance = 1152.0
     attributes = ['heavy']
-    hpupgrades = []
     image_name = 'vgui/rebels/units/unit_rebel_tau'
     infest_zombietype = ''
 
 
-class RebelHeavyInfo(RebelInfo):
+class RebelHeavyInfo(RebelShared):
     name = 'unit_rebel_heavy'
     displayname = '#RebHeavy_Name'
     description = '#RebHeavy_Description'
-    cls_name = 'unit_rebel'
     buildtime = 28.0
     maxspeed = 170
     health = 320
     viewdistance = 896
     scale = 1.10
     costs = [[('requisition', 60), ('scrap', 25)], [('kills', 2)]]
-    # accuracy = 0.625
     population = 2
     modelname = 'models/rebel_heavy.mdl'
     techrequirements = ['build_reb_techcenter']
     weapons = ['weapon_rebel_heavy_gun']
     abilities = {
         0: 'smokegrenade',
-        # 1: 'rebel_grenade_upgrade',
         7: 'mountturret',
         8: 'attackmove',
         9: 'holdposition',
@@ -616,7 +608,6 @@ class RebelHeavyInfo(RebelInfo):
     }
     sensedistance = 1024.0
     attributes = ['heavy']
-    hpupgrades = []
     image_name = 'vgui/rebels/units/unit_rebel_heavy'
     infest_zombietype = ''
 
@@ -1289,11 +1280,12 @@ class OverrunRebelMedicSmg1Info(RebelMedicSmg1Info):
 
 class OverrunRebelTauInfo(RebelTauInfo):
     name = 'overrun_unit_rebel_tau'
+    hidden = True
+    tier = 0
     costs = [('kills', 20)]
     techrequirements = ['or_tier3_research']
     abilities = {
         0: 'overrun_tau_alt_fire',
-        # 1: 'rebel_grenade_upgrade',
         7: 'mountturret',
         8: 'attackmove',
         9: 'holdposition',
@@ -1312,11 +1304,11 @@ class OverrunRebelW1886Info(RebelW1886Info):
 
 class OverrunRebelHeavyInfo(RebelHeavyInfo):
     name = 'overrun_unit_rebel_heavy'
+    hidden = True
+    tier = 0
     costs = [('kills', 25)]
     techrequirements = ['or_tier3_research']
     abilities = {
-        # 0: 'smokegrenade',
-        # 1: 'rebel_grenade_upgrade',
         7: 'mountturret',
         8: 'attackmove',
         9: 'holdposition',
