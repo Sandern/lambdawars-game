@@ -51,11 +51,11 @@ class MetroPoliceShield(BaseClassShield):
 
 
 @entity('unit_metropolice', networked=True)
-class UnitMetroPolice(BaseClass):    
+class UnitMetroPolice(BaseClass):
     """ Combine metro police. """
     def Spawn(self):
         super().Spawn()
-        
+
         self.animstate.usecombatstate = True
 
         if isserver:
@@ -81,21 +81,29 @@ class UnitMetroPolice(BaseClass):
     if isserver:
         def Precache(self):
             super().Precache()
-            
+
             PrecacheUnit('unit_manhack')
             PrecacheUnit('char_scanner')
             UTIL_PrecacheOther('metropolice_shield')
             self.PrecacheScriptSound("unit_metropolice_hurt")
 
+        _next_bodygroup_check = 0.0
+
         def UnitThink(self):
             super().UnitThink()
 
+            curtime = gpGlobals.curtime
+            if curtime < self._next_bodygroup_check:
+                return
+
+            self._next_bodygroup_check = curtime + 0.5
             abi_deploymanhack = self.abilitiesbyname.get('deploymanhack', None)
-            self.SetBodygroup(self.METROPOLICE_BODYGROUP_MANHACK,
-                              int(bool(abi_deploymanhack and abi_deploymanhack.CanDoAbility(None, unit=self))))
-            abi_deployscanner = self.abilitiesbyname.get('deployscanner', None)
-            self.SetBodygroup(self.METROPOLICE_BODYGROUP_SCANNER,
-                              int(bool(abi_deployscanner and abi_deployscanner.CanDoAbility(None, unit=self))))
+            if abi_deploymanhack:
+                self.SetBodygroup(self.METROPOLICE_BODYGROUP_MANHACK, int(bool(abi_deploymanhack.CanDoAbility(None, unit=self))))
+            else:
+                abi_deployscanner = self.abilitiesbyname.get('deployscanner', None)
+                if abi_deployscanner:
+                    self.SetBodygroup(self.METROPOLICE_BODYGROUP_SCANNER, int(bool(abi_deployscanner.CanDoAbility(None, unit=self))))
 
         def AddShield(self):
             if self.shield:
@@ -191,7 +199,7 @@ class UnitMetroPolice(BaseClass):
             # Release us
             manhack.RemoveSolidFlags(FSOLID_NOT_SOLID)
             manhack.SetParent(None)
-            
+
             # Fix pitch/roll
             angles = manhack.GetAbsAngles()
             angles.x = 0.0
@@ -214,7 +222,7 @@ class UnitMetroPolice(BaseClass):
             scanner.SetAbsAngles(angles)
 
             scanner.DispatchEvent('Release')
-    
+
     def StartDeployManhackHandler(self, event):
         # TODO
         '''
@@ -228,13 +236,13 @@ class UnitMetroPolice(BaseClass):
         if self.nummanhacks <= 0:
             SetBodygroup(METROPOLICE_BODYGROUP_MANHACK, false)
         '''
-        
+
         self.manhacks = []
         manhack_type = "overrun_unit_manhack" if gamerules.info.name == OverrunInfo.name else "unit_manhack"
         for i in range(0, 1):
             # Create the manhack to throw
             manhack = CreateUnitNoSpawn(manhack_type, owner_number=self.GetOwnerNumber())
-            
+
             vecOrigin = Vector()
             vecAngles = QAngle()
 
@@ -247,7 +255,7 @@ class UnitMetroPolice(BaseClass):
 
             manhack.Spawn()
             manhack.behaviorgeneric.StartingAction = manhack.behaviorgeneric.ActionPreDeployed
-            
+
             # Make us move with his hand until we're deployed
             manhack.SetParent(self, handAttachment)
 
@@ -278,23 +286,23 @@ class UnitMetroPolice(BaseClass):
 
             self.scanners.append(scanner)
             self.activescanners.append(scanner)
-        
+
     def DeployManhackHandler(self, event):
         self.ReleaseManhacks()
-        
+
         # todo
         for manhack in self.manhacks:
             forward = Vector()
             right = Vector()
-            
+
             self.GetVectors(forward, right, None)
-            
+
             yawOff = right * random.uniform(-1.0, 1.0)
 
             forceVel = (forward + yawOff * 16.0) + Vector(0, 0, 250)
 
             manhack.SetAbsVelocity(manhack.GetAbsVelocity() + forceVel)
-            
+
             # Follow the metrocop by default
             manhack.MoveOrder(self.GetAbsOrigin(), target=self)
 
@@ -452,13 +460,13 @@ class UnitMetroPolice(BaseClass):
 
         return super().OnTakeDamage(dmginfo)'''
         return super().OnTakeDamage(dmginfo)
-        
+
     cantakecover = True
     shield = EHandleField(value=None, networked=True, clientchangecallback='OnShieldChanged')
     defensive_mode = BooleanField(value=False, networked=True, helpstring='indicates the police has it\'s shield up',
                                   clientchangecallback='OnDefensiveModeChanged')
     defensive_mode_speed_redux = FloatField(value=0.35)
-    
+
     activemanhacks = ListField(networked=True)
     activescanners = ListField(networked=True)
     insteadyposition = BooleanField(value=False, networked=True, clientchangecallback='OnSteadyPositionChanged')
@@ -467,7 +475,7 @@ class UnitMetroPolice(BaseClass):
 
     METROPOLICE_BODYGROUP_MANHACK = 1
     METROPOLICE_BODYGROUP_SCANNER = 1
-        
+
     # Activity translation table
     acttables = dict(BaseClass.acttables)
     acttables.update({
@@ -480,12 +488,12 @@ class UnitMetroPolice(BaseClass):
             Activity.ACT_IDLE: Activity.ACT_IDLE_PISTOL,
             Activity.ACT_WALK: Activity.ACT_WALK_PISTOL,
             Activity.ACT_RUN: Activity.ACT_RUN_PISTOL,
-            
+
             Activity.ACT_RANGE_ATTACK1: Activity.ACT_RANGE_ATTACK_PISTOL,
             Activity.ACT_IDLE_AIM_AGITATED: Activity.ACT_RANGE_ATTACK_PISTOL,
             Activity.ACT_WALK_AIM: Activity.ACT_WALK_AIM_PISTOL,
             Activity.ACT_RUN_AIM: Activity.ACT_RUN_AIM_PISTOL,
-            
+
             Activity.ACT_MP_JUMP: Activity.ACT_JUMP,
             Activity.ACT_CROUCH: Activity.ACT_COVER_PISTOL_LOW,
             Activity.ACT_MP_JUMP_FLOAT: Activity.ACT_GLIDE,
@@ -498,12 +506,12 @@ class UnitMetroPolice(BaseClass):
             Activity.ACT_IDLE: Activity.ACT_IDLE_SMG1,
             Activity.ACT_WALK: Activity.ACT_WALK_RIFLE,
             Activity.ACT_RUN: Activity.ACT_RUN_RIFLE,
-            
+
             Activity.ACT_RANGE_ATTACK1: Activity.ACT_RANGE_ATTACK_SMG1,
             Activity.ACT_IDLE_AIM_AGITATED: Activity.ACT_RANGE_ATTACK_SMG1,
             Activity.ACT_WALK_AIM: Activity.ACT_WALK_AIM_RIFLE,
             Activity.ACT_RUN_AIM: Activity.ACT_RUN_AIM_RIFLE,
-            
+
             Activity.ACT_MP_JUMP: Activity.ACT_JUMP,
             Activity.ACT_CROUCH: Activity.ACT_COVER_SMG1_LOW,
             Activity.ACT_MP_JUMP_FLOAT: Activity.ACT_GLIDE,
@@ -550,7 +558,7 @@ class UnitMetroPolice(BaseClass):
             Activity.ACT_RUN_AIM: 'ACT_WALK_SHIELD_ANGRY',
         },
     })
-    
+
     # Custom activities
     activitylist = list(BaseClass.activitylist)
     activitylist.extend([
@@ -576,9 +584,9 @@ class UnitMetroPolice(BaseClass):
         'ACT_MELEE_ATTACK_SWING_STATIONED_CROUCH',
         'ACT_SHIELD_STATIONED_SETUP',
     ])
-    
+
     constructactivity = 'ACT_MELEE_ATTACK_THRUST'
-    
+
     # Events
     events = dict(BaseClass.events)
     events.update({
@@ -587,7 +595,7 @@ class UnitMetroPolice(BaseClass):
         'ANIM_SHIELD_STATIONED_SETUP': EventHandlerAnimation('ACT_SHIELD_STATIONED_SETUP'),
         'ANIM_TOSS_GRENADE' : EventHandlerAnimation('ACT_MELEE_ATTACK_SWING_SHIELD'),
     })
-    
+
     # Ability sounds
     abilitysounds = {
         'attackmove': 'ability_comb_mp_attackmove',
@@ -614,25 +622,25 @@ class UnitMetroPolice(BaseClass):
             #'AE_METROPOLICE_DEPLOY_SCANNER': DeployScannerHandler,
             #'COMBINE_AE_GREN_TOSS' : CombineThrowGrenade('grenade_frag', COMBINE_GRENADE_THROW_SPEED),
         }
-    
+
     class AnimStateClass(BaseClass.AnimStateClass):
         def __init__(self, outer, animconfig):
             super().__init__(outer, animconfig)
             self.newjump = False
-            
+
         def OnNewModel(self):
             super().OnNewModel()
-            
+
             studiohdr = self.outer.GetModelPtr()
-            
+
             self.bodyyaw = self.outer.LookupPoseParameter("body_yaw")
             self.bodypitch = self.outer.LookupPoseParameter("aim_pitch")
-            
+
             aimyaw = self.outer.LookupPoseParameter(studiohdr, "aim_yaw")
             if aimyaw < 0:
                 return
             self.outer.SetPoseParameter(studiohdr, aimyaw, 0.0)
-            
+
             headpitch = self.outer.LookupPoseParameter(studiohdr, "head_pitch")
             if headpitch < 0:
                 return
@@ -642,15 +650,15 @@ class UnitMetroPolice(BaseClass):
             headroll = self.outer.LookupPoseParameter(studiohdr, "head_roll")
             if headroll < 0:
                 return
-                
+
             self.outer.SetPoseParameter(studiohdr, headpitch, 0.0)
             self.outer.SetPoseParameter(studiohdr, headyaw, 0.0)
             self.outer.SetPoseParameter(studiohdr, headroll, 0.0)
-            
+
             spineyaw = self.outer.LookupPoseParameter(studiohdr, "spine_yaw")
             if spineyaw < 0:
                 return
-                
+
             self.outer.SetPoseParameter(studiohdr, spineyaw, 0.0)
 
 class MetroPoliceInfo(UnitInfo):
