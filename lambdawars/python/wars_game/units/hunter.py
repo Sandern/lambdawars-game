@@ -770,7 +770,7 @@ class UnitHunter(BaseClass):
                 self.ShootFlechette(enemy, False)
                 self.currentburst -= 1
                 if self.currentburst <= 0:
-                    self.nextattacktime = gpGlobals.curtime + random.uniform(attackinfo.minresttime, attackinfo.maxresttime)
+                    self.nextattacktime = gpGlobals.curtime + random.uniform(attackinfo.minresttime, attackinfo.maxresttime) - 0.001
                     self.currentburst = random.randint(attackinfo.minburst, attackinfo.maxburst)
                 else:
                     self.nextattacktime += attackinfo.attackspeed

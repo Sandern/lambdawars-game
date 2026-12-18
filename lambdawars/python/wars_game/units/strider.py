@@ -311,10 +311,10 @@ class UnitStrider(BaseClass):
                 self.currentburst -= 1
                 if self.currentburst <= 0:
                     self.nextattacktime = gpGlobals.curtime + random.uniform(attackinfo.minresttime,
-                                                                             attackinfo.maxresttime)
+                                                                             attackinfo.maxresttime) - 0.001
                     self.currentburst = random.randint(attackinfo.minburst, attackinfo.maxburst)
                 else:
-                    self.nextattacktime += + attackinfo.attackspeed
+                    self.nextattacktime = gpGlobals.curtime + attackinfo.attackspeed - 0.001
                 self.DoAnimation(self.ANIM_RANGE_ATTACK1)
             return False
         wasincombat = None
